@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="240" height="170" rx="18" fill="#e1f0eb"/>
+
+<rect x="60" y="14" width="120" height="142" rx="18" fill="#fff" stroke="#1f2a2e" stroke-width="4"/>
+<rect x="74" y="30" width="92" height="22" rx="11" fill="#eef1f3"/>
+<text x="120" y="45" font-size="10" fill="#1f2a2e" text-anchor="middle">lien reçu</text>
+<circle cx="120" cy="103" r="32" fill="#fff" stroke="#1f2a2e" stroke-width="3"/>
+<path d="M120 71 A32 32 0 0 1 147.7 87 L120 103 Z" fill="#e0533c"/>
+<path d="M147.7 87 A32 32 0 0 1 120 135 L120 103 Z" fill="#f0a82e"/>
+<path d="M120 135 A32 32 0 0 1 92.3 87 L120 103 Z" fill="#34a36b"/>
+<path d="M92.3 87 A32 32 0 0 1 120 71 L120 103 Z" fill="#e0533c" opacity=".0"/>
+<circle cx="120" cy="103" r="12" fill="#fff"/><circle cx="120" cy="103" r="8" fill="#2457d6"/>
+<circle cx="120" cy="103" r="42" fill="none" stroke="#f0a82e" stroke-width="4" stroke-dasharray="7 5"/>
+</svg>

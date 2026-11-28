@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="240" height="170" rx="18" fill="#e1f0eb"/>
+
+<rect x="30" y="22" width="180" height="126" rx="14" fill="#fff" stroke="#1f2a2e" stroke-width="4"/>
+<rect x="44" y="36" width="152" height="24" rx="6" fill="#eef1f3"/>
+<rect x="44" y="68" width="152" height="24" rx="6" fill="#eef1f3"/>
+<rect x="44" y="104" width="152" height="30" rx="7" fill="#fff" stroke="#0f6e5c" stroke-width="3"/>
+<g fill="none" stroke="#1f2a2e" stroke-width="3" stroke-linecap="round"><rect x="52" y="108" width="22" height="22" rx="5"/><path d="M63 114 v10 M58 119 h10"/></g>
+<text x="84" y="124" font-size="10" font-weight="700" fill="#1f2a2e">Sur l'écran d'accueil</text>
+<g transform="translate(202 134)"><circle r="11" fill="#f0a82e" opacity=".85"/><circle r="4" fill="#fff"/></g>
+</svg>

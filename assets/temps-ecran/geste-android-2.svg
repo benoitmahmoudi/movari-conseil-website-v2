@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="240" height="170" rx="18" fill="#e1f0eb"/>
+
+<rect x="30" y="20" width="180" height="130" rx="14" fill="#fff" stroke="#1f2a2e" stroke-width="4"/>
+<circle cx="190" cy="36" r="2.8" fill="#1f2a2e"/><circle cx="190" cy="44" r="2.8" fill="#1f2a2e"/><circle cx="190" cy="52" r="2.8" fill="#1f2a2e"/>
+<rect x="76" y="62" width="128" height="26" rx="6" fill="#eef1f3"/>
+<rect x="76" y="94" width="128" height="30" rx="7" fill="#fff" stroke="#0f6e5c" stroke-width="3"/>
+<g fill="none" stroke="#1f2a2e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M86 100 v14 M80 109 l6 6 l6 -6"/><path d="M80 118 h12"/></g>
+<text x="100" y="114" font-size="10" font-weight="700" fill="#1f2a2e">Installer l'appli</text>
+<circle cx="190" cy="44" r="16" fill="none" stroke="#f0a82e" stroke-width="4" stroke-dasharray="7 5"/><g transform="translate(200 124)"><circle r="11" fill="#f0a82e" opacity=".85"/><circle r="4" fill="#fff"/></g>
+</svg>

@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temps d'écran : devenez famille test</title>
+<meta name="description" content="Contrôle parental pour PC Windows, réglé depuis votre téléphone. Nous cherchons 10 familles test, gratuit à vie pour elles.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://movari.fr/temps-ecran.html">
+<link rel="icon" type="image/png" href="assets/logo-movari-conseil.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf7f0;
+  --paper:#ffffff;
+  --ink:#1f2a2e;
+  --muted:#56646a;
+  --line:#e6dfd2;
+  --accent:#0f6e5c;      /* vert profond, contraste 6:1 sur fond clair */
+  --accent-dark:#0a5446;
+  --accent-soft:#e1f0eb;
+  --radius:18px;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img,svg{max-width:100%}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,7vw,4rem)}
+h2{font-size:clamp(1.65rem,4.6vw,2.4rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid #f0a82e;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;z-index:9}
+.skip:focus{left:8px;top:8px}
+
+/* Bandeau */
+.top{padding:18px 0}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* Héros */
+.hero{padding:28px 0 72px}
+.hero-grid{display:grid;gap:40px;align-items:center}
+.sub{font-size:1.15rem;color:var(--muted);max-width:34em}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;padding:15px 28px;border-radius:999px;border:0;cursor:pointer;font-family:var(--sans);transition:background .2s,transform .2s}
+.btn:hover{background:var(--accent-dark);transform:translateY(-1px)}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);font-weight:600;font-size:.92rem;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.hero .cta{margin-top:12px}
+.hero small{display:block;margin-top:14px;color:var(--muted)}
+.art{display:flex;justify-content:center}
+.art svg{width:100%;max-width:420px;height:auto}
+
+/* Apparition */
+.rise{animation:rise .8s ease both}
+.rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.lock{animation:pulse 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.rise,.lock{animation:none}html{scroll-behavior:auto}}
+
+/* Histoire */
+.story{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.25rem,3.6vw,1.75rem);line-height:1.4;max-width:30em}
+.story cite{display:block;margin-top:18px;font-family:var(--sans);font-style:normal;font-size:.95rem;color:var(--muted)}
+
+/* Cartes */
+.cards{display:grid;gap:16px;margin-top:28px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.ico{width:46px;height:46px;border-radius:14px;background:var(--accent-soft);display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:24px;height:24px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+
+/* Offre */
+.offer{background:var(--accent);color:#fff}
+.offer h2{color:#fff}
+.offer .grid{display:grid;gap:28px;margin-top:24px}
+.offer ul{list-style:none;padding:0;margin:0}
+.offer li{padding:14px 0 14px 34px;position:relative;border-top:1px solid rgba(255,255,255,.25)}
+.offer li:last-child{border-bottom:1px solid rgba(255,255,255,.25)}
+.offer li::before{content:"";position:absolute;left:2px;top:21px;width:14px;height:8px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg)}
+.big{font-family:var(--serif);font-size:clamp(1.4rem,4vw,1.9rem);line-height:1.3}
+.offer .lead{max-width:32em}
+
+/* Postuler */
+.who{display:grid;gap:16px;margin-top:24px}
+.who .card strong{display:block;font-family:var(--serif);font-size:1.5rem;color:var(--accent);margin-bottom:4px}
+
+/* Formulaire */
+.form-box{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px 20px;max-width:640px;margin:28px auto 0;box-shadow:0 18px 40px -28px rgba(31,42,46,.35)}
+label,legend{display:block;font-weight:600;margin-bottom:6px;font-size:.98rem}
+.opt{font-weight:400;color:var(--muted)}
+input[type=text],input[type=email],select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1.5px solid #b9b2a3;border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid #f0a82e;outline-offset:1px;border-color:var(--accent)}
+.field{margin-bottom:20px}
+fieldset{border:0;padding:0;margin:0 0 20px}
+.radios{display:flex;gap:10px;flex-wrap:wrap}
+.radios label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid #b9b2a3;border-radius:12px;padding:10px 16px;margin:0;cursor:pointer;min-height:48px}
+.radios input{accent-color:var(--accent);width:18px;height:18px}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;margin-bottom:22px}
+.consent input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--accent)}
+.consent label{font-weight:400;margin:0}
+.form-box .btn{width:100%}
+.legal-note{margin:12px 0 0;font-size:.85rem;color:var(--muted);text-align:center}
+.ok{display:none;text-align:center;padding:18px 6px}
+.ok.show{display:block}
+.ok h3{font-size:1.4rem}
+.err{color:#a3262a;font-size:.92rem;margin-top:6px;display:none}
+.err.show{display:block}
+
+/* FAQ */
+.faq{max-width:720px}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;padding:16px 36px 16px 0;list-style:none;position:relative;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:1.6rem;color:var(--accent);font-weight:500}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--muted);padding-bottom:12px}
+
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+@media (min-width:760px){
+  body{font-size:18px}
+  section{padding:88px 0}
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .offer .grid{grid-template-columns:1fr 1.1fr;gap:56px}
+  .who{grid-template-columns:repeat(3,1fr)}
+  .form-box{padding:40px}
+}
+
+/* Visuels */
+.art img{width:100%;max-width:420px;height:auto;display:block}
+.ico{width:64px;height:64px;background:none;border-radius:0;margin-bottom:12px}
+.ico img{width:64px;height:64px;display:block}
+.figure{margin:0}
+.figure img{width:100%;height:auto;display:block;border-radius:24px}
+.story-grid{display:grid;gap:28px;align-items:center}
+.steps{display:grid;gap:16px;margin-top:28px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:14px 14px 18px;text-align:center}
+.step img{width:100%;max-width:340px;height:auto;display:block;border-radius:16px;margin:0 auto}
+.step h3{margin:14px 0 0}
+.step{position:relative}
+.step:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-14px;width:14px;height:14px;border-right:4px solid var(--gold);border-bottom:4px solid var(--gold);transform:translateX(-50%) rotate(45deg)}
+.mocks{display:grid;gap:22px;margin-top:28px;justify-items:center}
+.mock{background:var(--accent-soft);border-radius:26px;padding:22px 16px 16px;text-align:center;width:100%}
+.mock img{height:370px;width:auto;max-width:100%;display:block;margin:0 auto}
+.mock.wide img{height:auto;width:100%;max-width:400px}
+.mock p{margin:12px 0 0;font-weight:600;color:var(--accent-dark);font-size:.98rem}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.tile{background:#fdf0d6;border-radius:20px;padding:16px 10px;text-align:center;font-weight:600;font-size:.95rem;line-height:1.3}
+.tile img{width:72px;height:72px;display:block;margin:0 auto 8px}
+.badges{display:flex;gap:10px;justify-content:center}
+.badges img{width:112px;height:auto}
+@media (min-width:760px){
+  .story-grid{grid-template-columns:1.1fr .9fr;gap:48px}
+  .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+  .step:not(:last-child)::after{left:auto;right:-22px;top:46%;bottom:auto;transform:rotate(-45deg)}
+  .mocks{grid-template-columns:1fr 1.5fr 1fr;align-items:stretch}
+  .mock{display:flex;flex-direction:column;justify-content:space-between}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+}
+/* L'appli sur le telephone */
+.ap-tels{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 16px;margin:30px auto 0;max-width:900px}
+.ap-tel{margin:0;text-align:center}
+.ap-cadre{background:#1f2a2e;border-radius:30px;padding:8px;box-shadow:0 10px 24px rgba(31,42,46,.18)}
+.ap-cadre img{display:block;width:100%;height:auto;border-radius:23px;background:#f3efe6}
+.ap-tel figcaption{margin-top:12px;font-weight:600;color:var(--accent-dark);font-size:.95rem;line-height:1.3}
+.ap-inst{display:grid;gap:22px;margin-top:44px}
+.ap-os{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px 18px 8px}
+.ap-os h3{font-size:1.3rem;margin:0 0 14px}
+.ap-os ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ap-os li{display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:center;padding-bottom:14px}
+.ap-os li img{width:132px;height:auto;display:block;border-radius:14px}
+.ap-os li strong{display:block;font-size:1.02rem;line-height:1.3}
+.ap-os li span{display:block;color:var(--muted);font-size:.93rem;line-height:1.4;margin-top:2px}
+.ap-note{background:#fdf0d6;border-radius:18px;padding:16px 18px;margin:22px 0 0;font-weight:600;line-height:1.45}
+@media (min-width:760px){
+  .ap-tels{grid-template-columns:repeat(4,1fr);gap:22px}
+  .ap-inst{grid-template-columns:1fr 1fr;gap:26px}
+  .ap-os li{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .ap-os li img{width:100%;max-width:210px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#candidature">Aller au formulaire</a>
+
+<header class="top">
+  <div class="wrap"><div class="brand"><i aria-hidden="true"></i>Temps d'écran</div></div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="titre">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge rise">10 familles test recherchées</span>
+      <h1 id="titre" class="rise d2">L'écran s'arrête tout seul. Plus de dispute.</h1>
+      <p class="sub rise d2">Contrôle parental pour PC Windows, réglé depuis votre téléphone, payé une fois, pas d'abonnement.</p>
+      <div class="cta rise d3">
+        <a class="btn" href="#candidature">Je veux tester</a>
+        <small>Gratuit à vie pour les 10 familles retenues.</small>
+      </div>
+    </div>
+    <div class="art rise d3">
+      <img src="assets/temps-ecran/hero.svg" width="420" height="340" alt="Un parent détendu règle le temps depuis son téléphone pendant que son enfant joue sur son PC">
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="histoire">
+  <div class="wrap">
+    <h2 id="histoire">Une histoire vraie</h2>
+    <div class="story-grid">
+      <blockquote>
+        Je voulais limiter le temps de mon fils sur son PC. Microsoft Family ne marchait pas chez nous, alors j'ai fabriqué le mien. Il tourne à la maison tous les jours, et chaque astuce de mon fils pour le contourner l'a rendu plus solide.
+        <cite>Un père, créateur de Temps d'écran</cite>
+      </blockquote>
+      <figure class="figure"><img src="assets/temps-ecran/probleme.svg" width="480" height="300" alt="Le soir, l'enfant reste scotché à son écran pendant que le parent fatigué négocie" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="marche">
+  <div class="wrap">
+    <h2 id="marche">Comment ça marche</h2>
+    <div class="steps">
+      <div class="step"><img src="assets/temps-ecran/etape1.svg" width="220" height="170" alt="" loading="lazy"><h3>1. Installer sur le PC</h3></div>
+      <div class="step"><img src="assets/temps-ecran/etape2.svg" width="220" height="170" alt="" loading="lazy"><h3>2. Régler depuis le téléphone</h3></div>
+      <div class="step"><img src="assets/temps-ecran/etape3.svg" width="220" height="170" alt="" loading="lazy"><h3>3. L'enfant voit son temps, alerte à 5 min</h3></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="fonctions">
+  <div class="wrap">
+    <h2 id="fonctions">Ce que fait le logiciel</h2>
+    <p class="sub">Vous décidez, depuis votre téléphone. Le PC applique, sans discussion.</p>
+    <div class="cards">
+      <div class="card"><div class="ico"><img src="assets/temps-ecran/ico-sablier.svg" width="64" height="64" alt="" loading="lazy"></div><h3>Un temps par jour</h3><p>Vous fixez la durée. À la fin, la session se verrouille toute seule.</p></div>
+      <div class="card"><div class="ico"><img src="assets/temps-ecran/ico-ecran.svg" width="64" height="64" alt="" loading="lazy"></div><h3>Un temps par site et par appli</h3><p>Par exemple YouTube 10 minutes, le reste du temps pour le travail.</p></div>
+      <div class="card"><div class="ico"><img src="assets/temps-ecran/ico-cahier.svg" width="64" height="64" alt="" loading="lazy"></div><h3>Vos sites autorisés</h3><p>La liste est choisie par vous, le parent, et modifiable à tout moment.</p></div>
+      <div class="card"><div class="ico"><img src="assets/temps-ecran/ico-cloche.svg" width="64" height="64" alt="" loading="lazy"></div><h3>Des alertes à 10, 5 et 1 minute</h3><p>Votre enfant est prévenu avant la coupure. Moins de surprise, moins de cris.</p></div>
+      <div class="card"><div class="ico"><img src="assets/temps-ecran/ico-cadenas.svg" width="64" height="64" alt="" loading="lazy"></div><h3>Voir l'appli ouverte et l'écran</h3><p>À distance, quand vous le décidez. La capture est chiffrée : nous ne pouvons pas la voir.</p></div>
+      <div class="card"><div class="ico"><img src="assets/temps-ecran/ico-famille.svg" width="64" height="64" alt="" loading="lazy"></div><h3>Plusieurs enfants</h3><p>Un seul compte parent, des règles différentes pour chacun.</p></div>
+    </div>
+    <div class="mocks">
+      <div class="mock"><img src="assets/temps-ecran/maquette-telephone.svg" width="300" height="460" alt="Écran du téléphone du parent : temps restant, plus 10 minutes, Bloquer" loading="lazy"><p>Votre téléphone</p></div>
+      <div class="mock wide"><img src="assets/temps-ecran/maquette-pc.svg" width="520" height="330" alt="Message « Il te reste 5 min » sur le PC de l'enfant" loading="lazy"><p>Le PC de l'enfant</p></div>
+      <div class="mock"><img src="assets/temps-ecran/maquette-voir-ecran.svg" width="300" height="460" alt="Écran du téléphone : voir l'écran, capture chiffrée" loading="lazy"><p>Voir l'écran</p></div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><img src="assets/temps-ecran/ico-cadenas.svg" width="72" height="72" alt="" loading="lazy">Vie privée protégée</div>
+      <div class="tile"><img src="assets/temps-ecran/ico-bouclier.svg" width="72" height="72" alt="" loading="lazy">Anti-contournement</div>
+      <div class="tile"><img src="assets/temps-ecran/ico-sablier.svg" width="72" height="72" alt="" loading="lazy">Temps maîtrisé</div>
+      <div class="tile"><img src="assets/temps-ecran/ico-cahier.svg" width="72" height="72" alt="" loading="lazy">Place aux devoirs</div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLI : debut -->
+<section class="ap" aria-labelledby="appli">
+  <div class="wrap">
+    <h2 id="appli">L'appli sur votre téléphone</h2>
+    <p class="sub">Pas besoin de store : l'appli s'installe depuis le lien, en 3 gestes.</p>
+    <div class="ap-tels">
+      <figure class="ap-tel"><div class="ap-cadre"><img src="assets/temps-ecran/appli-accueil.png" width="390" height="844" alt="Écran d'accueil de l'appli : temps restant de l'enfant, devoirs, boutons Bloquer maintenant, plus 10 minutes, Voir l'écran" loading="lazy"></div><figcaption>Le temps restant et les devoirs de chaque enfant</figcaption></figure>
+      <figure class="ap-tel"><div class="ap-cadre"><img src="assets/temps-ecran/appli-config.png" width="390" height="844" alt="Écran de configuration : temps par jour en semaine et le week-end, puis temps par site et par appli" loading="lazy"></div><figcaption>Le temps par jour, et par site ou appli</figcaption></figure>
+      <figure class="ap-tel"><div class="ap-cadre"><img src="assets/temps-ecran/appli-ages.png" width="390" height="844" alt="Écran des réglages par âge : 6 à 8 ans, 9 à 11 ans, 12 à 14 ans, 15 ans et plus" loading="lazy"></div><figcaption>Des réglages tout prêts par âge</figcaption></figure>
+      <figure class="ap-tel"><div class="ap-cadre"><img src="assets/temps-ecran/appli-capture.png" width="390" height="844" alt="Écran Voir l'écran : photo de l'écran de l'enfant, chiffrée de bout en bout" loading="lazy"></div><figcaption>Voir l'écran, chiffré de bout en bout</figcaption></figure>
+    </div>
+    <div class="ap-inst">
+      <div class="ap-os">
+        <h3>Sur iPhone</h3>
+        <ol>
+          <li><img src="assets/temps-ecran/geste-iphone-1.svg" width="240" height="170" alt="Icône de Safari, le navigateur de l'iPhone" loading="lazy"><div><strong>1. Ouvrez le lien dans Safari</strong><span>Pas dans une autre appli : il faut Safari.</span></div></li>
+          <li><img src="assets/temps-ecran/geste-iphone-2.svg" width="240" height="170" alt="Bouton Partager, un carré avec une flèche vers le haut" loading="lazy"><div><strong>2. Touchez Partager</strong><span>Le carré avec une flèche, en bas de l'écran.</span></div></li>
+          <li><img src="assets/temps-ecran/geste-iphone-3.svg" width="240" height="170" alt="Ligne Sur l'écran d'accueil dans la liste" loading="lazy"><div><strong>3. Sur l'écran d'accueil</strong><span>Choisissez cette ligne dans la liste, puis Ajouter.</span></div></li>
+        </ol>
+      </div>
+      <div class="ap-os">
+        <h3>Sur Android</h3>
+        <ol>
+          <li><img src="assets/temps-ecran/geste-android-1.svg" width="240" height="170" alt="Icône de navigateur Chrome" loading="lazy"><div><strong>1. Ouvrez le lien dans Chrome</strong><span>Le navigateur habituel du téléphone.</span></div></li>
+          <li><img src="assets/temps-ecran/geste-android-2.svg" width="240" height="170" alt="Menu à trois points puis ligne Installer l'appli" loading="lazy"><div><strong>2. Touchez Installer l'appli</strong><span>Un bouton s'affiche, sinon menu ⋮ puis Installer.</span></div></li>
+          <li><img src="assets/temps-ecran/geste-android-3.svg" width="240" height="170" alt="Icône Temps d'écran sur l'écran d'accueil" loading="lazy"><div><strong>3. Ouvrez l'icône</strong><span>Elle est maintenant sur votre écran d'accueil.</span></div></li>
+        </ol>
+      </div>
+    </div>
+    <p class="ap-note">Installez d'abord l'appli, puis connectez-vous depuis son icône. Sur iPhone, c'est ce qui active «&nbsp;Voir l'écran&nbsp;».</p>
+  </div>
+</section>
+<!-- APPLI : fin -->
+
+<section class="offer" aria-labelledby="offre">
+  <div class="wrap">
+    <h2 id="offre">L'offre test</h2>
+    <p class="big lead">10 familles seulement, gratuit à vie pour elles. Le test dure 3 semaines, à partir de mi-décembre 2026.</p>
+    <div class="grid">
+      <p>Nous voulons un produit qui tient dans de vraies maisons, avec de vrais enfants. En échange du logiciel offert, nous vous demandons trois choses simples.</p>
+      <ul>
+        <li>Un avis honnête, y compris ce qui vous agace.</li>
+        <li>Un court témoignage pour le site.</li>
+        <li>Nous signaler tout contournement trouvé par votre enfant.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="qui">
+  <div class="wrap">
+    <h2 id="qui">Qui peut postuler</h2>
+    <div class="who">
+      <div class="card"><strong>PC Windows</strong><p>Windows 10 ou 11, utilisé par un enfant de 6 à 15 ans.</p></div>
+      <div class="card"><strong>Un smartphone</strong><p>Pour vous, le parent : c'est votre télécommande.</p></div>
+      <div class="card"><strong>5 minutes</strong><p>Le temps d'installer, et c'est actif le soir même.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="candidature" aria-labelledby="postuler" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2 id="postuler" style="text-align:center">Je candidate</h2>
+    <p class="sub" style="text-align:center;margin:0 auto">Une minute. Nous répondons à chaque famille, retenue ou non.</p>
+    <div class="form-box">
+      <form id="form" novalidate>
+        <div class="field"><label for="prenom">Votre prénom</label><input type="text" id="prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="field"><label for="mail">Votre mail</label><input type="email" id="mail" name="mail" autocomplete="email" required></div>
+        <div class="field"><label for="ages">Âge du ou des enfants</label><input type="text" id="ages" name="ages" placeholder="Par exemple : 9 ans et 12 ans" required></div>
+        <fieldset>
+          <legend>Windows sur le PC de l'enfant</legend>
+          <div class="radios">
+            <label><input type="radio" name="windows" value="10" required> Windows 10</label>
+            <label><input type="radio" name="windows" value="11"> Windows 11</label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="nav">Navigateur utilisé par l'enfant</label>
+          <select id="nav" name="nav" required>
+            <option value="">Choisir</option>
+            <option>Chrome</option><option>Edge</option><option>Firefox</option><option>Autre</option><option>Je ne sais pas</option>
+          </select>
+        </div>
+        <div class="field"><label for="contourne">Comment votre enfant contourne aujourd'hui ? <span class="opt">(facultatif)</span></label><textarea id="contourne" name="contourne"></textarea></div>
+        <div class="consent">
+          <input type="checkbox" id="rgpd" name="rgpd" required aria-describedby="rgpd-err">
+          <label for="rgpd">J'accepte d'être recontacté pour le test, mes données ne servent qu'à ça et sont supprimées après.</label>
+        </div>
+        <p class="err" id="rgpd-err" role="alert">Merci de cocher la case pour continuer.</p>
+        <p class="err" id="champs-err" role="alert">Merci de remplir les champs obligatoires.</p>
+        <div class="field" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="societe">Société</label><input type="text" id="societe" name="societe" tabindex="-1" autocomplete="off"></div>
+        <p class="err" id="envoi-err" role="alert"></p>
+        <button type="submit" class="btn">Envoyer ma candidature</button>
+        <p class="legal-note">Vos données sont traitées par Movari uniquement pour organiser le test, puis supprimées.</p>
+      </form>
+      <div class="ok" id="ok" role="status" tabindex="-1">
+        <h3>Merci, c'est bien reçu.</h3>
+        <p>Nous vous répondons par mail dans les prochains jours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="faq">
+  <div class="wrap faq">
+    <h2 id="faq">Questions fréquentes</h2>
+    <details><summary>Est-ce vraiment gratuit ?</summary><p>Oui. Pour les 10 familles retenues, le logiciel est gratuit à vie, sans carte bancaire et sans abonnement caché.</p></details>
+    <details><summary>Mon enfant peut-il le désinstaller ?</summary><p>Non, pas sans vous. Votre enfant utilise un compte Windows standard : pour désinstaller, il lui faudrait le mot de passe administrateur du PC, que vous seul connaissez. Et si votre enfant trouve une astuce, c'est justement ce que nous voulons savoir : nous la corrigeons.</p></details>
+    <details><summary>Que voyez-vous de mes données ?</summary><p>Très peu. Les captures d'écran sont chiffrées de bout en bout : seuls le PC et votre téléphone détiennent la clé, nous ne pouvons pas les voir. Vos coordonnées servent uniquement à organiser le test.</p></details>
+    <details><summary>Et après le test ?</summary><p>Les 10 familles gardent le logiciel gratuitement, à vie. Le logiciel sera ensuite proposé au public, payé une fois, sans abonnement.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>Temps d'écran, édité par <a href="https://movari.fr">Movari</a></span><a href="mentions-legales.html">Mentions légales</a></div>
+</footer>
+
+<script>
+(function(){
+  /* Adresse du serveur qui reçoit les candidatures (POST /candidature). */
+  var API_URL="https://temps-ecran-api.telecommande.workers.dev";
+  var f=document.getElementById('form');
+  var bouton=f.querySelector('button[type=submit]');
+  var ee=document.getElementById('envoi-err');
+  function erreurEnvoi(t){ee.textContent=t;ee.classList.add('show');}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    ee.classList.remove('show');
+    var rg=document.getElementById('rgpd'),re=document.getElementById('rgpd-err'),ce=document.getElementById('champs-err');
+    var ok=['prenom','mail','ages','nav'].every(function(id){return document.getElementById(id).value.trim()!==''})
+      && f.querySelector('input[name=windows]:checked');
+    ce.classList.toggle('show',!ok);
+    re.classList.toggle('show',!rg.checked);
+    if(!ok||!rg.checked){return;}
+    if(API_URL.indexOf('A-REMPLACER')===0){erreurEnvoi("L'envoi n'est pas encore branché. Écrivez-nous à contact@movari.fr, nous vous répondrons.");return;}
+    var corps={
+      prenom:document.getElementById('prenom').value.trim(),
+      email:document.getElementById('mail').value.trim(),
+      ages:document.getElementById('ages').value.trim(),
+      windows:f.querySelector('input[name=windows]:checked').value,
+      navigateur:document.getElementById('nav').value,
+      contourne:document.getElementById('contourne').value.trim(),
+      consentement:true,
+      societe:document.getElementById('societe').value
+    };
+    bouton.disabled=true;
+    var ancien=bouton.textContent;bouton.textContent='Envoi en cours...';
+    function reprise(){bouton.disabled=false;bouton.textContent=ancien;}
+    fetch(API_URL.replace(/\/+$/,'')+'/candidature',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(corps)})
+      .then(function(r){
+        if(r.status===201||r.status===200){
+          f.style.display='none';
+          var m=document.getElementById('ok');m.classList.add('show');m.focus();
+          return;
+        }
+        reprise();
+        if(r.status===429){erreurEnvoi("Trop d'envois depuis votre connexion. Réessayez dans une heure, ou écrivez-nous à contact@movari.fr.");}
+        else if(r.status===400){erreurEnvoi("Une information n'a pas été comprise. Vérifiez votre mail et les champs, puis réessayez.");}
+        else{erreurEnvoi("Votre candidature n'a pas pu être envoyée. Réessayez dans un instant, ou écrivez-nous à contact@movari.fr.");}
+      })
+      .catch(function(){
+        reprise();
+        erreurEnvoi("Connexion impossible : votre candidature n'a pas été envoyée. Vérifiez votre connexion et réessayez, ou écrivez-nous à contact@movari.fr.");
+      });
+  });
+})();
+</script>
+</body>
+</html>
