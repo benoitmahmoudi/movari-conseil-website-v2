@@ -105,6 +105,12 @@ fieldset{border:0;padding:0;margin:0 0 20px}
 .radios{display:flex;gap:10px;flex-wrap:wrap}
 .radios label{display:flex;align-items:center;gap:8px;font-weight:500;border:1.5px solid #b9b2a3;border-radius:12px;padding:10px 16px;margin:0;cursor:pointer;min-height:48px}
 .radios input{accent-color:var(--accent);width:18px;height:18px}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chips label{position:relative;margin:0;font-weight:500;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:100%;height:100%;left:0;top:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border:1.5px solid #b9b2a3;border-radius:999px;background:#fff;transition:background .15s,color .15s,border-color .15s}
+.chips input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff}
+.chips input:focus-visible+span{outline:3px solid #f0a82e;outline-offset:2px}
 .consent{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;margin-bottom:22px}
 .consent input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--accent)}
 .consent label{font-weight:400;margin:0}
@@ -331,41 +337,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <section id="candidature" aria-labelledby="postuler" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <h2 id="postuler" style="text-align:center">Je candidate</h2>
-    <p class="sub" style="text-align:center;margin:0 auto">Une minute. Nous répondons à chaque famille, retenue ou non.</p>
+    <p class="sub" style="text-align:center;margin:0 auto">20 secondes. Nous répondons à chaque famille, retenue ou non.</p>
     <div class="form-box">
       <form id="form" novalidate>
-        <div class="field"><label for="prenom">Votre prénom</label><input type="text" id="prenom" name="prenom" autocomplete="given-name" required></div>
-        <div class="field"><label for="mail">Votre mail</label><input type="email" id="mail" name="mail" autocomplete="email" required></div>
-        <div class="field"><label for="ages">Âge du ou des enfants</label><input type="text" id="ages" name="ages" placeholder="Par exemple : 9 ans et 12 ans" required></div>
+        <div class="field"><label for="mail">Votre mail</label><input type="email" id="mail" name="mail" autocomplete="email" inputmode="email" required></div>
         <fieldset>
-          <legend>Windows sur le PC de l'enfant</legend>
-          <div class="radios">
-            <label><input type="radio" name="windows" value="10" required> Windows 10</label>
-            <label><input type="radio" name="windows" value="11"> Windows 11</label>
+          <legend>Âge du ou des enfants <span class="opt">(un ou plusieurs)</span></legend>
+          <div class="chips" id="ages">
+            <label><input type="checkbox" name="ages" value="6-8"><span>6-8 ans</span></label>
+            <label><input type="checkbox" name="ages" value="9-11"><span>9-11 ans</span></label>
+            <label><input type="checkbox" name="ages" value="12-14"><span>12-14 ans</span></label>
+            <label><input type="checkbox" name="ages" value="15+"><span>15 ans et plus</span></label>
           </div>
         </fieldset>
-        <div class="field">
-          <label for="nav">Navigateur utilisé par l'enfant</label>
-          <select id="nav" name="nav" required>
-            <option value="">Choisir</option>
-            <option>Chrome</option><option>Edge</option><option>Firefox</option><option>Autre</option><option>Je ne sais pas</option>
-          </select>
-        </div>
-        <div class="field"><label for="contourne">Comment votre enfant contourne aujourd'hui ? <span class="opt">(facultatif)</span></label><textarea id="contourne" name="contourne"></textarea></div>
         <div class="consent">
           <input type="checkbox" id="rgpd" name="rgpd" required aria-describedby="rgpd-err">
-          <label for="rgpd">J'accepte d'être recontacté pour le test, mes données ne servent qu'à ça et sont supprimées après.</label>
+          <label for="rgpd">J'ai un PC Windows et j'accepte d'être recontacté pour le test. Mes données ne servent qu'à ça et sont supprimées après.</label>
         </div>
         <p class="err" id="rgpd-err" role="alert">Merci de cocher la case pour continuer.</p>
-        <p class="err" id="champs-err" role="alert">Merci de remplir les champs obligatoires.</p>
+        <p class="err" id="champs-err" role="alert">Merci d'indiquer votre mail et au moins une tranche d'âge.</p>
         <div class="field" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="societe">Société</label><input type="text" id="societe" name="societe" tabindex="-1" autocomplete="off"></div>
         <p class="err" id="envoi-err" role="alert"></p>
-        <button type="submit" class="btn">Envoyer ma candidature</button>
-        <p class="legal-note">Vos données sont traitées par Movari uniquement pour organiser le test, puis supprimées.</p>
+        <button type="submit" class="btn">Je candidate</button>
+        <p class="legal-note">Vos données sont traitées par Movari uniquement pour organiser le test, puis supprimées. <a href="mentions-legales.html">Mentions légales</a></p>
       </form>
       <div class="ok" id="ok" role="status" tabindex="-1">
-        <h3>Merci, c'est bien reçu.</h3>
-        <p>Nous vous répondons par mail dans les prochains jours.</p>
+        <h3>Merci, votre candidature est bien reçue.</h3>
+        <p>On vous écrit d'ici mi-décembre.</p>
       </div>
     </div>
   </div>
@@ -393,24 +391,23 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   var f=document.getElementById('form');
   var bouton=f.querySelector('button[type=submit]');
   var ee=document.getElementById('envoi-err');
+  /* Curseur dans le champ mail sur ordinateur seulement (sur mobile, le clavier cacherait la page) */
+  if(window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){document.getElementById('mail').focus({preventScroll:true});}
   function erreurEnvoi(t){ee.textContent=t;ee.classList.add('show');}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     ee.classList.remove('show');
     var rg=document.getElementById('rgpd'),re=document.getElementById('rgpd-err'),ce=document.getElementById('champs-err');
-    var ok=['prenom','mail','ages','nav'].every(function(id){return document.getElementById(id).value.trim()!==''})
-      && f.querySelector('input[name=windows]:checked');
+    var tranches=Array.prototype.map.call(f.querySelectorAll('input[name=ages]:checked'),function(i){return i.value;});
+    var mailEl=document.getElementById('mail');
+    var ok=mailEl.value.trim()!==''&&mailEl.checkValidity()&&tranches.length>0;
     ce.classList.toggle('show',!ok);
     re.classList.toggle('show',!rg.checked);
     if(!ok||!rg.checked){return;}
     if(API_URL.indexOf('A-REMPLACER')===0){erreurEnvoi("L'envoi n'est pas encore branché. Écrivez-nous à contact@movari.fr, nous vous répondrons.");return;}
     var corps={
-      prenom:document.getElementById('prenom').value.trim(),
-      email:document.getElementById('mail').value.trim(),
-      ages:document.getElementById('ages').value.trim(),
-      windows:f.querySelector('input[name=windows]:checked').value,
-      navigateur:document.getElementById('nav').value,
-      contourne:document.getElementById('contourne').value.trim(),
+      email:mailEl.value.trim(),
+      ages:tranches,
       consentement:true,
       societe:document.getElementById('societe').value
     };
