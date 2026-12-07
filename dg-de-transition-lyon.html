@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DG de transition à Lyon | Movari Conseil</title>
+    <meta name="description" content="DG de transition à Lyon : tenir la direction générale d'une PME ou d'une ETI pendant un départ, une crise ou une cession. Échange de 30 min.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://movari.fr/dg-de-transition-lyon.html">
+    <meta property="og:title" content="DG de transition à Lyon | Movari Conseil">
+    <meta property="og:description" content="DG de transition à Lyon : tenir la direction générale d'une PME ou d'une ETI pendant un départ, une crise ou une cession. Échange de 30 min.">
+    <meta property="og:image" content="https://movari.fr/assets/og-movari.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="fr_FR">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://movari.fr/dg-de-transition-lyon.html">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Direction générale de transition pour PME et ETI : intérim de dirigeant, passage de relais, préparation de cession",
+  "name": "DG de transition à Lyon",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "Movari Conseil",
+    "url": "https://movari.fr/",
+    "telephone": "+33621059309",
+    "email": "contact@movari.fr"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Lyon"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Auvergne-Rhône-Alpes"
+    }
+  ],
+  "url": "https://movari.fr/dg-de-transition-lyon.html",
+  "inLanguage": "fr-FR",
+  "description": "DG de transition à Lyon : tenir la direction générale d'une PME ou d'une ETI pendant un départ, une crise ou une cession. Échange de 30 min."
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Un DG de transition remplace-t-il le dirigeant définitivement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La mission est limitée dans le temps et son terme est fixé dès le départ. Je prépare le relais."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvez-vous intervenir très vite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, quand la situation l'exige. Le premier échange de 30 minutes permet de dire si je peux démarrer rapidement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment rassurer la banque et les clients ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Par la clarté. Je les rencontre dès la première semaine, je présente le plan et je tiens les engagements pris. Le silence est ce qui inquiète le plus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Travaillez-vous avec les actionnaires ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Le rattachement se fait au conseil ou aux actionnaires, avec un point régulier et un reporting convenu au cadrage."
+      }
+    }
+  ]
+}
+    </script>
+
+    <link rel="icon" type="image/png" href="assets/logo-movari-conseil.png">
+
+    <!-- Tailwind CSS via CDN -->
+    <link rel="stylesheet" href="assets/tailwind.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --blue: #0066F0;
+            --navy: #0A1F44;
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', system-ui, sans-serif; text-rendering: optimizeLegibility; }
+
+        .font-display { font-family: 'Playfair Display', Georgia, serif; }
+
+        .kicker {
+            display: inline-flex; align-items: center; gap: .6rem;
+            font-size: .6875rem; font-weight: 600; letter-spacing: .14em;
+            text-transform: uppercase; color: var(--blue);
+        }
+        .kicker .bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+        .kicker .bars span { width: 3px; background: var(--blue); border-radius: 99px; }
+        .kicker .bars span:nth-child(1) { height: 35%; }
+        .kicker .bars span:nth-child(2) { height: 60%; }
+        .kicker .bars span:nth-child(3) { height: 100%; }
+
+        .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s cubic-bezier(.22,.61,.36,1), transform .7s cubic-bezier(.22,.61,.36,1); }
+        .reveal.revealed { opacity: 1; transform: none; }
+        .reveal-stagger > * { opacity: 0; transform: translateY(18px); transition: opacity .65s cubic-bezier(.22,.61,.36,1), transform .65s cubic-bezier(.22,.61,.36,1); }
+        .reveal-stagger.revealed > * { opacity: 1; transform: none; }
+        .reveal-stagger.revealed > *:nth-child(1) { transition-delay: .05s; }
+        .reveal-stagger.revealed > *:nth-child(2) { transition-delay: .15s; }
+        .reveal-stagger.revealed > *:nth-child(3) { transition-delay: .25s; }
+        .reveal-stagger.revealed > *:nth-child(4) { transition-delay: .35s; }
+
+        @keyframes heroUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+        .hero-in { opacity: 0; animation: heroUp .8s cubic-bezier(.22,.61,.36,1) forwards; }
+        .hero-in.d1 { animation-delay: .08s; } .hero-in.d2 { animation-delay: .22s; }
+        .hero-in.d3 { animation-delay: .36s; } .hero-in.d4 { animation-delay: .5s; }
+        .hero-in.d5 { animation-delay: .68s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .reveal, .reveal-stagger > * { opacity: 1 !important; transform: none !important; transition: none !important; }
+            .hero-in { animation: none; opacity: 1; }
+        }
+
+        .hero-bars {
+            position: absolute; right: -2rem; bottom: 0; display: flex; align-items: flex-end; gap: clamp(10px, 2vw, 22px);
+            pointer-events: none;
+        }
+        .hero-bars i { display: block; width: clamp(26px, 4.5vw, 64px); border-radius: 14px 14px 0 0;
+            background: linear-gradient(180deg, rgba(0,102,240,.10), rgba(0,102,240,.02)); }
+
+        .card-hover { transition: transform .25s cubic-bezier(.22,.61,.36,1), box-shadow .25s, border-color .25s; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 24px 38px -16px rgba(10,31,68,.14); border-color: rgba(0,102,240,.35); }
+
+        .btn-primary {
+            background: var(--blue);
+            box-shadow: 0 10px 24px -8px rgba(0,102,240,.45);
+            transition: background .2s, transform .15s, box-shadow .2s;
+        }
+        .btn-primary:hover { background: #0052CC; transform: translateY(-2px); box-shadow: 0 16px 30px -10px rgba(0,102,240,.5); }
+        .btn-primary:active { transform: scale(.985); }
+
+        .client-logo { filter: grayscale(1); opacity: .55; transition: filter .3s, opacity .3s; }
+        .client-logo:hover { filter: none; opacity: 1; }
+
+        .nav-link { position: relative; transition: color .15s; }
+        .nav-link::after { content: ''; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0; background: var(--blue); transition: width .25s cubic-bezier(.22,.61,.36,1); }
+        .nav-link:hover { color: #0E1B33; }
+        .nav-link:hover::after { width: 100%; }
+
+        .stat-num { font-variant-numeric: tabular-nums; }
+        .anchor { scroll-margin-top: 92px; }
+        .hairline { height: 1px; background: linear-gradient(90deg, transparent, rgba(14,27,51,.14), transparent); }
+        ::selection { background: rgba(0,102,240,.18); }
+        :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+
+
+        /* Pages locales Lyon */
+        .lp-col { max-width: 44rem; margin-inline: auto; padding-inline: 1.25rem; }
+        @media (min-width: 768px) { .lp-col { padding-inline: 2rem; } }
+        .lp-h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: var(--navy); font-size: clamp(1.55rem, 3.4vw, 2rem); line-height: 1.2; margin-top: 3.5rem; margin-bottom: 1rem; }
+        .lp-p { margin-top: 1rem; font-size: 1.0625rem; line-height: 1.75; color: #475569; }
+        .lp-list { list-style: none; padding: 0; margin-top: 1.25rem; border-top: 1px solid #E6ECF5; }
+        .lp-list li { position: relative; padding: .85rem 0 .85rem 1.8rem; border-bottom: 1px solid #E6ECF5; font-size: 1.0625rem; line-height: 1.65; color: #475569; }
+        .lp-list li::before { content: ''; position: absolute; left: 0; top: 1.55rem; width: .85rem; height: 2px; background: var(--blue); }
+        .lp-steps { list-style: none; counter-reset: lp; padding: 0; margin-top: 1.25rem; display: grid; gap: .8rem; }
+        .lp-steps li { counter-increment: lp; position: relative; border: 1px solid #E2E8F0; border-radius: 16px; background: #fff; padding: 1.1rem 1.2rem 1.1rem 3.6rem; font-size: 1.0625rem; line-height: 1.65; color: #475569; }
+        .lp-steps li::before { content: counter(lp); position: absolute; left: 1.1rem; top: 1.05rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--blue); color: #fff; font-size: .8125rem; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+        .lp-steps b, .lp-list b, .lp-p b { color: var(--navy); font-weight: 600; }
+        .lp-proof { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 1.5rem; border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0; }
+        .lp-proof > div { padding: 1.4rem 0; }
+        .lp-proof > div + div { border-top: 1px solid #E2E8F0; }
+        @media (min-width: 720px) { .lp-proof { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lp-proof > div { padding: 1.6rem 1.4rem 1.6rem 0; } .lp-proof > div + div { border-top: 0; border-left: 1px solid #E2E8F0; padding-left: 1.4rem; } }
+        .lp-proof .n { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 2.6rem; line-height: 1; color: var(--blue); font-variant-numeric: lining-nums tabular-nums; }
+        .lp-proof .l { margin-top: .6rem; font-size: .9375rem; line-height: 1.5; color: #475569; }
+        .lp-faq h3 { margin-top: 1.9rem; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 1.2rem; line-height: 1.3; color: var(--navy); }
+        .lp-faq .lp-p { margin-top: .5rem; }
+        .lp-more { display: grid; gap: .6rem; margin-top: 1.25rem; }
+        .lp-more a { display: block; border: 1px solid #E2E8F0; border-radius: 14px; background: #fff; padding: .95rem 1.2rem; font-weight: 600; color: var(--navy); transition: border-color .2s, color .2s; }
+        .lp-more a:hover { border-color: rgba(0,102,240,.4); color: var(--blue); }
+        .lp-more a span { display: block; margin-top: .15rem; font-weight: 400; font-size: .9rem; color: #64748b; }
+        .lp-contact { margin-top: 3.5rem; margin-bottom: 4.5rem; border: 1px solid #E2E8F0; border-radius: 24px; background: linear-gradient(135deg, #F3F7FE 0%, #FFFFFF 70%); padding: 2rem 1.5rem; }
+        @media (min-width: 768px) { .lp-contact { padding: 2.75rem 2.75rem; } }
+        .lp-contact h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: var(--navy); font-size: clamp(1.6rem, 3.4vw, 2.1rem); line-height: 1.2; }
+        .lp-contact .lp-p { margin-top: .8rem; }
+        .lp-contact-row { display: flex; flex-direction: column; gap: .9rem; margin-top: 1.5rem; }
+        @media (min-width: 640px) { .lp-contact-row { flex-direction: row; flex-wrap: wrap; align-items: center; } }
+        .lp-contact-alt { margin-top: 1.4rem; font-size: 1rem; color: #475569; line-height: 1.9; }
+        .lp-contact-alt a { font-weight: 600; color: var(--navy); }
+        .lp-contact-alt a:hover { color: var(--blue); }
+        .lp-note { margin-top: 1.5rem; font-size: .9375rem; line-height: 1.6; color: #64748b; background: #F3F7FE; border-radius: 14px; padding: 1rem 1.2rem; }
+
+        .quote-mark { font-family: 'Playfair Display', serif; font-size: 4.5rem; line-height: 1; color: rgba(0,102,240,.16); }
+    
+        /* Page Lyon refaite : composants d'accueil réutilisés, mise en page locale */
+        .lx-wrap { max-width: 72rem; margin-inline: auto; padding-inline: 1.25rem; }
+        @media (min-width: 768px) { .lx-wrap { padding-inline: 2rem; } }
+        .lx-sec { padding-block: 4rem; }
+        @media (min-width: 768px) { .lx-sec { padding-block: 5rem; } }
+        .lx-h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: -.01em; color: var(--navy); font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.15; margin-top: 1rem; }
+        .lx-sub { margin-top: .9rem; max-width: 36rem; font-size: 1.0625rem; line-height: 1.7; color: #475569; }
+        .lx-head { margin-bottom: 2.75rem; }
+        .lx-head.center { text-align: center; }
+        .lx-head.center .lx-sub { margin-inline: auto; }
+
+        .lx-hero-grid { display: grid; gap: 2.5rem; align-items: center; }
+        @media (min-width: 1024px) { .lx-hero-grid { grid-template-columns: 7fr 5fr; gap: 3.5rem; } }
+        .lx-photo { position: relative; width: 13rem; margin-inline: auto; }
+        @media (min-width: 640px) { .lx-photo { width: 16rem; } }
+        @media (min-width: 1024px) { .lx-photo { width: 100%; max-width: 21rem; margin-inline: 0 0; margin-left: auto; } }
+        .lx-photo .frame { position: absolute; top: -1rem; right: -1rem; width: 100%; height: 100%; border-radius: 2rem; background: rgba(0,102,240,.10); }
+        .lx-photo img.p { position: relative; width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 15%; border-radius: 2rem; box-shadow: 0 25px 50px -12px rgba(100,116,139,.35); outline: 1px solid rgba(15,23,42,.05); }
+        .lx-photo .ow { position: absolute; bottom: .75rem; left: 50%; transform: translateX(-50%); background: rgba(255,255,255,.95); box-shadow: 0 10px 25px -8px rgba(0,0,0,.2); border-radius: .75rem; padding: .5rem .75rem; display: flex; align-items: center; gap: .4rem; white-space: nowrap; }
+        @media (min-width: 1024px) { .lx-photo .ow { left: auto; right: 1rem; transform: none; } }
+        .lx-btns { display: flex; flex-direction: column; gap: .9rem; }
+        @media (min-width: 640px) { .lx-btns { flex-direction: row; align-items: center; } }
+        .lx-btn2 { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: 1rem 1.9rem; font-size: 1.0625rem; font-weight: 500; color: #334155; background: #fff; border: 1px solid #E2E8F0; border-radius: 1rem; transition: border-color .2s, background .2s; }
+        .lx-btn2:hover { border-color: #cbd5e1; background: #f8fafc; }
+        .lx-btn2 svg { width: 1.2rem; height: 1.2rem; color: var(--blue); }
+
+        /* grille de 6 cartes */
+        .lx-cards { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+        @media (min-width: 640px) { .lx-cards { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .lx-cards { grid-template-columns: repeat(3, 1fr); } }
+        .lx-card { position: relative; display: block; background: #fff; border: 1px solid rgba(226,232,240,.9); border-radius: 1.5rem; padding: 1.75rem; }
+        .lx-pastille { width: 3.5rem; height: 3.5rem; border-radius: 1rem; background: rgba(0,102,240,.10); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; }
+        .lx-pastille svg { width: 1.75rem; height: 1.75rem; color: var(--blue); }
+        .lx-num { position: absolute; top: 1.2rem; right: 1.5rem; font-family: 'Playfair Display', serif; font-weight: 600; font-size: 2.6rem; line-height: 1; color: rgba(0,102,240,.15); user-select: none; }
+        .lx-card h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 1.3rem; line-height: 1.25; color: var(--navy); margin-bottom: .5rem; }
+        .lx-card p { font-size: .96rem; line-height: 1.6; color: #475569; }
+        .lx-card a.more { display: inline-block; margin-top: .7rem; font-size: .9rem; font-weight: 600; color: var(--blue); }
+        .lx-card a.more:hover { text-decoration: underline; }
+
+        /* frise des 4 étapes */
+        .lx-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.75rem; position: relative; }
+        .lx-step { position: relative; padding-left: 4rem; }
+        .lx-step::before { content: ''; position: absolute; left: 1.45rem; top: 3rem; bottom: -1.75rem; width: 2px; background: rgba(0,102,240,.2); }
+        .lx-step:last-child::before { display: none; }
+        .lx-dot { position: absolute; left: 0; top: 0; width: 3rem; height: 3rem; border-radius: 50%; background: var(--blue); color: #fff; font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.25rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px -8px rgba(0,102,240,.5); }
+        .lx-step h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 1.25rem; color: var(--navy); margin-bottom: .3rem; padding-top: .55rem; }
+        .lx-step p { font-size: .96rem; line-height: 1.6; color: #475569; }
+        @media (min-width: 900px) {
+            .lx-steps { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+            .lx-step { padding-left: 0; padding-top: 4.2rem; }
+            .lx-step::before { left: 3rem; right: -1.5rem; top: 1.45rem; bottom: auto; width: auto; height: 2px; display: block; }
+            .lx-step:last-child::before { display: none; }
+            .lx-step h3 { padding-top: 0; }
+        }
+
+        /* ce que je ne fais pas */
+        .lx-not { margin-top: 3rem; display: grid; gap: .75rem; }
+        @media (min-width: 900px) { .lx-not { grid-template-columns: repeat(3, 1fr); } }
+        .lx-not-item { display: flex; gap: .85rem; align-items: flex-start; background: #fff; border: 1px solid #E2E8F0; border-radius: 1.1rem; padding: 1rem 1.2rem; font-size: .95rem; line-height: 1.55; color: #475569; }
+        .lx-not-item .ic { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: #F1F5F9; display: flex; align-items: center; justify-content: center; }
+        .lx-not-item .ic svg { width: 1rem; height: 1rem; color: #64748b; }
+        .lx-not-title { text-align: center; margin-top: 3rem; font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #64748b; }
+
+        /* chiffres */
+        .lx-stats { display: grid; gap: 2rem; grid-template-columns: 1fr; text-align: center; }
+        @media (min-width: 720px) { .lx-stats { grid-template-columns: repeat(3, 1fr); } .lx-stats > div + div { border-left: 1px solid #E2E8F0; } }
+        .lx-stats .n { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: clamp(2.8rem, 6vw, 4rem); line-height: 1; color: var(--blue); font-variant-numeric: lining-nums tabular-nums; }
+        .lx-stats .l { margin: .8rem auto 0; max-width: 17rem; font-size: .95rem; line-height: 1.55; color: #475569; }
+
+        /* FAQ */
+        .lx-faq { max-width: 46rem; margin-inline: auto; display: grid; gap: .75rem; }
+        .lx-faq details { background: #fff; border: 1px solid #E2E8F0; border-radius: 1.1rem; transition: border-color .2s, box-shadow .2s; }
+        .lx-faq details[open] { border-color: rgba(0,102,240,.35); box-shadow: 0 18px 32px -20px rgba(10,31,68,.18); }
+        .lx-faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 1.4rem; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 1.12rem; line-height: 1.35; color: var(--navy); }
+        .lx-faq summary::-webkit-details-marker { display: none; }
+        .lx-faq .chev { flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: rgba(0,102,240,.10); display: flex; align-items: center; justify-content: center; transition: transform .25s, background .2s; }
+        .lx-faq .chev svg { width: 1rem; height: 1rem; color: var(--blue); }
+        .lx-faq details[open] .chev { transform: rotate(180deg); background: rgba(0,102,240,.18); }
+        .lx-faq .a { padding: 0 1.4rem 1.3rem; font-size: 1rem; line-height: 1.7; color: #475569; }
+
+        /* contact */
+        .lx-contact { border: 1px solid #E2E8F0; border-radius: 2rem; background: linear-gradient(135deg, #F3F7FE 0%, #FFFFFF 70%); padding: 2.25rem 1.5rem; text-align: center; }
+        @media (min-width: 768px) { .lx-contact { padding: 3.25rem 3rem; } }
+        .lx-contact .lx-btns { justify-content: center; margin-top: 1.75rem; }
+        .lx-contact .alt { margin-top: 1.4rem; font-size: .95rem; color: #64748b; line-height: 1.8; }
+        .lx-contact .alt a { font-weight: 600; color: var(--navy); }
+        .lx-contact .alt a:hover { color: var(--blue); }
+        .lx-ink b { color: var(--navy); font-weight: 600; }
+
+
+        /* bloc ville */
+        .lx-city { margin-top: 2.25rem; display: flex; gap: 1rem; align-items: flex-start; background: #fff; border: 1px solid #E2E8F0; border-radius: 1.5rem; padding: 1.4rem 1.5rem; }
+        .lx-city .pin { flex: none; width: 2.75rem; height: 2.75rem; border-radius: .9rem; background: rgba(0,102,240,.10); display: flex; align-items: center; justify-content: center; }
+        .lx-city .pin svg { width: 1.4rem; height: 1.4rem; color: var(--blue); }
+        .lx-city .lbl { font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: .35rem; }
+        .lx-city p { font-size: .98rem; line-height: 1.65; color: #475569; }
+
+        /* détails (extras) en cartes */
+        .lx-extras { margin-top: 3.5rem; display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+        @media (min-width: 900px) { .lx-extras { grid-template-columns: repeat(2, 1fr); } }
+        .lx-xcard { background: #F8FAFC; border: 1px solid #E8EEF6; border-radius: 1.5rem; padding: 1.6rem 1.7rem; }
+        .lx-xcard h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 1.2rem; line-height: 1.3; color: var(--navy); margin-bottom: .65rem; }
+        .lx-xcard p { font-size: .97rem; line-height: 1.65; color: #475569; }
+        .lx-xcard p + p, .lx-xcard ul + p, .lx-xcard p + ul { margin-top: .7rem; }
+        .lx-xcard ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+        .lx-xcard li { display: flex; gap: .7rem; align-items: flex-start; font-size: .97rem; line-height: 1.55; color: #475569; }
+        .lx-xcard li b { color: var(--navy); font-weight: 600; }
+        .lx-xcard .tk { flex: none; margin-top: .1rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: rgba(0,102,240,.12); display: flex; align-items: center; justify-content: center; }
+        .lx-xcard .tk svg { width: .85rem; height: .85rem; color: var(--blue); }
+        .lx-xcard .tk.no { background: #F1F5F9; }
+        .lx-xcard .tk.no svg { color: #64748b; }
+        @media (min-width: 900px) { .lx-extras .lx-xcard:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+        .lx-note { margin-top: 2rem; text-align: center; font-size: .95rem; line-height: 1.6; color: #64748b; }
+
+        /* liens voir aussi */
+        .lx-more { margin-top: 2.5rem; text-align: center; }
+        .lx-more .t { font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #64748b; margin-bottom: .9rem; }
+        .lx-more .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+        .lx-more a { display: inline-block; padding: .55rem 1.1rem; border: 1px solid #E2E8F0; border-radius: 999px; background: #fff; font-size: .9rem; font-weight: 500; color: var(--navy); transition: border-color .2s, color .2s; }
+        .lx-more a:hover { border-color: rgba(0,102,240,.4); color: var(--blue); }
+
+    </style>
+</head>
+<body class="bg-[#FCFCFD] text-movari-ink antialiased">
+
+    <!-- ════════ NAVIGATION ════════ -->
+    <nav class="bg-white/90 backdrop-blur-md border-b border-slate-200/70 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+            <div class="flex items-center justify-between h-[76px]">
+                <a href="index.html" class="flex items-center gap-x-3" aria-label="Movari Conseil, retour à l'accueil">
+                    <img src="assets/logo-movari-hd.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto">
+                </a>
+
+                <div class="hidden lg:flex items-center gap-x-9 text-[13.5px] font-medium text-slate-500">
+                    <div class="relative group">
+                        <a href="index.html#pour-qui" class="nav-link inline-flex items-center gap-x-1.5" aria-haspopup="true">
+                            Pour qui
+                            <svg class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200 group-hover:rotate-180 group-hover:text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </a>
+                        <div class="absolute left-0 top-full pt-3.5 w-[320px] opacity-0 invisible translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0">
+                            <div class="bg-white border border-slate-200/80 rounded-2xl shadow-xl shadow-slate-300/40 p-2">
+                                <a href="fonds.html" class="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-slate-50 transition">
+                                    <span class="mt-0.5 w-9 h-9 rounded-lg bg-movari/10 flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-5 h-5 text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z"/>
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="min-w-0">
+                                        <span class="block text-[13.5px] font-semibold text-movari-ink">Fonds d'investissement</span>
+                                        <span class="block text-[12px] text-slate-400 leading-snug">Création de valeur post-acquisition</span>
+                                    </span>
+                                </a>
+                                <a href="entreprises.html" class="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-slate-50 transition">
+                                    <span class="mt-0.5 w-9 h-9 rounded-lg bg-movari/10 flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-5 h-5 text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Zm0 3h.008v.008h-.008v-.008Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="min-w-0">
+                                        <span class="block text-[13.5px] font-semibold text-movari-ink">Dirigeants PME &amp; ETI</span>
+                                        <span class="block text-[12px] text-slate-400 leading-snug">Diagnostic, plan, exécution</span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="index.html#approche" class="nav-link">Approche</a>
+                    <div class="relative group">
+                        <a href="index.html#prestations" class="nav-link inline-flex items-center gap-x-1.5" aria-haspopup="true">
+                            Prestations
+                            <svg class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200 group-hover:rotate-180 group-hover:text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </a>
+                        <div class="absolute left-0 top-full pt-3.5 w-[320px] opacity-0 invisible translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0">
+                            <div class="bg-white border border-slate-200/80 rounded-2xl shadow-xl shadow-slate-300/40 p-2">
+                                <a href="ameliorer-la-performance.html" class="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-slate-50 transition">
+                                    <span class="mt-0.5 w-9 h-9 rounded-lg bg-movari/10 flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-5 h-5 text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.307a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941"/>
+                                        </svg>
+                                    </span>
+                                    <span class="min-w-0">
+                                        <span class="block text-[13.5px] font-semibold text-movari-ink">Améliorer la performance</span>
+                                        <span class="block text-[12px] text-slate-400 leading-snug">Plus de marge, de cash, de croissance</span>
+                                    </span>
+                                </a>
+                                <div class="my-1.5 h-px bg-slate-100" aria-hidden="true"></div>
+                                <a href="index.html#prestations" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Diagnostic stratégique</a>
+                                <a href="index.html#prestations" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Plan stratégique</a>
+                                <a href="index.html#prestations" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Transformation &amp; PMO</a>
+                                <a href="manager-de-transition-lyon.html" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Manager de transition à Lyon</a>
+                                <a href="bfr-tresorerie-lyon.html" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">BFR et trésorerie à Lyon</a>
+                                <a href="ameliorer-la-marge-pme-lyon.html" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Marge et coûts à Lyon</a>
+                                <div class="my-1.5 h-px bg-slate-100" aria-hidden="true"></div>
+                                <a href="evaluer-une-acquisition.html" class="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-slate-50 transition">
+                                    <span class="mt-0.5 w-9 h-9 rounded-lg bg-movari/10 flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-5 h-5 text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="min-w-0">
+                                        <span class="block text-[13.5px] font-semibold text-movari-ink">Évaluer une acquisition</span>
+                                        <span class="block text-[12px] text-slate-400 leading-snug">Revue avant signature · go ou no-go</span>
+                                    </span>
+                                </a>
+                                <a href="preparer-une-cession.html" class="flex items-start gap-3 rounded-xl px-3 py-2.5 hover:bg-slate-50 transition">
+                                    <span class="mt-0.5 w-9 h-9 rounded-lg bg-movari/10 flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-5 h-5 text-movari" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="min-w-0">
+                                        <span class="block text-[13.5px] font-semibold text-movari-ink">Préparer une cession</span>
+                                        <span class="block text-[12px] text-slate-400 leading-snug">Vendre au meilleur prix</span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="index.html#experience" class="nav-link">Expérience</a>
+                    <a href="index.html#investissement" class="nav-link">Investissement</a>
+                    <a href="index.html#apropos" class="nav-link">À propos</a>
+                </div>
+
+                <div class="flex items-center gap-x-3">
+                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                       class="btn-primary hidden sm:inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white rounded-xl">
+                        Faire le point · 30 min
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-slate-900" aria-label="Ouvrir le menu" aria-expanded="false">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-5">
+            <div class="flex flex-col gap-y-1 text-[15px] font-medium text-slate-600">
+                <a href="index.html#pour-qui" class="py-2.5">Pour qui</a>
+                <div class="ml-1 pl-3.5 border-l border-slate-200 flex flex-col mb-1">
+                    <a href="fonds.html" class="py-2 text-[14px] text-slate-500">Fonds d'investissement</a>
+                    <a href="entreprises.html" class="py-2 text-[14px] text-slate-500">Dirigeants PME &amp; ETI</a>
+                </div>
+                <a href="index.html#approche" class="py-2.5">Approche</a>
+                <a href="index.html#prestations" class="py-2.5">Prestations</a>
+                <div class="ml-1 pl-3.5 border-l border-slate-200 flex flex-col mb-1">
+                    <a href="ameliorer-la-performance.html" class="py-2 text-[14px] text-slate-500">Améliorer la performance</a>
+                    <a href="evaluer-une-acquisition.html" class="py-2 text-[14px] text-slate-500">Évaluer une acquisition</a>
+                    <a href="preparer-une-cession.html" class="py-2 text-[14px] text-slate-500">Préparer une cession</a>
+                    <a href="manager-de-transition-lyon.html" class="py-2 text-[14px] text-slate-500">Manager de transition à Lyon</a>
+                    <a href="bfr-tresorerie-lyon.html" class="py-2 text-[14px] text-slate-500">BFR et trésorerie à Lyon</a>
+                    <a href="ameliorer-la-marge-pme-lyon.html" class="py-2 text-[14px] text-slate-500">Marge et coûts à Lyon</a>
+                </div>
+                <a href="index.html#experience" class="py-2.5">Expérience</a>
+                <a href="index.html#investissement" class="py-2.5">Investissement</a>
+                <a href="index.html#apropos" class="py-2.5">À propos</a>
+                <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                   class="btn-primary mt-3 inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white rounded-xl">
+                    Faire le point · 30 min
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <header class="relative overflow-hidden border-b border-slate-100 bg-gradient-to-b from-white to-slate-50">
+        <div class="hero-bars" aria-hidden="true">
+            <i style="height:120px"></i><i style="height:190px"></i><i style="height:260px"></i><i style="height:340px"></i><i style="height:430px"></i>
+        </div>
+        <div class="relative lx-wrap pt-12 pb-16 md:pt-16 md:pb-24">
+            <div class="lx-hero-grid">
+                <div class="text-center lg:text-left order-2 lg:order-1">
+                    <div class="hero-in d1 inline-flex items-center gap-x-2.5 bg-white border border-slate-200 shadow-sm rounded-full px-4 py-1.5 mb-7">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        <span class="text-[11px] font-semibold tracking-[0.12em] text-slate-600 uppercase">DG de transition · Lyon</span>
+                    </div>
+                    <h1 class="hero-in d2 font-display font-semibold tracking-tight mb-6" style="font-size:clamp(1.8rem,3.9vw,2.9rem);line-height:1.12">
+                        DG de transition à Lyon : <span class="italic text-movari">tenir la direction générale le temps qu'il faut</span>
+                    </h1>
+                    <p class="hero-in d4 max-w-xl mx-auto lg:mx-0 text-lg md:text-xl text-slate-600 font-light leading-relaxed mb-8">Le dirigeant part, tombe malade ou doit se retirer. L'entreprise ne peut pas attendre. Je prends la direction générale pour une durée définie et je prépare la suite.</p>
+                    <div class="hero-in d5 lx-btns lg:justify-start justify-center">
+                        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                           class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-9 py-4 text-base font-semibold text-white rounded-2xl">
+                            Faire le point · 30 min
+                        </a>
+                        <a href="tel:+33621059309" class="lx-btn2">
+                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+                            06 21 05 93 09
+                        </a>
+                    </div>
+                    <p class="hero-in d5 mt-7 text-[13px] text-slate-500">Basé à Lyon · Interventions à Lyon et en Auvergne-Rhône-Alpes</p>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="hero-in d2 lx-photo">
+                        <div class="frame" aria-hidden="true"></div>
+                        <img class="p" src="assets/photo-benoit-hero.jpg" alt="Benoît Mahmoudi, dg de transition à lyon">
+                        <div class="ow">
+                            <span class="text-[7.5px] font-medium tracking-wide text-slate-400 uppercase leading-none">Ex-</span>
+                            <img src="assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="w-[58px] h-auto">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="lx-sec">
+        <div class="lx-wrap">
+            <div class="reveal lx-head">
+                <span class="kicker"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 01 · Quand un DG de transition devient nécessaire</span>
+                <h2 class="lx-h2">Quand la direction ne peut pas rester vacante.</h2>
+
+            </div>
+            <div class="reveal-stagger reveal lx-cards">
+                <div class="card-hover lx-card">
+                    <div class="lx-num" aria-hidden="true">01</div>
+                    <div class="lx-pastille"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9"/></svg></div>
+                    <h3>Un départ brutal ou une maladie</h3>
+                    <p>Le dirigeant s'absente, sans successeur prêt.</p>
+                </div>
+                <div class="card-hover lx-card">
+                    <div class="lx-num" aria-hidden="true">02</div>
+                    <div class="lx-pastille"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99"/></svg></div>
+                    <h3>Une transmission entre générations</h3>
+                    <p>Dans une entreprise familiale, elle demande un temps d'accompagnement.</p>
+                </div>
+                <div class="card-hover lx-card">
+                    <div class="lx-num" aria-hidden="true">03</div>
+                    <div class="lx-pastille"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg></div>
+                    <h3>Un retournement</h3>
+                    <p>L'actionnaire veut un dirigeant neutre pour remettre l'entreprise à plat.</p>
+                </div>
+                <div class="card-hover lx-card">
+                    <div class="lx-num" aria-hidden="true">04</div>
+                    <div class="lx-pastille"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 0 0 3 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 0 0 5.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 0 0 9.568 3Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6Z"/></svg></div>
+                    <h3>Une cession en préparation</h3>
+                    <p>Comptes, organisation et reporting doivent être mis au niveau avant les acquéreurs.</p>
+                </div>
+                <div class="card-hover lx-card">
+                    <div class="lx-num" aria-hidden="true">05</div>
+                    <div class="lx-pastille"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></div>
+                    <h3>Un recrutement long</h3>
+                    <p>La direction générale ne peut pas rester vacante pendant tout un recrutement.</p>
+                </div>
+                <div class="card-hover lx-card">
+                    <div class="lx-num" aria-hidden="true">06</div>
+                    <div class="lx-pastille"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z"/></svg></div>
+                    <h3>Un savoir qui part avec le dirigeant</h3>
+                    <p>Clients, banquiers, secrets de fabrication : sauf si quelqu'un a préparé le passage.</p>
+                </div>
+            </div>
+            <div class="reveal lx-city">
+                <div class="pin"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg></div>
+                <div>
+                    <div class="lbl">Ici : Lyon et sa région</div>
+                    <p>La région lyonnaise compte un grand nombre d'entreprises familiales, dans l'industrie, la distribution, le négoce et les services. Beaucoup arrivent à l'âge de la transmission, et certaines sont reprises par un fonds régional ou par un groupe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lx-sec bg-white border-y border-slate-100">
+        <div class="lx-wrap">
+            <div class="reveal lx-head center">
+                <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 02 · Comment se passe une mission</span>
+                <h2 class="lx-h2">Quatre étapes, un résultat qui reste.</h2>
+            </div>
+            <ol class="reveal lx-steps">
+                <li class="lx-step"><span class="lx-dot">1</span><h3>La prise en main</h3><p>Je rencontre chaque membre de l'équipe dirigeante, la banque et les principaux clients.</p></li>
+                <li class="lx-step"><span class="lx-dot">2</span><h3>Les urgences</h3><p>Trésorerie, commandes en cours, engagements pris, points qui ne peuvent pas attendre.</p></li>
+                <li class="lx-step"><span class="lx-dot">3</span><h3>Le plan de transition</h3><p>Ce que je tiens, ce que je prépare, et le profil du ou de la future dirigeante.</p></li>
+                <li class="lx-step"><span class="lx-dot">4</span><h3>Le passage de relais</h3><p>Je forme, j'accompagne, et la direction est transmise à la date convenue.</p></li>
+            </ol>
+
+            <div class="reveal lx-extras">
+                <div class="lx-xcard">
+                    <h3>Ce à quoi je m'engage, et ce que je ne promets pas</h3>
+                    <p>Je m'engage à assurer une direction présente, claire et rendant compte, à rester discret sur ce que je découvre, et à remettre un dossier de passation complet à la personne qui prendra la suite. Ce sont des engagements de moyens.</p>
+                    <p>Je ne promets pas de résultat commercial avant d'avoir vu la situation. Je ne prends pas un mandat qui dépasserait mes compétences : si le dossier relève d'un administrateur judiciaire ou d'un avocat, je vous l'indique dès le premier échange.</p>
+                </div>
+                <div class="lx-xcard">
+                    <h3>Le rôle des salariés et des clients</h3>
+                    <p>Un dirigeant qui part laisse des équipes inquiètes. Ma première semaine est consacrée à les rencontrer et à leur dire clairement ce qui va se passer. Les clients et les fournisseurs sont prévenus tôt, avec des mots simples. Un silence prolongé coûte plus cher qu'un message imparfait.</p>
+                </div>
+                <div class="lx-xcard">
+                    <h3>Une discrétion totale</h3>
+                    <p>Un changement de direction est un moment fragile. Je ne commente rien à l'extérieur et je reste discret sur vos dossiers. Les informations que je découvre restent dans le cercle convenu avec vous.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lx-sec">
+        <div class="lx-wrap">
+            <div class="reveal lx-head center">
+                <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 03 · Ce que j'ai déjà fait</span>
+                <h2 class="lx-h2">Des résultats mesurés.</h2>
+            </div>
+            <div class="reveal-stagger reveal lx-stats">
+                <div>
+                    <div class="n">45</div>
+                    <p class="l">Personnes managées dans une filiale de Generali, au comité de direction, avec le compte de résultat</p>
+                </div>
+                <div>
+                    <div class="n">+25 %</div>
+                    <p class="l">Chiffre d'affaires de cette filiale</p>
+                </div>
+                <div>
+                    <div class="n">+100 k€</div>
+                    <p class="l">D'économies commerciales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lx-sec bg-white border-y border-slate-100">
+        <div class="lx-wrap">
+            <div class="reveal lx-head center">
+                <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 04 · Questions fréquentes</span>
+                <h2 class="lx-h2">Vos questions</h2>
+            </div>
+            <div class="reveal lx-faq">
+                <details>
+                    <summary>Un DG de transition remplace-t-il le dirigeant définitivement ?<span class="chev"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></span></summary>
+                    <div class="a">Non. La mission est limitée dans le temps et son terme est fixé dès le départ. Je prépare le relais.</div>
+                </details>
+                <details>
+                    <summary>Pouvez-vous intervenir très vite ?<span class="chev"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></span></summary>
+                    <div class="a">Oui, quand la situation l'exige. Le premier échange de 30 minutes permet de dire si je peux démarrer rapidement.</div>
+                </details>
+                <details>
+                    <summary>Comment rassurer la banque et les clients ?<span class="chev"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></span></summary>
+                    <div class="a">Par la clarté. Je les rencontre dès la première semaine, je présente le plan et je tiens les engagements pris. Le silence est ce qui inquiète le plus.</div>
+                </details>
+                <details>
+                    <summary>Travaillez-vous avec les actionnaires ?<span class="chev"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg></span></summary>
+                    <div class="a">Oui. Le rattachement se fait au conseil ou aux actionnaires, avec un point régulier et un reporting convenu au cadrage.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="lx-sec anchor">
+        <div class="lx-wrap" style="max-width:56rem">
+            <div class="reveal lx-contact">
+                <h2 class="lx-h2" style="margin-top:0">Parlons de votre situation</h2>
+                <p class="lx-sub" style="margin-inline:auto">Un échange de 30 minutes, confidentiel, pour décrire la situation. Les dossiers de direction générale demandent de la discrétion, et je m'engage à la respecter.</p>
+                <div class="lx-btns">
+                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                       class="btn-primary inline-flex items-center justify-center px-9 py-4 text-base font-semibold text-white rounded-2xl">
+                        Réserver un créneau en ligne
+                    </a>
+                    <a href="tel:+33621059309" class="lx-btn2">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
+                        Appeler le 06 21 05 93 09
+                    </a>
+                </div>
+                <p class="alt">Ou écrivez-moi : <a href="mailto:contact@movari.fr?subject=%C3%89change%20de%2030%20min%20%3A%20DG%20de%20transition%20%C3%A0%20Lyon">contact@movari.fr</a> · Réponse sous 24 h.</p>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ════════ FOOTER ════════ -->
+    <footer class="bg-[#071735] text-slate-400 text-sm">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 pt-14 pb-10">
+            <div class="flex flex-col md:flex-row gap-y-10 md:items-start md:justify-between">
+                <div>
+                    <img src="assets/logo-movari-hd.png" alt="Movari Conseil" class="h-10 brightness-0 invert opacity-90 mb-5">
+                    <div class="max-w-xs leading-relaxed">
+                        SASU au capital de 1 000 €<br>
+                        SIRET 892 384 751 000 12<br>
+                        RCS Lyon B 892 384 751 · TVA FR49 892 384 751
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-x-14 gap-y-8">
+                    <div>
+                        <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Contact</div>
+                        <a href="tel:+33621059309" class="block hover:text-white mb-1.5 transition">06 21 05 93 09</a>
+                        <a href="mailto:contact@movari.fr" class="block hover:text-white mb-1.5 transition">contact@movari.fr</a>
+                        <a href="https://www.linkedin.com/in/benoitmahmoudi" target="_blank" rel="noopener" class="block hover:text-white transition">LinkedIn ↗</a>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Adresse</div>
+                        <div class="leading-relaxed">163 rue Vendôme<br>69003 Lyon, France</div>
+                    </div>
+                </div>
+            </div>
+<!-- interventions -->
+            <div class="border-t border-white/10 mt-10 pt-6 text-[13px] leading-relaxed">
+                <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Interventions</div>
+                <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Lyon</span><a href="manager-de-transition-lyon.html" class="hover:text-white transition">Manager de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="directeur-de-transformation-lyon.html" class="hover:text-white transition">Directeur de transformation</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="directeur-de-programme-lyon.html" class="hover:text-white transition">Directeur de programme</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="dg-de-transition-lyon.html" class="hover:text-white transition">DG de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="bfr-tresorerie-lyon.html" class="hover:text-white transition">BFR et trésorerie</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="ameliorer-la-marge-pme-lyon.html" class="hover:text-white transition">Marge et coûts</a></div>
+                <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Paris</span><a href="manager-de-transition-paris.html" class="hover:text-white transition">Manager de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="directeur-de-transformation-paris.html" class="hover:text-white transition">Directeur de transformation</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="directeur-de-programme-paris.html" class="hover:text-white transition">Directeur de programme</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="dg-de-transition-paris.html" class="hover:text-white transition">DG de transition</a></div>
+                <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Genève</span><a href="manager-de-transition-geneve.html" class="hover:text-white transition">Manager de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="directeur-de-transformation-geneve.html" class="hover:text-white transition">Directeur de transformation</a></div>
+                <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Annecy</span><a href="manager-de-transition-annecy.html" class="hover:text-white transition">Manager de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="directeur-de-transformation-annecy.html" class="hover:text-white transition">Directeur de transformation</a></div>
+                <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Île-de-France</span><a href="manager-de-transition-la-defense.html" class="hover:text-white transition">La Défense</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-versailles.html" class="hover:text-white transition">Versailles</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-massy-saclay.html" class="hover:text-white transition">Massy-Saclay</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-roissy.html" class="hover:text-white transition">Roissy</a></div>
+            </div>
+<!-- /interventions -->
+
+            <div class="border-t border-white/10 mt-12 pt-6 text-xs text-slate-500 flex flex-col md:flex-row gap-y-2 md:items-center md:justify-between">
+                <div>© 2026 Movari Conseil. Tous droits réservés.</div>
+                <div class="flex items-center gap-x-5">
+                    <a href="index.html" class="hover:text-white transition">Accueil</a>
+                    <a href="articles/" class="hover:text-white transition">Articles</a>
+                    <a href="mentions-legales.html" class="hover:text-white transition">Mentions légales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CTA collant mobile -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)]">
+        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+           class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl">
+            Faire le point · 30 min
+        </a>
+    </div>
+    <div class="md:hidden h-[68px]" aria-hidden="true"><!-- compense le CTA collant --></div>
+
+    <!-- ════════ Cal.com · embed officiel (popup) ════════ -->
+    <script type="text/javascript">
+        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); })(window, "https://app.cal.com/embed/embed.js", "init");
+        Cal("init", { origin: "https://cal.com" });
+        Cal("ui", { styles: { branding: { brandColor: "#0066F0" } }, hideEventTypeDetails: false, layout: "month_view" });
+    </script>
+
+    <script>
+        /* ═══ Lien de réservation Cal.com ═══ */
+        const CAL_LINK = "movariconseil/audit-strategique-30min";
+
+        document.querySelectorAll('[data-cal]').forEach(el => {
+            el.setAttribute('data-cal-link', CAL_LINK);
+            el.setAttribute('data-cal-config', '{"layout":"month_view"}');
+            el.setAttribute('data-goatcounter-click', 'clic-reserver-audit');
+        });
+
+        // Menu mobile
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconOpen = '<svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>';
+        const iconClose = '<svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>';
+        if (btn && menu) {
+            btn.addEventListener('click', () => {
+                const hidden = menu.classList.toggle('hidden');
+                btn.innerHTML = hidden ? iconOpen : iconClose;
+                btn.setAttribute('aria-expanded', String(!hidden));
+            });
+            menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                btn.innerHTML = iconOpen;
+                btn.setAttribute('aria-expanded', 'false');
+            }));
+        }
+
+        // Révélation au défilement
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        if (location.search.indexOf('static') > -1) document.querySelectorAll('.reveal').forEach(el => el.classList.add('revealed'));
+
+        // Fermer le menu mobile avec Échap
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && menu && !menu.classList.contains('hidden')) {
+                menu.classList.add('hidden');
+                if (btn) { btn.innerHTML = iconOpen; btn.setAttribute('aria-expanded', 'false'); }
+            }
+        });
+    </script>
+
+    <!-- GoatCounter : mesure d'audience anonyme, sans cookie -->
+    <script data-goatcounter="https://movari.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
