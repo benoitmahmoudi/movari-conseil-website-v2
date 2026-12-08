@@ -260,6 +260,27 @@
             .fx-fr-i { width: 36px; height: 36px; }
         }
     </style>
+    <style id="cv-offre">
+        /* Bloc offre : diagnostic des leviers de performance (lot conversion) */
+        .cv-offer { margin: 0 0 1.75rem; padding-top: 1.1rem; border-top: 1px solid #E2E8F0; max-width: 32rem; }
+        .cv-offer.cv-top { margin-top: 1.5rem; }
+        .cv-k { margin: 0 0 .5rem; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #0066F0; }
+        .cv-line { margin: 0; line-height: 1.15; color: #0A1F44; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
+        .cv-d { font-size: 1.5rem; }
+        .cv-dot { margin: 0 .55rem; color: #CBD5E1; font-weight: 400; }
+        .cv-p { white-space: nowrap; }
+        .cv-old { margin-right: .5rem; font-size: 1.2rem; font-weight: 400; color: #64748B; text-decoration-thickness: 1px; }
+        .cv-new { font-size: 2.1rem; color: #0066F0; font-variant-numeric: lining-nums tabular-nums; }
+        .cv-note { margin: .65rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        .cv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .cv-link { display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 0; font-size: 14px; color: #475569; text-decoration: underline; text-decoration-color: #CBD5E1; text-underline-offset: 4px; transition: color .2s; }
+        .cv-link:hover { color: #0066F0; }
+        .cv-link svg { width: 1.1rem; height: 1.1rem; color: #0066F0; }
+        @media (min-width: 640px) { .cv-link { align-self: center; margin-left: .75rem; } }
+        @media (max-width: 1023px) { .cv-c { margin-inline: auto; } }
+        .cv-d { white-space: nowrap; }
+        @media (max-width: 479px) { .cv-d { display: block; margin-bottom: .35rem; } .cv-dot { display: none; } }
+    </style>
 </head>
 <body class="bg-[#FCFCFD] text-movari-ink antialiased">
 
@@ -370,7 +391,7 @@
                 <div class="flex items-center gap-x-3">
                     <a href="en/fonds.html" hreflang="en" aria-label="English version of this page"
                        class="inline-flex items-center justify-center px-3 py-2 text-[12.5px] font-semibold tracking-wide text-slate-500 border border-slate-200 rounded-lg hover:text-movari hover:border-movari/40 transition">EN</a>
-                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-nav-fonds" data-goatcounter-title="Réserver le diagnostic : bouton du menu (fonds)"
                        class="btn-primary hidden sm:inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white rounded-xl">
                         Échange de 30 min
                     </a>
@@ -405,7 +426,7 @@
                 <a href="index.html#investissement" class="py-2.5">Investissement</a>
                 <a href="index.html#apropos" class="py-2.5">À propos</a>
                 <a href="en/fonds.html" hreflang="en" class="py-2.5">English version · EN</a>
-                <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-menu-mobile-fonds" data-goatcounter-title="Réserver le diagnostic : menu mobile (fonds)"
                    class="btn-primary mt-3 inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white rounded-xl">
                     Réserver un échange de 30 min
                 </a>
@@ -447,15 +468,17 @@
                         Avant la signature, pendant les 100 premiers jours, tout au long de la création de valeur, puis à la sortie : un seul interlocuteur senior, aux moments qui comptent.
                     </p>
 
+                    <div class="hero-in d4 cv-offer">
+                        <p class="cv-k">Diagnostic des leviers de performance</p>
+                        <p class="cv-line"><span class="cv-d">4 jours</span><span class="cv-dot" aria-hidden="true">·</span><span class="cv-p"><s class="cv-old"><span class="cv-sr">Prix habituel : </span>5&nbsp;200&nbsp;€&nbsp;HT</s><strong class="cv-new"><span class="cv-sr">Prix de l'offre : </span>3&nbsp;900&nbsp;€&nbsp;HT</strong></span></p>
+                        <p class="cv-note">Prix exceptionnel pour une signature avant le 31 janvier 2027</p>
+                    </div>
                     <div class="hero-in d5 flex flex-col sm:flex-row items-start gap-4 mb-7">
-                        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-hero-fonds" data-goatcounter-title="Réserver le diagnostic : hero (fonds)"
                            class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-9 py-4 text-base font-semibold text-white rounded-2xl">
-                            Réserver un échange de 30 min
+                            Réserver mon diagnostic
                         </a>
-                        <a href="#etapes"
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-8 py-4 text-base font-medium text-slate-700 bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 rounded-2xl transition">
-                            Voir les étapes <span aria-hidden="true">↓</span>
-                        </a>
+                        <a href="#etapes" class="cv-link">Voir les étapes <span aria-hidden="true">↓</span></a>
                     </div>
 
                     <div class="hero-in d5 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-[13px] text-slate-500">
@@ -689,9 +712,9 @@
                     <div class="u"><s>5&nbsp;200&nbsp;€&nbsp;HT</s></div>
                     <div class="n">3&nbsp;900&nbsp;€&nbsp;HT</div>
                     <div class="u">au forfait · 4 jours</div>
-                    <div class="c"><strong>Prix exceptionnel pour une signature avant le 31 janvier 2027.</strong> Contre environ 6 semaines et 120&nbsp;000&nbsp;€ dans un grand cabinet.</div>
-                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                       class="btn-primary mt-6 block w-full text-center text-white font-semibold py-3.5 rounded-xl text-[15px]">Réserver un échange de 30 min</a>
+                    <div class="c"><strong>Prix exceptionnel pour une signature avant le 31 janvier 2027.</strong> Contre environ 6 semaines et 120&nbsp;000&nbsp;€ dans un grand cabinet.</div>
+                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-offre-bas-fonds" data-goatcounter-title="Réserver le diagnostic : bloc diagnostic (fonds)"
+                       class="btn-primary mt-6 block w-full text-center text-white font-semibold py-3.5 rounded-xl text-[15px]">Réserver mon diagnostic</a>
                 </div>
             </div>
         </div>
@@ -869,7 +892,7 @@
                         <div class="font-semibold text-lg mb-1">Choisissez un créneau</div>
                         <p class="text-sm text-slate-500 mb-6">Téléphone ou visioconférence (Meet / Teams)</p>
 
-                        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+                        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-contact-fonds" data-goatcounter-title="Réserver le diagnostic : bloc contact (fonds)"
                            class="btn-primary block w-full text-center text-white font-semibold py-4 rounded-xl text-[15px]">
                             Réserver en ligne →
                         </a>
@@ -945,7 +968,7 @@
 
     <!-- CTA collant mobile -->
     <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)]">
-        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
+        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-sticky-fonds" data-goatcounter-title="Réserver le diagnostic : barre mobile (fonds)"
            class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl">
             Réserver un échange · 30 min
         </a>
@@ -966,7 +989,7 @@
         document.querySelectorAll('[data-cal]').forEach(el => {
             el.setAttribute('data-cal-link', CAL_LINK);
             el.setAttribute('data-cal-config', '{"layout":"month_view"}');
-            el.setAttribute('data-goatcounter-click', 'clic-reserver-audit');
+            if (!el.hasAttribute('data-goatcounter-click')) el.setAttribute('data-goatcounter-click', 'rdv-autre-fonds');
         });
 
         // Menu mobile
