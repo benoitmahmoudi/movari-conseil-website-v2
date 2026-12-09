@@ -42,15 +42,8 @@
 - [Checklist 100 jours après un rachat](https://movari.fr/checklist-100-jours-apres-un-rachat.html) : la liste de contrôle des 100 premiers jours, en PDF de 2 pages.
 - [Monter un PMO post-acquisition en deux semaines](https://movari.fr/articles/monter-un-pmo-post-acquisition.html) : article.
 - [Reporting investisseur mensuel](https://movari.fr/articles/reporting-investisseur-mensuel.html) : article, ce qu'un fonds attend du reporting.
-
-## English
-
-- [Home (English)](https://movari.fr/en/)
-- [Investment funds](https://movari.fr/en/fonds.html)
-- [Business owners](https://movari.fr/en/entreprises.html)
-- [Improve performance](https://movari.fr/en/ameliorer-la-performance.html)
-- [Evaluate an acquisition](https://movari.fr/en/evaluer-une-acquisition.html)
-- [Prepare a sale](https://movari.fr/en/preparer-une-cession.html)
+- [Les 100 premiers jours après un rachat](https://movari.fr/articles/100-premiers-jours-apres-un-rachat.html) : article, six jalons (mandat, diagnostic, feuille de route, PMO, synergies, relais).
+- [Plan de création de valeur après un LBO](https://movari.fr/articles/plan-creation-de-valeur-apres-un-lbo.html) : article, choisir les leviers qui tiennent, les chiffrer et les piloter chaque mois.
 
 ## Interventions par ville
 
@@ -78,3 +71,14 @@
 - Benoît Mahmoudi, Movari Conseil, Lyon
 - Téléphone : 06 21 05 93 09
 - E-mail : contact@movari.fr
+
+## Optional
+
+- [Mentions légales](https://movari.fr/mentions-legales.html)
+- [Legal notice (English)](https://movari.fr/en/mentions-legales.html)
+- [Home (English)](https://movari.fr/en/)
+- [Investment funds](https://movari.fr/en/fonds.html)
+- [Business owners](https://movari.fr/en/entreprises.html)
+- [Improve performance](https://movari.fr/en/ameliorer-la-performance.html)
+- [Evaluate an acquisition](https://movari.fr/en/evaluer-une-acquisition.html)
+- [Prepare a sale](https://movari.fr/en/preparer-une-cession.html)
