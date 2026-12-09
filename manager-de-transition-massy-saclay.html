@@ -114,7 +114,8 @@
 }
     </script>
 
-    <link rel="icon" type="image/png" href="assets/logo-movari-conseil.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/favicon-64.png">
 
     <!-- Tailwind CSS via CDN -->
     <link rel="stylesheet" href="assets/tailwind.css">
@@ -358,6 +359,68 @@
         .lx-more a:hover { border-color: rgba(0,102,240,.4); color: var(--blue); }
 
     </style>
+    <style id="cv-offre">
+        /* Bloc offre : diagnostic des leviers de performance (lot conversion) */
+        .cv-offer { margin: 0 0 1.75rem; padding-top: 1.1rem; border-top: 1px solid #E2E8F0; max-width: 32rem; }
+        .cv-offer.cv-top { margin-top: 1.5rem; }
+        .cv-k { margin: 0 0 .5rem; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #0066F0; }
+        .cv-line { margin: 0; line-height: 1.15; color: #0A1F44; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
+        .cv-d { font-size: 1.5rem; }
+        .cv-dot { margin: 0 .55rem; color: #CBD5E1; font-weight: 400; }
+        .cv-p { white-space: nowrap; }
+        .cv-old { margin-right: .5rem; font-size: 1.2rem; font-weight: 400; color: #64748B; text-decoration-thickness: 1px; }
+        .cv-new { font-size: 2.1rem; color: #0066F0; font-variant-numeric: lining-nums tabular-nums; }
+        .cv-note { margin: .65rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        .cv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .cv-link { display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 0; font-size: 14px; color: #475569; text-decoration: underline; text-decoration-color: #CBD5E1; text-underline-offset: 4px; transition: color .2s; }
+        .cv-link:hover { color: #0066F0; }
+        .cv-link svg { width: 1.1rem; height: 1.1rem; color: #0066F0; }
+        @media (min-width: 640px) { .cv-link { align-self: center; margin-left: .75rem; } }
+        @media (max-width: 1023px) { .cv-c { margin-inline: auto; } }
+        .cv-d { white-space: nowrap; }
+        @media (max-width: 479px) { .cv-d { display: block; margin-bottom: .35rem; } .cv-dot { display: none; } }
+        /* Lots 1 et 2 du 09/12 : ligne sous le bouton, variante sombre, barre collante, ou j'interviens */
+        .cv-sub { margin: .7rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        @media (max-width: 1023px) { .cv-sub { text-align: center; } }
+        .cv-sub.cv-left { text-align: left; }
+        .cv-btn2 { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+        .cv-btn2 small { display: block; margin-top: .2rem; font-size: 12px; font-weight: 400; opacity: .9; }
+        .cv-dark .cv-offer, .cv-offer.cv-dark { border-top-color: rgba(255,255,255,.22); }
+        .cv-dark .cv-k { color: #93C5FD; }
+        .cv-dark .cv-line { color: #fff; }
+        .cv-dark .cv-new { color: #7FB2FF; }
+        .cv-dark .cv-old { color: #CBD5E1; }
+        .cv-dark .cv-dot { color: #64748B; }
+        .cv-dark .cv-note { color: #CBD5E1; }
+        .cv-dark .cv-sub { color: #CBD5E1; }
+        @media (max-width: 767px) { .cv-sticky { display: flex; gap: .6rem; padding-bottom: max(.75rem, env(safe-area-inset-bottom)) !important; } }
+        .cv-sticky .cv-s1 { flex: 1 1 auto; }
+        .cv-sticky .cv-s2 { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 0 1.1rem; border: 1px solid #CBD5E1; border-radius: 1rem; background: #fff; color: #0A1F44; font-weight: 700; font-size: .875rem; }
+        .cv-ou { max-width: 72rem; margin-inline: auto; padding: 3.5rem 1.25rem; }
+        @media (min-width: 768px) { .cv-ou { padding-inline: 2rem; } }
+        .cv-ou h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: #0A1F44; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.2; margin-top: .8rem; }
+        .cv-ou .cv-ou-intro { margin-top: .8rem; max-width: 40rem; font-size: 1rem; line-height: 1.7; color: #475569; }
+        .cv-ou .cv-grid { margin-top: 1.5rem; display: grid; gap: 1.1rem 2rem; grid-template-columns: 1fr; }
+        @media (min-width: 720px) { .cv-ou .cv-grid { grid-template-columns: repeat(3, 1fr); } }
+        .cv-ou .cv-grid h3 { font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #64748B; margin-bottom: .5rem; }
+        .cv-ou .cv-grid ul { list-style: none; margin: 0; padding: 0; }
+        .cv-ou .cv-grid li { margin: .25rem 0; font-size: .95rem; line-height: 1.45; }
+        .cv-ou .cv-grid a { color: #0066F0; }
+        .cv-ou .cv-grid a:hover { text-decoration: underline; }
+        .cv-res { background: #fff; border-block: 1px solid #F1F5F9; padding-block: 2.5rem; }
+        .cv-faq { max-width: 48rem; margin-inline: auto; padding: 3rem 1.25rem; }
+        .cv-faq h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: #0A1F44; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1rem; }
+        .cv-faq details { border-bottom: 1px solid #E2E8F0; padding: .9rem 0; }
+        .cv-faq summary { cursor: pointer; font-weight: 600; color: #0A1F44; }
+        .cv-faq .a { margin-top: .6rem; color: #475569; line-height: 1.65; font-size: .95rem; }
+        .cv-ou-fr { max-width: 72rem; margin: 2.5rem auto 0; padding-top: 1.5rem; border-top: 1px solid #E2E8F0; }
+    </style>
+    <style id="cv-soft">
+        .cv-soft { margin: 0 0 1.75rem; max-width: 32rem; font-size: 15px; line-height: 1.6; color: #475569; }
+        .cv-soft a { color: #0066F0; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+        @media (max-width: 1023px) { .cv-soft.cv-c { text-align: center; } }
+        .cv-dark .cv-soft { color: #CBD5E1; } .cv-dark .cv-soft a { color: #93C5FD; }
+    </style>
 </head>
 <body class="bg-[#FCFCFD] text-movari-ink antialiased">
 
@@ -366,7 +429,7 @@
         <div class="max-w-7xl mx-auto px-5 md:px-8">
             <div class="flex items-center justify-between h-[76px]">
                 <a href="index.html" class="flex items-center gap-x-3" aria-label="Movari Conseil, retour à l'accueil">
-                    <img src="assets/logo-movari-hd.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto">
+                    <img width="400" height="104" src="assets/logo-movari-400.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto">
                 </a>
 
                 <div class="hidden lg:flex items-center gap-x-9 text-[13.5px] font-medium text-slate-500">
@@ -427,7 +490,7 @@
                                     </span>
                                 </a>
                                 <div class="my-1.5 h-px bg-slate-100" aria-hidden="true"></div>
-                                <a href="index.html#prestations" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Diagnostic stratégique</a>
+                                <a href="diagnostic-leviers-de-performance.html" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Diagnostic des leviers de performance</a>
                                 <a href="index.html#prestations" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Plan stratégique</a>
                                 <a href="index.html#prestations" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Transformation &amp; PMO</a>
                                 <a href="manager-de-transition-lyon.html" class="block rounded-xl px-3 py-2 text-[13.5px] font-medium text-movari-ink hover:bg-slate-50 transition">Manager de transition à Lyon</a>
@@ -461,13 +524,13 @@
                     </div>
                     <a href="index.html#experience" class="nav-link">Expérience</a>
                     <a href="index.html#investissement" class="nav-link">Investissement</a>
-                    <a href="index.html#apropos" class="nav-link">À propos</a>
+                    <a href="benoit-mahmoudi.html" class="nav-link">À propos</a>
                 </div>
 
                 <div class="flex items-center gap-x-3">
                     <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                       class="btn-primary hidden sm:inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white rounded-xl">
-                        Faire le point · 30 min
+                       class="btn-primary hidden sm:inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white rounded-xl" data-goatcounter-click="rdv-nav-manager-de-transition-massy-saclay" data-goatcounter-title="Réserver un échange : menu du haut (manager-de-transition-massy-saclay)">
+                        Réserver · 30 min offertes
                     </a>
                     <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-slate-900" aria-label="Ouvrir le menu" aria-expanded="false">
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -490,6 +553,7 @@
                 <a href="index.html#prestations" class="py-2.5">Prestations</a>
                 <div class="ml-1 pl-3.5 border-l border-slate-200 flex flex-col mb-1">
                     <a href="ameliorer-la-performance.html" class="py-2 text-[14px] text-slate-500">Améliorer la performance</a>
+                    <a href="diagnostic-leviers-de-performance.html" class="py-2 text-[14px] text-slate-500">Diagnostic des leviers de performance</a>
                     <a href="evaluer-une-acquisition.html" class="py-2 text-[14px] text-slate-500">Évaluer une acquisition</a>
                     <a href="preparer-une-cession.html" class="py-2 text-[14px] text-slate-500">Préparer une cession</a>
                     <a href="manager-de-transition-lyon.html" class="py-2 text-[14px] text-slate-500">Manager de transition à Lyon</a>
@@ -498,10 +562,10 @@
                 </div>
                 <a href="index.html#experience" class="py-2.5">Expérience</a>
                 <a href="index.html#investissement" class="py-2.5">Investissement</a>
-                <a href="index.html#apropos" class="py-2.5">À propos</a>
+                <a href="benoit-mahmoudi.html" class="py-2.5">À propos</a>
                 <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                   class="btn-primary mt-3 inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white rounded-xl">
-                    Faire le point · 30 min
+                   class="btn-primary mt-3 inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white rounded-xl" data-goatcounter-click="rdv-menu-mobile-manager-de-transition-massy-saclay" data-goatcounter-title="Réserver un échange : menu mobile (manager-de-transition-massy-saclay)">
+                    Réserver un échange · 30 min offertes
                 </a>
             </div>
         </div>
@@ -514,7 +578,7 @@
         </div>
         <div class="relative lx-wrap pt-12 pb-16 md:pt-16 md:pb-24">
             <div class="lx-hero-grid">
-                <div class="text-center lg:text-left order-2 lg:order-1">
+                <div class="text-center lg:text-left order-1">
                     <div class="hero-in d1 inline-flex items-center gap-x-2.5 bg-white border border-slate-200 shadow-sm rounded-full px-4 py-1.5 mb-7">
                         <span class="relative flex h-2 w-2">
                             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60"></span>
@@ -523,28 +587,29 @@
                         <span class="text-[11px] font-semibold tracking-[0.12em] text-slate-600 uppercase">Manager de transition · Massy et Saclay</span>
                     </div>
                     <h1 class="hero-in d2 font-display font-semibold tracking-tight mb-6" style="font-size:clamp(1.8rem,3.9vw,2.9rem);line-height:1.12">
-                        Manager de transition à Massy et à Saclay : <span class="italic text-movari">passer de la recherche à l'entreprise qui tient</span>
+                        Manager de transition à Massy et à Saclay&nbsp;: <span class="italic text-movari">passer de la recherche à l'entreprise qui tient</span>
                     </h1>
                     <p class="hero-in d4 max-w-xl mx-auto lg:mx-0 text-lg md:text-xl text-slate-600 font-light leading-relaxed mb-8">Votre entreprise est née d'une innovation et grandit vite. Elle doit se structurer sans casser ce qui la distingue. Je prends en main l'organisation, la marge et le cash, pour une durée définie.</p>
+                    <div class="hero-in d4 cv-c cv-soft">Premier pas possible&nbsp;: un diagnostic de 4 jours sur vos leviers de marge et de cash. <a href="diagnostic-leviers-de-performance.html" data-goatcounter-click="diag-lien-manager-de-transition-massy-saclay" data-goatcounter-title="Voir le diagnostic : manager-de-transition-massy-saclay">Voir le diagnostic&nbsp;→</a></div>
                     <div class="hero-in d5 lx-btns lg:justify-start justify-center">
                         <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                           class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-9 py-4 text-base font-semibold text-white rounded-2xl">
-                            Faire le point · 30 min
-                        </a>
-                        <a href="tel:+33621059309" class="lx-btn2">
+                           class="btn-primary w-full sm:w-auto inline-flex flex-col items-center justify-center gap-x-2 px-9 py-4 text-base font-semibold text-white rounded-2xl" data-goatcounter-click="rdv-hero-manager-de-transition-massy-saclay" data-goatcounter-title="Réserver un échange : haut de page (manager-de-transition-massy-saclay)">
+                            Réserver un échange de 30 min<small style="display:block;margin-top:.2rem;font-size:12px;font-weight:400;opacity:.9;line-height:1.3">Premier échange offert, sans engagement</small>
+</a>
+                        <a href="tel:+33621059309" class="cv-link" data-goatcounter-click="tel-hero-manager-de-transition-massy-saclay" data-goatcounter-title="Appeler : haut de page (manager-de-transition-massy-saclay)">
                             <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
                             06&nbsp;21&nbsp;05&nbsp;93&nbsp;09
                         </a>
                     </div>
-                    <p class="hero-in d5 mt-7 text-[13px] text-slate-500">Basé à Lyon · Interventions dans l'Essonne et sur le plateau de Saclay, depuis Lyon</p>
+                    <p class="hero-in d5 mt-5 text-[13px] text-slate-500">Basé à Lyon · Interventions dans l'Essonne et sur le plateau de Saclay, depuis Lyon</p>
                 </div>
-                <div class="order-1 lg:order-2">
+                <div class="order-2">
                     <div class="hero-in d2 lx-photo">
                         <div class="frame" aria-hidden="true"></div>
-                        <img class="p" src="assets/photo-benoit-hero.jpg" alt="Benoît Mahmoudi, manager de transition à massy et saclay">
+                        <img fetchpriority="high" width="760" height="1009" class="p" src="assets/photo-benoit-hero.jpg" alt="Benoît Mahmoudi, manager de transition à massy et saclay">
                         <div class="ow">
                             <span class="text-[7.5px] font-medium tracking-wide text-slate-400 uppercase leading-none">Ex-</span>
-                            <img src="assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="w-[58px] h-auto">
+                            <img width="1529" height="178" src="assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="w-[58px] h-auto">
                         </div>
                     </div>
                 </div>
@@ -611,7 +676,7 @@
         <div class="lx-wrap">
             <div class="reveal lx-head center">
                 <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 02 · Comment se passe une mission</span>
-                <h2 class="lx-h2">Quatre étapes, un résultat qui reste.</h2>
+                <h2 class="lx-h2">Quatre étapes d'une mission de manager de transition à Massy-Saclay</h2>
             </div>
             <ol class="reveal lx-steps">
                 <li class="lx-step"><span class="lx-dot">1</span><h3>Un échange de 30 minutes</h3><p>Avec le fondateur ou la fondatrice.</p></li>
@@ -654,16 +719,16 @@
         <div class="lx-wrap">
             <div class="reveal lx-head center">
                 <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 03 · Ce que j'ai déjà fait</span>
-                <h2 class="lx-h2">Des résultats mesurés.</h2>
+                <h2 class="lx-h2">Résultats de missions de manager de transition</h2>
             </div>
             <div class="reveal-stagger reveal lx-stats">
                 <div>
                     <div class="n">+500 k€</div>
-                    <p class="l">De gains identifiés chez Urgo, laboratoire pharmaceutique : plan stratégique, nouveaux produits, business development</p>
+                    <p class="l">De gains identifiés dans un laboratoire pharmaceutique : plan stratégique, nouveaux produits, business development</p>
                 </div>
                 <div>
                     <div class="n">12 mois</div>
-                    <p class="l">Pour piloter la création de la filiale NUWARD (EDF), un projet technologique complexe sous forte exigence de reporting</p>
+                    <p class="l">Pour piloter la création d'une filiale nucléaire d'un grand groupe énergétique, un projet technologique complexe sous forte exigence de reporting</p>
                 </div>
                 <div>
                     <div class="n">300 k€</div>
@@ -677,7 +742,7 @@
         <div class="lx-wrap">
             <div class="reveal lx-head center">
                 <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> 04 · Questions fréquentes</span>
-                <h2 class="lx-h2">Vos questions</h2>
+                <h2 class="lx-h2">Vos questions sur un manager de transition à Massy-Saclay</h2>
             </div>
             <div class="reveal lx-faq">
                 <details>
@@ -703,7 +768,7 @@
     <section class="lx-sec" style="padding-block:2.5rem">
         <div class="lx-wrap" style="max-width:56rem">
             <div class="reveal lx-head center" style="margin-bottom:1.25rem">
-                <h2 class="lx-h2" style="margin-top:0;font-size:clamp(1.5rem,3vw,1.9rem)">Autres interventions</h2>
+                <h2 class="lx-h2" style="margin-top:0;font-size:clamp(1.5rem,3vw,1.9rem)">Autres interventions à Massy-Saclay et en France</h2>
             </div>
             <ul class="reveal space-y-2 text-[15px] text-center">
                 <li><a href="manager-de-transition-la-defense.html" class="text-movari hover:underline">Manager de transition à La Défense</a></li>
@@ -721,15 +786,15 @@
                 <p class="lx-sub" style="margin-inline:auto">Un échange de 30 minutes pour parler de votre croissance et de ce qui la freine. Si vous n'avez pas besoin de moi, je vous le dirai.</p>
                 <div class="lx-btns">
                     <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                       class="btn-primary inline-flex items-center justify-center px-9 py-4 text-base font-semibold text-white rounded-2xl">
-                        Réserver un créneau en ligne
-                    </a>
-                    <a href="tel:+33621059309" class="lx-btn2">
+                       class="btn-primary inline-flex flex-col items-center justify-center px-9 py-4 text-base font-semibold text-white rounded-2xl" data-goatcounter-click="rdv-contact-manager-de-transition-massy-saclay" data-goatcounter-title="Réserver un échange : bloc contact (manager-de-transition-massy-saclay)">
+                        Réserver un échange de 30 min<small style="display:block;margin-top:.2rem;font-size:12px;font-weight:400;opacity:.9;line-height:1.3">Premier échange offert, sans engagement</small>
+</a>
+                    <a href="tel:+33621059309" class="lx-btn2" data-goatcounter-click="tel-contact-manager-de-transition-massy-saclay" data-goatcounter-title="Appeler : bloc contact (manager-de-transition-massy-saclay)">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg>
                         Appeler le 06&nbsp;21&nbsp;05&nbsp;93&nbsp;09
                     </a>
                 </div>
-                <p class="alt">Ou écrivez-moi : <a href="mailto:contact@movari.fr?subject=%C3%89change%20de%2030%20min%20%3A%20manager%20de%20transition%20%C3%A0%20Massy%20et%20Saclay">contact@movari.fr</a> · Réponse sous 24 h.</p>
+                <p class="alt">Ou écrivez-moi : <a href="mailto:contact@movari.fr?subject=%C3%89change%20de%2030%20min%20%3A%20manager%20de%20transition%20%C3%A0%20Massy%20et%20Saclay" data-goatcounter-click="mail-contact-manager-de-transition-massy-saclay" data-goatcounter-title="Écrire : bloc contact (manager-de-transition-massy-saclay)">contact@movari.fr</a> · Réponse sous 24 h.</p>
             </div>
         </div>
     </section>
@@ -740,7 +805,7 @@
         <div class="max-w-6xl mx-auto px-5 md:px-8 pt-14 pb-10">
             <div class="flex flex-col md:flex-row gap-y-10 md:items-start md:justify-between">
                 <div>
-                    <img src="assets/logo-movari-hd.png" alt="Movari Conseil" class="h-10 brightness-0 invert opacity-90 mb-5">
+                    <img loading="lazy" width="400" height="104" src="assets/logo-movari-400.png" alt="Movari Conseil" class="h-10 brightness-0 invert opacity-90 mb-5 w-auto">
                     <div class="max-w-xs leading-relaxed">
                         SASU au capital de 1 000 €<br>
                         SIRET 892 384 751 000 12<br>
@@ -751,8 +816,8 @@
                 <div class="grid grid-cols-2 gap-x-14 gap-y-8">
                     <div>
                         <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Contact</div>
-                        <a href="tel:+33621059309" class="block hover:text-white mb-1.5 transition">06&nbsp;21&nbsp;05&nbsp;93&nbsp;09</a>
-                        <a href="mailto:contact@movari.fr" class="block hover:text-white mb-1.5 transition">contact@movari.fr</a>
+                        <a href="tel:+33621059309" class="block hover:text-white mb-1.5 transition" data-goatcounter-click="tel-footer-manager-de-transition-massy-saclay" data-goatcounter-title="Appeler : pied de page (manager-de-transition-massy-saclay)">06&nbsp;21&nbsp;05&nbsp;93&nbsp;09</a>
+                        <a href="mailto:contact@movari.fr" class="block hover:text-white mb-1.5 transition" data-goatcounter-click="mail-footer-manager-de-transition-massy-saclay" data-goatcounter-title="Écrire : pied de page (manager-de-transition-massy-saclay)">contact@movari.fr</a>
                         <a href="https://www.linkedin.com/in/benoitmahmoudi" target="_blank" rel="noopener" class="block hover:text-white transition">LinkedIn ↗</a>
                     </div>
                     <div>
@@ -771,6 +836,12 @@
                 <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Île-de-France</span><a href="manager-de-transition-la-defense.html" class="hover:text-white transition">Manager de transition à La Défense</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-versailles.html" class="hover:text-white transition">Manager de transition à Versailles</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-massy-saclay.html" class="hover:text-white transition">Manager de transition à Massy-Saclay</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-roissy.html" class="hover:text-white transition">Manager de transition à Roissy</a></div>
             </div>
 <!-- /interventions -->
+<!-- ressources -->
+            <div class="border-t border-white/10 mt-6 pt-6 text-[13px] leading-relaxed">
+                <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Ressources</div>
+                <div class="flex flex-wrap gap-x-2 gap-y-1.5"><a href="operating-partner-lyon.html" class="hover:text-white transition">Operating partner Lyon</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="combien-coute-un-manager-de-transition.html" class="hover:text-white transition">Combien coûte un manager de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-ou-consultant.html" class="hover:text-white transition">Manager de transition ou consultant</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="checklist-100-jours-apres-un-rachat.html" class="hover:text-white transition">Checklist 100 jours</a></div>
+            </div>
+<!-- /ressources -->
 
             <div class="border-t border-white/10 mt-12 pt-6 text-xs text-slate-500 flex flex-col md:flex-row gap-y-2 md:items-center md:justify-between">
                 <div>© 2026 Movari Conseil. Tous droits réservés.</div>
@@ -778,6 +849,7 @@
                     <a href="index.html" class="hover:text-white transition">Accueil</a>
                     <a href="etudes-de-cas.html" class="hover:text-white transition">Études de cas</a>
                     <a href="articles/" class="hover:text-white transition">Articles</a>
+                    <a href="benoit-mahmoudi.html" class="hover:text-white transition">À propos</a>
                     <a href="mentions-legales.html" class="hover:text-white transition">Mentions légales</a>
                 </div>
             </div>
@@ -785,11 +857,9 @@
     </footer>
 
     <!-- CTA collant mobile -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)]">
-        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-           class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl">
-            Faire le point · 30 min
-        </a>
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)] cv-sticky">
+        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="btn-primary cv-s1 cv-btn2 text-white font-bold py-2.5 text-sm rounded-2xl" data-goatcounter-click="rdv-sticky-manager-de-transition-massy-saclay" data-goatcounter-title="Réserver un échange : barre mobile (manager-de-transition-massy-saclay)">Réserver<small>30 min offertes</small></a>
+        <a href="tel:+33621059309" class="cv-s2" data-goatcounter-click="tel-sticky-manager-de-transition-massy-saclay" data-goatcounter-title="Appeler : barre mobile (manager-de-transition-massy-saclay)">Appeler</a>
     </div>
     <div class="md:hidden h-[68px]" aria-hidden="true"><!-- compense le CTA collant --></div>
 
@@ -807,7 +877,7 @@
         document.querySelectorAll('[data-cal]').forEach(el => {
             el.setAttribute('data-cal-link', CAL_LINK);
             el.setAttribute('data-cal-config', '{"layout":"month_view"}');
-            el.setAttribute('data-goatcounter-click', 'clic-reserver-audit');
+            if (!el.hasAttribute('data-goatcounter-click')) el.setAttribute('data-goatcounter-click', 'rdv-autre-manager-de-transition-massy-saclay');
         });
 
         // Menu mobile

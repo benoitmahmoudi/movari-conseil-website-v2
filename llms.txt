@@ -13,10 +13,10 @@
 
 ## Résultats publiés
 
-- 400 M€ : Cegid, éditeur de logiciels, plan groupe et intégration des sociétés acquises.
+- 400 M€ de chiffre d'affaires : groupe éditeur de logiciels, plan de transformation du groupe et intégration des sociétés acquises.
 - 300 k€ de cash libéré, délai de paiement réduit de 14 jours, sur un réseau multi-sites sous LBO.
 - 82 % d'interventions à l'heure, contre 68 % au départ.
-- +25 % de chiffre d'affaires dans une filiale de Generali.
+- +25 % de chiffre d'affaires dans une filiale d'un grand groupe d'assurance.
 
 ## Pages principales
 
@@ -25,6 +25,32 @@
 - [Pour les dirigeants d'entreprise](https://movari.fr/entreprises.html)
 - [Études de cas](https://movari.fr/etudes-de-cas.html)
 - [Articles](https://movari.fr/articles/)
+- [Benoît Mahmoudi, manager de transition](https://movari.fr/benoit-mahmoudi.html) : parcours, méthode et références.
+
+## Offres et services
+
+- [Diagnostic des leviers de performance](https://movari.fr/diagnostic-leviers-de-performance.html) : diagnostic de 4 jours, 3 900 € HT au lieu de 5 200 € HT pour une signature avant le 31 janvier 2027.
+- [Améliorer la performance](https://movari.fr/ameliorer-la-performance.html) : marge, cash et croissance des PME et ETI.
+- [Évaluer une acquisition](https://movari.fr/evaluer-une-acquisition.html) : revue avant signature, go ou no-go.
+- [Préparer une cession](https://movari.fr/preparer-une-cession.html) : préparer la vente au meilleur prix.
+- [Operating partner à Lyon](https://movari.fr/operating-partner-lyon.html) : accompagnement des participations d'un fonds, du plan de création de valeur au reporting.
+
+## Ressources
+
+- [Combien coûte un manager de transition](https://movari.fr/combien-coute-un-manager-de-transition.html) : tarifs journaliers du marché, facteurs de prix et exemple de budget.
+- [Manager de transition ou consultant](https://movari.fr/manager-de-transition-ou-consultant.html) : les différences de rôle, de responsabilité et de durée.
+- [Checklist 100 jours après un rachat](https://movari.fr/checklist-100-jours-apres-un-rachat.html) : la liste de contrôle des 100 premiers jours, en PDF de 2 pages.
+- [Monter un PMO post-acquisition en deux semaines](https://movari.fr/articles/monter-un-pmo-post-acquisition.html) : article.
+- [Reporting investisseur mensuel](https://movari.fr/articles/reporting-investisseur-mensuel.html) : article, ce qu'un fonds attend du reporting.
+
+## English
+
+- [Home (English)](https://movari.fr/en/)
+- [Investment funds](https://movari.fr/en/fonds.html)
+- [Business owners](https://movari.fr/en/entreprises.html)
+- [Improve performance](https://movari.fr/en/ameliorer-la-performance.html)
+- [Evaluate an acquisition](https://movari.fr/en/evaluer-une-acquisition.html)
+- [Prepare a sale](https://movari.fr/en/preparer-une-cession.html)
 
 ## Interventions par ville
 

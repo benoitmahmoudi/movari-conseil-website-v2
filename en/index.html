@@ -3,15 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Transition Manager &amp; Transformation Program Director in Lyon, France | Movari Conseil</title>
+    <title>Transition Manager &amp; Program Director | Movari Conseil</title>
     <meta name="description" content="Transition manager and transformation program director, ex-Oliver Wyman. Value creation after acquisition, for mid-cap CEOs and investment funds.">
     <meta name="robots" content="index, follow">
-    <meta name="keywords" content="strategy consultant, strategy consulting, strategic plan, transformation, PMO, private equity, executive seminar, Benoît Mahmoudi, Movari Conseil, Lyon, France">
 
     <!-- Open Graph (aperçu LinkedIn / réseaux) -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://movari.fr/en/">
-    <meta property="og:title" content="Movari Conseil · Strategy &amp; Transformation">
+    <meta property="og:title" content="Transition Manager &amp; Program Director | Movari Conseil">
     <meta property="og:description" content="A transition manager, ex-Oliver Wyman, working alongside mid-cap CEOs and investment funds after an acquisition.">
     <meta property="og:image" content="https://movari.fr/assets/og-movari.png">
     <meta property="og:image:width" content="1200">
@@ -30,6 +29,7 @@
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
+      "@id": "https://movari.fr/#organisation",
       "name": "Movari Conseil",
       "description": "Strategy and transformation consulting for SME and mid-cap CEOs and investment funds. Senior ex-Oliver Wyman consultant.",
       "url": "https://movari.fr/en/",
@@ -65,7 +65,8 @@
     }
     </script>
 
-    <link rel="icon" type="image/png" href="../assets/logo-movari-conseil.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/favicon-64.png">
 
     <!-- Tailwind CSS via CDN -->
     <link rel="stylesheet" href="../assets/tailwind.css">
@@ -161,6 +162,62 @@
         /* ——— Guillemet décoratif témoignages ——— */
         .quote-mark { font-family: 'Playfair Display', serif; font-size: 4.5rem; line-height: 1; color: rgba(0,102,240,.16); }
     </style>
+    <style id="cv-offre">
+        /* Bloc offre : diagnostic des leviers de performance (lot conversion) */
+        .cv-offer { margin: 0 0 1.75rem; padding-top: 1.1rem; border-top: 1px solid #E2E8F0; max-width: 32rem; }
+        .cv-offer.cv-top { margin-top: 1.5rem; }
+        .cv-k { margin: 0 0 .5rem; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #0066F0; }
+        .cv-line { margin: 0; line-height: 1.15; color: #0A1F44; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
+        .cv-d { font-size: 1.5rem; }
+        .cv-dot { margin: 0 .55rem; color: #CBD5E1; font-weight: 400; }
+        .cv-p { white-space: nowrap; }
+        .cv-old { margin-right: .5rem; font-size: 1.2rem; font-weight: 400; color: #64748B; text-decoration-thickness: 1px; }
+        .cv-new { font-size: 2.1rem; color: #0066F0; font-variant-numeric: lining-nums tabular-nums; }
+        .cv-note { margin: .65rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        .cv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .cv-link { display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 0; font-size: 14px; color: #475569; text-decoration: underline; text-decoration-color: #CBD5E1; text-underline-offset: 4px; transition: color .2s; }
+        .cv-link:hover { color: #0066F0; }
+        .cv-link svg { width: 1.1rem; height: 1.1rem; color: #0066F0; }
+        @media (min-width: 640px) { .cv-link { align-self: center; margin-left: .75rem; } }
+        @media (max-width: 1023px) { .cv-c { margin-inline: auto; } }
+        .cv-d { white-space: nowrap; }
+        @media (max-width: 479px) { .cv-d { display: block; margin-bottom: .35rem; } .cv-dot { display: none; } }
+        /* Lots 1 et 2 du 09/12 : ligne sous le bouton, variante sombre, barre collante, ou j'interviens */
+        .cv-sub { margin: .7rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        @media (max-width: 1023px) { .cv-sub { text-align: center; } }
+        .cv-sub.cv-left { text-align: left; }
+        .cv-btn2 { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+        .cv-btn2 small { display: block; margin-top: .2rem; font-size: 12px; font-weight: 400; opacity: .9; }
+        .cv-dark .cv-offer, .cv-offer.cv-dark { border-top-color: rgba(255,255,255,.22); }
+        .cv-dark .cv-k { color: #93C5FD; }
+        .cv-dark .cv-line { color: #fff; }
+        .cv-dark .cv-new { color: #7FB2FF; }
+        .cv-dark .cv-old { color: #CBD5E1; }
+        .cv-dark .cv-dot { color: #64748B; }
+        .cv-dark .cv-note { color: #CBD5E1; }
+        .cv-dark .cv-sub { color: #CBD5E1; }
+        @media (max-width: 767px) { .cv-sticky { display: flex; gap: .6rem; padding-bottom: max(.75rem, env(safe-area-inset-bottom)) !important; } }
+        .cv-sticky .cv-s1 { flex: 1 1 auto; }
+        .cv-sticky .cv-s2 { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 0 1.1rem; border: 1px solid #CBD5E1; border-radius: 1rem; background: #fff; color: #0A1F44; font-weight: 700; font-size: .875rem; }
+        .cv-ou { max-width: 72rem; margin-inline: auto; padding: 3.5rem 1.25rem; }
+        @media (min-width: 768px) { .cv-ou { padding-inline: 2rem; } }
+        .cv-ou h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: #0A1F44; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.2; margin-top: .8rem; }
+        .cv-ou .cv-ou-intro { margin-top: .8rem; max-width: 40rem; font-size: 1rem; line-height: 1.7; color: #475569; }
+        .cv-ou .cv-grid { margin-top: 1.5rem; display: grid; gap: 1.1rem 2rem; grid-template-columns: 1fr; }
+        @media (min-width: 720px) { .cv-ou .cv-grid { grid-template-columns: repeat(3, 1fr); } }
+        .cv-ou .cv-grid h3 { font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #64748B; margin-bottom: .5rem; }
+        .cv-ou .cv-grid ul { list-style: none; margin: 0; padding: 0; }
+        .cv-ou .cv-grid li { margin: .25rem 0; font-size: .95rem; line-height: 1.45; }
+        .cv-ou .cv-grid a { color: #0066F0; }
+        .cv-ou .cv-grid a:hover { text-decoration: underline; }
+        .cv-res { background: #fff; border-block: 1px solid #F1F5F9; padding-block: 2.5rem; }
+        .cv-faq { max-width: 48rem; margin-inline: auto; padding: 3rem 1.25rem; }
+        .cv-faq h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: #0A1F44; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1rem; }
+        .cv-faq details { border-bottom: 1px solid #E2E8F0; padding: .9rem 0; }
+        .cv-faq summary { cursor: pointer; font-weight: 600; color: #0A1F44; }
+        .cv-faq .a { margin-top: .6rem; color: #475569; line-height: 1.65; font-size: .95rem; }
+        .cv-ou-fr { max-width: 72rem; margin: 2.5rem auto 0; padding-top: 1.5rem; border-top: 1px solid #E2E8F0; }
+    </style>
 </head>
 <body class="bg-[#FCFCFD] text-movari-ink antialiased">
 
@@ -169,7 +226,7 @@
         <div class="max-w-7xl mx-auto px-5 md:px-8">
             <div class="flex items-center justify-between h-[76px]">
                 <a href="#" class="flex items-center gap-x-3" aria-label="Movari Conseil, back to top">
-                    <img src="../assets/logo-movari-hd.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto">
+                    <img width="400" height="104" src="../assets/logo-movari-400.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto">
                 </a>
 
                 <div class="hidden lg:flex items-center gap-x-9 text-[13.5px] font-medium text-slate-500">
@@ -269,7 +326,7 @@
                     <a href="../index.html" hreflang="fr" aria-label="Version française du site"
                        class="inline-flex items-center justify-center px-3 py-2 text-[12.5px] font-semibold tracking-wide text-slate-500 border border-slate-200 rounded-lg hover:text-movari hover:border-movari/40 transition">FR</a>
                     <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                       class="btn-primary hidden sm:inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white rounded-xl">
+                       class="btn-primary hidden sm:inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white rounded-xl" data-goatcounter-click="rdv-nav-en-accueil" data-goatcounter-title="Réserver le diagnostic : menu du haut (en-accueil)">
                         30-min call
                     </a>
                     <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-slate-900" aria-label="Open menu" aria-expanded="false">
@@ -301,7 +358,7 @@
                 <a href="#apropos" class="py-2.5">About</a>
                 <a href="../index.html" hreflang="fr" class="py-2.5">Version française · FR</a>
                 <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                   class="btn-primary mt-3 inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white rounded-xl">
+                   class="btn-primary mt-3 inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white rounded-xl" data-goatcounter-click="rdv-menu-mobile-en-accueil" data-goatcounter-title="Réserver le diagnostic : menu mobile (en-accueil)">
                     Book a 30-min call
                 </a>
             </div>
@@ -336,12 +393,12 @@
                         Former Oliver Wyman consultant, I work from diagnosis to execution.
                     </p>
                     <p class="hero-in d4 max-w-xl mx-auto lg:mx-0 text-[15px] text-slate-500 leading-relaxed mb-8">
-                        &euro;300k of cash released across a multi-site network under LBO.
+                        Transition manager, program director or transformation director: margin, cash and change programs.
                     </p>
 
                     <div class="hero-in d5 flex flex-col sm:flex-row items-center lg:justify-start justify-center gap-4">
                         <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                           class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-10 py-4 text-lg font-semibold text-white rounded-2xl">
+                           class="btn-primary w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-10 py-4 text-lg font-semibold text-white rounded-2xl" data-goatcounter-click="rdv-hero-en-accueil" data-goatcounter-title="Réserver le diagnostic : haut de page (en-accueil)">
                             Let's talk about your challenge
                         </a>
                     </div>
@@ -376,14 +433,14 @@
                             <span class="block w-2.5 rounded-t bg-movari/30" style="height:40px"></span>
                             <span class="block w-2.5 rounded-t bg-movari/40" style="height:58px"></span>
                         </div>
-                        <img src="../assets/photo-benoit-hero.jpg"
+                        <img fetchpriority="high" width="760" height="1009" src="../assets/photo-benoit-hero.jpg"
                              alt="Benoît Mahmoudi, strategy consultant and founder of Movari Conseil"
                              class="relative w-full rounded-[2rem] object-cover shadow-2xl shadow-slate-300/50 ring-1 ring-slate-900/5"
                              style="aspect-ratio: 3 / 4; object-position: center 15%;">
                         <!-- Badge crédential superposé : logo Oliver Wyman (toujours compact) -->
                         <div class="absolute bottom-3 lg:bottom-4 left-1/2 -translate-x-1/2 lg:left-auto lg:right-4 lg:translate-x-0 bg-white/95 backdrop-blur shadow-lg rounded-xl px-3 py-2 flex items-center gap-x-1.5 whitespace-nowrap">
                             <span class="text-[7.5px] font-medium tracking-wide text-slate-400 uppercase leading-none">Ex-</span>
-                            <img src="../assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="w-[58px] h-auto">
+                            <img width="1529" height="178" src="../assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="w-[58px] h-auto">
                         </div>
                     </div>
                 </div>
@@ -398,13 +455,13 @@
             <div class="flex flex-col md:flex-row items-center justify-center gap-x-10 gap-y-5">
                 <div class="text-[11px] font-semibold tracking-[0.14em] uppercase text-slate-400 whitespace-nowrap">Trusted by</div>
                 <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
-                    <img src="../assets/logos/cegid.png" alt="Cegid" class="client-logo h-7 w-auto">
-                    <img src="../assets/logos/nuward.svg" alt="NUWARD" class="client-logo h-6 w-auto">
-                    <img src="../assets/logos/panzani.png" alt="Panzani" class="client-logo h-7 w-auto">
-                    <span class="client-logo inline-flex items-center gap-x-1.5"><img src="../assets/logos/safetykleen.png" alt="" class="h-6 w-auto"><span class="text-[15px] font-bold tracking-tight text-[#0B1437]">safetykleen</span></span>
-                    <img src="../assets/logos/urgo.svg" alt="Urgo" class="client-logo h-[18px] w-auto">
-                    <img src="../assets/logos/generali.png" alt="Generali" class="client-logo h-[18px] w-auto">
-                    <img src="../assets/logos/fashioncube.png" alt="Fashion Cube (Groupe Mulliez)" class="client-logo h-7 w-auto">
+                    <img loading="lazy" width="646" height="286" src="../assets/logos/cegid.png" alt="Cegid" class="client-logo h-7 w-auto">
+                    <img loading="lazy" width="506" height="162" src="../assets/logos/nuward.svg" alt="NUWARD" class="client-logo h-6 w-auto">
+                    <img loading="lazy" width="106" height="56" src="../assets/logos/panzani.png" alt="Panzani" class="client-logo h-7 w-auto">
+                    <span class="client-logo inline-flex items-center gap-x-1.5"><img loading="lazy" width="807" height="807" src="../assets/logos/safetykleen.png" alt="" class="h-6 w-auto"><span class="text-[15px] font-bold tracking-tight text-[#0B1437]">safetykleen</span></span>
+                    <img loading="lazy" width="192" height="40" src="../assets/logos/urgo.svg" alt="Urgo" class="client-logo h-[18px] w-auto">
+                    <img loading="lazy" width="120" height="22" src="../assets/logos/generali.png" alt="Generali" class="client-logo h-[18px] w-auto">
+                    <img loading="lazy" width="2642" height="1459" src="../assets/logos/fashioncube.png" alt="Fashion Cube (Groupe Mulliez)" class="client-logo h-7 w-auto">
                 </div>
             </div>
         </div>
@@ -413,18 +470,10 @@
     <!-- ════════ BANDEAU CHIFFRES ════════ -->
     <div class="bg-white border-b border-slate-100 py-10">
         <div class="max-w-6xl mx-auto px-5 md:px-8">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-6 text-center">
+            <div class="grid grid-cols-2 gap-y-8 gap-x-6 text-center max-w-2xl mx-auto">
                 <div>
                     <div class="font-display stat-num text-3xl md:text-4xl font-semibold text-movari">€400M</div>
                     <p class="mt-1.5 text-[13px] text-slate-500 leading-snug">Cegid, software publisher: group plan and integration of acquired companies</p>
-                </div>
-                <div>
-                    <div class="font-display stat-num text-3xl md:text-4xl font-semibold text-movari">€300k</div>
-                    <p class="mt-1.5 text-[13px] text-slate-500 leading-snug">Cash released, payment terms cut by 14 days, multi-site network under LBO</p>
-                </div>
-                <div>
-                    <div class="font-display stat-num text-3xl md:text-4xl font-semibold text-movari">82%</div>
-                    <p class="mt-1.5 text-[13px] text-slate-500 leading-snug">On-time interventions, up from 68%</p>
                 </div>
                 <div>
                     <div class="font-display stat-num text-3xl md:text-4xl font-semibold text-movari">+25%</div>
@@ -526,7 +575,7 @@
             <div class="reveal mb-8 p-7 md:p-8 bg-gradient-to-br from-slate-50 to-white border border-slate-200/80 rounded-3xl">
                 <div class="flex flex-wrap items-center gap-x-3 gap-y-2 font-display text-xl md:text-2xl font-semibold tracking-tight mb-4">
                     Strategy consultant ·
-                    <img src="../assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="h-5 w-auto inline-block">
+                    <img loading="lazy" width="1529" height="178" src="../assets/logos/oliverwyman.svg" alt="Oliver Wyman" class="h-5 w-auto inline-block">
                     <span class="text-slate-400 font-sans text-base font-normal">2010-2012</span>
                 </div>
                 <div class="grid md:grid-cols-2 gap-x-10 gap-y-2 text-[14px] text-slate-600 leading-relaxed">
@@ -547,15 +596,15 @@
                     <div class="flex justify-between items-start gap-4 mb-3.5">
                         <div>
                             <div class="font-semibold text-[15px]">Safetykleen Europe <span class="text-slate-400 font-normal">(industrial services, international)</span></div>
-                            <div class="text-xs text-slate-500 mt-0.5">Led an operational excellence program · about 2 years</div>
+                            <div class="text-xs text-slate-500 mt-0.5">Led an operational excellence program</div>
                         </div>
                         <span class="inline-flex items-center gap-x-1.5 flex-shrink-0 mt-0.5">
-                            <img src="../assets/logos/safetykleen.png" alt="" class="h-5 w-auto">
+                            <img loading="lazy" width="807" height="807" src="../assets/logos/safetykleen.png" alt="" class="h-5 w-auto">
                             <span class="text-[13px] font-bold tracking-tight text-[#0B1437]">safetykleen</span>
                         </span>
                     </div>
                     <ul class="space-y-1.5 text-slate-600 text-[13.5px] leading-relaxed">
-                        <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Field diagnostic across multiple branches, then a roadmap of 8 workstreams (cash, standardization, planning, KPIs, HR)</li>
+                        <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Field diagnostic across multiple branches, then a prioritized roadmap and steering of its roll-out</li>
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Program steering and governance, reporting to the executive committee (COMEX)</li>
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Process optimization and rollout of a new operating model across branches, with measured gains</li>
                     </ul>
@@ -566,7 +615,7 @@
                             <div class="font-semibold text-[15px]">EDF · Creation of the NUWARD subsidiary <span class="text-slate-400 font-normal">(nuclear SMR)</span></div>
                             <div class="text-xs text-slate-500 mt-0.5">Project Manager, CEO Office · 12 months</div>
                         </div>
-                        <img src="../assets/logos/edf.png" alt="EDF" class="h-6 w-auto object-contain flex-shrink-0" loading="lazy">
+                        <img width="120" height="52" src="../assets/logos/edf.png" alt="EDF" class="h-6 w-auto object-contain flex-shrink-0" loading="lazy">
                     </div>
                     <ul class="space-y-1.5 text-slate-600 text-[13.5px] leading-relaxed">
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Steered the creation of the small modular reactor subsidiary</li>
@@ -579,9 +628,9 @@
                     <div class="flex justify-between items-start gap-4 mb-3.5">
                         <div>
                             <div class="font-semibold text-[15px]">Panzani · Acquisition by CVC <span class="text-slate-400 font-normal">(private equity)</span></div>
-                            <div class="text-xs text-slate-500 mt-0.5">PMO &amp; gains identification · 12 months</div>
+                            <div class="text-xs text-slate-500 mt-0.5">PMO &amp; gains identification</div>
                         </div>
-                        <img src="../assets/logos/panzani.png" alt="Panzani" class="h-7 w-auto object-contain flex-shrink-0" loading="lazy">
+                        <img width="106" height="56" src="../assets/logos/panzani.png" alt="Panzani" class="h-7 w-auto object-contain flex-shrink-0" loading="lazy">
                     </div>
                     <ul class="space-y-1.5 text-slate-600 text-[13.5px] leading-relaxed">
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Deployed the post-acquisition PMO</li>
@@ -596,7 +645,7 @@
                             <div class="font-semibold text-[15px]">Fashion Cube <span class="text-slate-400 font-normal">(Mulliez Group)</span></div>
                             <div class="text-xs text-slate-500 mt-0.5">Transformation PMO · 12 months</div>
                         </div>
-                        <img src="../assets/logos/fashioncube.png" alt="Fashion Cube" class="h-7 w-auto object-contain flex-shrink-0" loading="lazy">
+                        <img width="2642" height="1459" src="../assets/logos/fashioncube.png" alt="Fashion Cube" class="h-7 w-auto object-contain flex-shrink-0" loading="lazy">
                     </div>
                     <ul class="space-y-1.5 text-slate-600 text-[13.5px] leading-relaxed">
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Led the group's transformation plan</li>
@@ -611,7 +660,7 @@
                             <div class="font-semibold text-[15px]">Generali · Wealth management <span class="text-slate-400 font-normal">(group subsidiary)</span></div>
                             <div class="text-xs text-slate-500 mt-0.5">Head of Development &amp; Strategy of the subsidiary · 3.5 years</div>
                         </div>
-                        <img src="../assets/logos/generali.png" alt="Generali" class="h-4 w-auto object-contain flex-shrink-0 mt-1" loading="lazy">
+                        <img width="120" height="22" src="../assets/logos/generali.png" alt="Generali" class="h-4 w-auto object-contain flex-shrink-0 mt-1" loading="lazy">
                     </div>
                     <ul class="space-y-1.5 text-slate-600 text-[13.5px] leading-relaxed">
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Led the subsidiary's development and strategy (P&amp;L responsibility)</li>
@@ -641,7 +690,7 @@
                             <div class="font-semibold text-[15px]">Cegid · Software company <span class="text-slate-400 font-normal">(2,250 employees)</span></div>
                             <div class="text-xs text-slate-500 mt-0.5">Project Manager, CEO Office · 1 year</div>
                         </div>
-                        <img src="../assets/logos/cegid.png" alt="Cegid" class="h-6 w-auto object-contain flex-shrink-0" loading="lazy">
+                        <img width="646" height="286" src="../assets/logos/cegid.png" alt="Cegid" class="h-6 w-auto object-contain flex-shrink-0" loading="lazy">
                     </div>
                     <ul class="space-y-1.5 text-slate-600 text-[13.5px] leading-relaxed">
                         <li class="flex gap-2"><span class="mt-[7px] block w-1.5 h-1.5 bg-movari rounded-full flex-shrink-0" aria-hidden="true"></span> Steered the group's transformation plan</li>
@@ -654,9 +703,9 @@
             <div class="reveal mt-10">
                 <div class="text-center text-[11px] font-semibold tracking-[0.14em] uppercase text-slate-400 mb-5">Other clients &amp; contexts</div>
                 <div class="flex flex-wrap items-center justify-center gap-x-9 gap-y-4">
-                    <img src="../assets/logos/grdf.png" alt="GRDF" class="client-logo h-8 w-auto">
-                    <img src="../assets/logos/apax.svg" alt="APAX Partners" class="client-logo h-5 w-auto">
-                    <img src="../assets/logos/chocpartners.png" alt="CHOC Partners" class="client-logo h-5 w-auto">
+                    <img loading="lazy" width="246" height="136" src="../assets/logos/grdf.png" alt="GRDF" class="client-logo h-8 w-auto">
+                    <img loading="lazy" width="2040" height="664" src="../assets/logos/apax.svg" alt="APAX Partners" class="client-logo h-5 w-auto">
+                    <img loading="lazy" width="600" height="180" src="../assets/logos/chocpartners.png" alt="CHOC Partners" class="client-logo h-5 w-auto">
                     <span class="text-xs text-slate-400 italic">+ international missions</span>
                 </div>
             </div>
@@ -676,7 +725,7 @@
             <div class="reveal grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
                 <!-- Charlotte Corgier -->
                 <div class="card-hover border border-slate-200/80 rounded-3xl p-8 bg-white flex flex-col items-center text-center">
-                    <img src="../assets/experts/charlotte-corgier.jpg" alt="Photo of Charlotte Corgier" class="w-28 h-28 rounded-full object-cover border border-slate-200 mb-5 flex-shrink-0">
+                    <img loading="lazy" width="600" height="600" src="../assets/experts/charlotte-corgier.jpg" alt="Photo of Charlotte Corgier" class="w-28 h-28 rounded-full object-cover border border-slate-200 mb-5 flex-shrink-0">
                     <div class="font-semibold text-[15px]">Charlotte Corgier</div>
                     <div class="text-[12.5px] text-movari font-medium mt-1 mb-3">Services procurement &amp; contracts · Founder of OPSHAPE</div>
                     <p class="text-[13.5px] text-slate-600 leading-relaxed">Led procurement for 5 years at Cegid, then 6 years at Olympique Lyonnais, from Groupama Stadium to the construction and opening of LDLC Arena, through to the Paris 2024 Olympic matches.</p>
@@ -684,7 +733,7 @@
                     <ul class="mt-5 space-y-2 text-left text-[13px] text-slate-600 leading-snug w-full"><li class="flex gap-2.5"><span class="mt-[7px] w-1.5 h-1.5 rounded-full bg-movari flex-shrink-0" aria-hidden="true"></span><span>Tenders, negotiation and contracting</span></li><li class="flex gap-2.5"><span class="mt-[7px] w-1.5 h-1.5 rounded-full bg-movari flex-shrink-0" aria-hidden="true"></span><span>Supplier management, costs and performance</span></li><li class="flex gap-2.5"><span class="mt-[7px] w-1.5 h-1.5 rounded-full bg-movari flex-shrink-0" aria-hidden="true"></span><span>Training in procurement and supplier relations</span></li></ul>
                     <div class="hairline w-full my-5" aria-hidden="true"></div>
                     <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[11px] text-slate-400 font-medium">
-                        <img src="../assets/logos/cegid.png" alt="Cegid" class="client-logo h-4 w-auto">
+                        <img loading="lazy" width="646" height="286" src="../assets/logos/cegid.png" alt="Cegid" class="client-logo h-4 w-auto">
                         <span class="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true"></span>
                         <span>Olympique Lyonnais</span>
                         <span class="w-1 h-1 rounded-full bg-slate-300" aria-hidden="true"></span>
@@ -696,7 +745,7 @@
 
                 <!-- André Kozyrev -->
                 <div class="card-hover border border-slate-200/80 rounded-3xl p-8 bg-white flex flex-col items-center text-center">
-                    <img src="../assets/experts/andre-kozyrev.jpg" alt="Photo of André Kozyrev" class="w-28 h-28 rounded-full object-cover border border-slate-200 mb-5 flex-shrink-0">
+                    <img loading="lazy" width="600" height="600" src="../assets/experts/andre-kozyrev.jpg" alt="Photo of André Kozyrev" class="w-28 h-28 rounded-full object-cover border border-slate-200 mb-5 flex-shrink-0">
                     <div class="font-semibold text-[15px]">André Kozyrev</div>
                     <div class="text-[12.5px] text-movari font-medium mt-1 mb-3">Commercial transformation &amp; value creation · Independent consultant</div>
                     <p class="text-[13.5px] text-slate-600 leading-relaxed">With a background at Schlumberger, Parker Drilling and Welltec, founded and ran Triskel Energy for 8 years. At SERGI Transformer Protector, took charge of the commercial turnaround of an industrial company.</p>
@@ -730,12 +779,12 @@
                 <div class="quote-mark" aria-hidden="true">“</div>
                 <blockquote class="text-[15px] text-slate-600 italic leading-relaxed flex-1">Benoît is someone you can trust, and his advice is always sound. Visionary and pragmatic, he keeps an excellent watch on trends and turns it into strategic direction, especially for the company he works with. I highly recommend Benoît for his skills, and for the interpersonal qualities I appreciate enormously.</blockquote>
                 <figcaption class="mt-6 pt-5 border-t border-slate-100 flex items-center gap-x-3">
-                    <img src="../assets/temoins/hugo-naneix.png" alt="Photo of Hugo Naneix" class="w-11 h-11 rounded-full object-cover border border-slate-200 flex-shrink-0">
+                    <img loading="lazy" width="74" height="74" src="../assets/temoins/hugo-naneix.png" alt="Photo of Hugo Naneix" class="w-11 h-11 rounded-full object-cover border border-slate-200 flex-shrink-0">
                     <div class="min-w-0">
                         <a href="https://www.linkedin.com/in/hugonaneix/" target="_blank" rel="noopener" class="font-semibold text-sm text-slate-700 hover:text-movari transition">Hugo Naneix <span class="text-slate-300" aria-hidden="true">↗</span></a>
                         <div class="text-xs text-slate-400 mt-1 flex items-center gap-x-2">
                             <span>Entrepreneur · Owner</span>
-                            <img src="../assets/logos/rolland.png" alt="Maison Rolland" class="h-3.5 w-auto opacity-70">
+                            <img loading="lazy" width="542" height="152" src="../assets/logos/rolland.png" alt="Maison Rolland" class="h-3.5 w-auto opacity-70">
                         </div>
                         <div class="text-[10px] text-slate-300 mt-1">Translated from French · original on LinkedIn</div>
                     </div>
@@ -746,12 +795,12 @@
                 <div class="quote-mark" aria-hidden="true">“</div>
                 <blockquote class="text-[15px] text-slate-600 italic leading-relaxed flex-1">Benoît led many strategic projects at Laboratoires Urgo. Despite their complexity, he managed them very well, with rigor and diplomacy, always results-oriented. Curious and sociable, he collaborated with great ease with other departments in a matrix organization. A true pleasure to work with him.</blockquote>
                 <figcaption class="mt-6 pt-5 border-t border-slate-100 flex items-center gap-x-3">
-                    <img src="../assets/temoins/guillaume-clayeux.png" alt="Photo of Guillaume Clayeux" class="w-11 h-11 rounded-full object-cover border border-slate-200 flex-shrink-0">
+                    <img loading="lazy" width="70" height="70" src="../assets/temoins/guillaume-clayeux.png" alt="Photo of Guillaume Clayeux" class="w-11 h-11 rounded-full object-cover border border-slate-200 flex-shrink-0">
                     <div class="min-w-0">
                         <a href="https://www.linkedin.com/in/guillaume-clayeux-6bb50122/" target="_blank" rel="noopener" class="font-semibold text-sm text-slate-700 hover:text-movari transition">Guillaume Clayeux <span class="text-slate-300" aria-hidden="true">↗</span></a>
                         <div class="text-xs text-slate-400 mt-1 flex items-center gap-x-2">
                             <span>Corporate Business Development</span>
-                            <img src="../assets/logos/virbac.svg" alt="Virbac" class="h-3.5 w-auto opacity-70">
+                            <img loading="lazy" width="230" height="111" src="../assets/logos/virbac.svg" alt="Virbac" class="h-3.5 w-auto opacity-70">
                         </div>
                         <div class="text-[10px] text-slate-300 mt-1">Original on LinkedIn</div>
                     </div>
@@ -772,7 +821,7 @@
                         <a href="https://www.linkedin.com/in/matthieu-truchassout-a1296256/" target="_blank" rel="noopener" class="font-semibold text-sm text-slate-700 hover:text-movari transition">Matthieu Truchassout <span class="text-slate-300" aria-hidden="true">↗</span></a>
                         <div class="text-xs text-slate-400 mt-1 flex items-center gap-x-2">
                             <span>Operations Director</span>
-                            <img src="../assets/logos/orbility.svg" alt="Orbility" class="h-3.5 w-auto opacity-70">
+                            <img loading="lazy" width="529" height="143" src="../assets/logos/orbility.svg" alt="Orbility" class="h-3.5 w-auto opacity-70">
                         </div>
                     </div>
                 </figcaption>
@@ -911,8 +960,8 @@
                 </div>
                 <div class="text-center px-6 py-8 md:border-x border-slate-100">
                     <div class="font-display stat-num text-6xl font-semibold text-movari mb-3">5 d.</div>
-                    <div class="font-semibold mb-2.5">5 days, not 6 weeks</div>
-                    <p class="text-sm text-slate-500 leading-relaxed">A flash audit at €10,000, against roughly 6 weeks and €120,000 at a major consulting firm.</p>
+                    <div class="font-semibold mb-2.5">5 days, not several weeks</div>
+                    <p class="text-sm text-slate-500 leading-relaxed">A flash audit at €10,000, against several weeks at a major consulting firm.</p>
                 </div>
                 <div class="text-center px-6 py-8">
                     <div class="font-display stat-num text-6xl font-semibold text-movari mb-3">Wks</div>
@@ -975,6 +1024,16 @@
         </div>
     </section>
 
+    <!-- ════════ RESULTS: mission figures (no client name) ════════ -->
+    <div class="cv-res">
+        <div class="max-w-6xl mx-auto px-5 md:px-8">
+            <div class="grid grid-cols-2 gap-x-6 gap-y-8 text-center max-w-2xl mx-auto">
+                <div><div class="font-display stat-num text-3xl md:text-4xl font-semibold text-movari">€300k</div><p class="mt-1.5 text-[13px] text-slate-500 leading-snug">Cash released, payment terms cut by 14 days, multi-site network under LBO</p></div>
+                <div><div class="font-display stat-num text-3xl md:text-4xl font-semibold text-movari">82%</div><p class="mt-1.5 text-[13px] text-slate-500 leading-snug">On-time interventions, up from 68%</p></div>
+            </div>
+        </div>
+    </div>
+
     <!-- ════════ CONVERSION — AUDIT OFFERT ════════ -->
     <section id="audit-gratuit" class="anchor max-w-5xl mx-auto px-5 md:px-8 pb-20">
         <div class="reveal bg-white border border-slate-200 shadow-2xl shadow-slate-200/70 rounded-[2rem] p-8 md:p-14">
@@ -1004,11 +1063,11 @@
                         <p class="text-sm text-slate-500 mb-6">Phone or video call (Meet / Teams)</p>
 
                         <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                           class="btn-primary block w-full text-center text-white font-semibold py-4 rounded-xl text-[15px]">
+                           class="btn-primary block w-full text-center text-white font-semibold py-4 rounded-xl text-[15px]" data-goatcounter-click="rdv-contact-en-accueil" data-goatcounter-title="Réserver le diagnostic : bloc contact (en-accueil)">
                             Book online →
                         </a>
                         <div class="mt-3 text-[11px] text-center text-slate-400">
-                            Booking via <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" class="underline">cal.com/movariconseil</a> · reply within 24 hours
+                            Booking via <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" class="underline" data-goatcounter-click="rdv-contact-en-accueil-2" data-goatcounter-title="Réserver le diagnostic : bloc contact (en-accueil) n°2">cal.com/movariconseil</a> · reply within 24 hours
                         </div>
 
                         <div class="hairline my-6" aria-hidden="true"></div>
@@ -1016,11 +1075,11 @@
                         <div class="text-center space-y-3">
                             <div>
                                 <div class="text-xs text-slate-400 mb-0.5">Or call directly</div>
-                                <a href="tel:+33621059309" class="font-semibold text-xl tracking-tight hover:text-movari transition">+33 6 21 05 93 09</a>
+                                <a href="tel:+33621059309" class="font-semibold text-xl tracking-tight hover:text-movari transition" data-goatcounter-click="tel-contact-en-accueil" data-goatcounter-title="Appeler : bloc contact (en-accueil)">+33 6 21 05 93 09</a>
                             </div>
                             <div>
                                 <div class="text-xs text-slate-400 mb-0.5">Or write to me</div>
-                                <a href="mailto:contact@movari.fr" class="font-medium text-[15px] text-slate-700 hover:text-movari transition break-all">contact@movari.fr</a>
+                                <a href="mailto:contact@movari.fr" class="font-medium text-[15px] text-slate-700 hover:text-movari transition break-all" data-goatcounter-click="mail-contact-en-accueil" data-goatcounter-title="Écrire : bloc contact (en-accueil)">contact@movari.fr</a>
                             </div>
                         </div>
                     </div>
@@ -1037,7 +1096,7 @@
                 <div class="md:col-span-5">
                     <div class="relative">
                         <div class="absolute -top-4 -left-4 w-full h-full border-2 border-movari/20 rounded-3xl" aria-hidden="true"></div>
-                        <img src="../assets/photo-benoit-mahmoudi.jpg" alt="Benoît Mahmoudi, founder of Movari Conseil"
+                        <img loading="lazy" width="880" height="1168" src="../assets/photo-benoit-mahmoudi.jpg" alt="Benoît Mahmoudi, founder of Movari Conseil"
                              class="relative rounded-3xl w-full object-cover aspect-[4/5]" style="object-position: center 18%;">
                     </div>
                 </div>
@@ -1048,7 +1107,7 @@
 
                     <div class="text-[15.5px] text-slate-600 leading-relaxed space-y-4 max-w-prose">
                         <p>A graduate of ESCP Europe (strategy &amp; finance), strategy consultant at <strong class="font-medium text-slate-800">Oliver Wyman</strong>, then a real management track: Cegid (CEO Office), a Generali subsidiary (Head of Development &amp; Strategy), Laboratoires Urgo (Executive Management).</p>
-                        <p>An independent consultant <strong class="font-medium text-slate-800">since 2018</strong>, I founded <strong class="font-medium text-slate-800">Movari Conseil in 2020</strong> to support CEOs and investors on strategy, transformation and performance.</p>
+                        <p>An independent consultant <strong class="font-medium text-slate-800">since 2018</strong>, I support CEOs and investors on strategy, transformation and performance.</p>
                         <p>I'm also an <strong class="font-medium text-slate-800">entrepreneur</strong>: owner and manager of <a href="https://chateausaintlouis.fr" target="_blank" rel="noopener" class="font-medium text-slate-800 underline decoration-movari/40 underline-offset-[3px] hover:text-movari transition">Château Saint Louis</a>, an organic wine estate of the Fronton appellation, and president of <a href="https://unidade.fr" target="_blank" rel="noopener" class="font-medium text-slate-800 underline decoration-movari/40 underline-offset-[3px] hover:text-movari transition">UNIDADE</a>, a Brazilian jiu-jitsu club with 400+ members. Running my own businesses gives me what pure consultants lack: I know what a decision really costs.</p>
                         <p>I combine analytical rigor with hands-on pragmatism: the best strategy is one that can be explained simply and executed with energy.</p>
                     </div>
@@ -1076,7 +1135,7 @@
             <p class="reveal text-slate-300 max-w-md mx-auto mb-9">Take 30 minutes to talk it through. It's free, with no commitment.</p>
             <div class="reveal">
                 <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-                   class="inline-flex items-center justify-center px-10 py-4 bg-white text-movari-deeper font-bold text-lg rounded-2xl shadow-2xl hover:bg-slate-100 active:scale-[0.985] transition">
+                   class="inline-flex items-center justify-center px-10 py-4 bg-white text-movari-deeper font-bold text-lg rounded-2xl shadow-2xl hover:bg-slate-100 active:scale-[0.985] transition" data-goatcounter-click="rdv-contact-en-accueil-3" data-goatcounter-title="Réserver le diagnostic : bloc contact (en-accueil) n°3">
                     Book a 30-min call →
                 </a>
             </div>
@@ -1102,15 +1161,15 @@
                 </div>
 
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 mb-8">
-                    <img src="../assets/chateau/chateau-reception-b.jpg" alt="Château Saint Louis · the reception hall lit up on an event evening" class="col-span-2 row-span-2 rounded-xl object-cover w-full h-full border border-white/10" loading="lazy">
-                    <img src="../assets/chateau/chateau-2.jpg" alt="Château Saint Louis · the boardroom in meeting configuration" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
-                    <img src="../assets/chateau/chateau-coffres.jpg" alt="Château Saint Louis · the vault room, a circular tasting cellar" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
-                    <img src="../assets/chateau/chateau-1.jpg" alt="Château Saint Louis · the estate and the vineyards" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
-                    <img src="../assets/chateau/chateau-4.jpg" alt="Château Saint Louis · the estate's Persian architecture" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
+                    <img width="640" height="426" src="../assets/chateau/chateau-reception-b.jpg" alt="Château Saint Louis · the reception hall lit up on an event evening" class="col-span-2 row-span-2 rounded-xl object-cover w-full h-full border border-white/10" loading="lazy">
+                    <img width="558" height="405" src="../assets/chateau/chateau-2.jpg" alt="Château Saint Louis · the boardroom in meeting configuration" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
+                    <img width="800" height="384" src="../assets/chateau/chateau-coffres.jpg" alt="Château Saint Louis · the vault room, a circular tasting cellar" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
+                    <img width="800" height="533" src="../assets/chateau/chateau-1.jpg" alt="Château Saint Louis · the estate and the vineyards" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
+                    <img width="800" height="600" src="../assets/chateau/chateau-4.jpg" alt="Château Saint Louis · the estate's Persian architecture" class="rounded-xl object-cover aspect-[4/3] w-full border border-white/10" loading="lazy">
                 </div>
 
                 <div class="flex flex-wrap items-center gap-x-7 gap-y-3">
-                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="inline-flex items-center gap-x-2 text-sm font-semibold text-white hover:text-sky-300 transition">
+                    <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="inline-flex items-center gap-x-2 text-sm font-semibold text-white hover:text-sky-300 transition" data-goatcounter-click="rdv-corps-en-accueil" data-goatcounter-title="Réserver le diagnostic : milieu de page (en-accueil)">
                         Discuss a seminar at the Château <span aria-hidden="true">→</span>
                     </a>
                     <a href="https://chateausaintlouis.fr" target="_blank" rel="noopener" class="inline-flex items-center gap-x-1.5 text-sm text-slate-400 hover:text-sky-300 transition underline underline-offset-4 decoration-white/20">
@@ -1126,7 +1185,7 @@
         <div class="max-w-6xl mx-auto px-5 md:px-8 pt-14 pb-10">
             <div class="flex flex-col md:flex-row gap-y-10 md:items-start md:justify-between">
                 <div>
-                    <img src="../assets/logo-movari-hd.png" alt="Movari Conseil" class="h-10 brightness-0 invert opacity-90 mb-5">
+                    <img loading="lazy" width="400" height="104" src="../assets/logo-movari-400.png" alt="Movari Conseil" class="h-10 brightness-0 invert opacity-90 mb-5 w-auto">
                     <div class="max-w-xs leading-relaxed">
                         French SASU · share capital €1,000<br>
                         SIRET 892 384 751 000 12<br>
@@ -1137,8 +1196,8 @@
                 <div class="grid grid-cols-2 gap-x-14 gap-y-8">
                     <div>
                         <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Contact</div>
-                        <a href="tel:+33621059309" class="block hover:text-white mb-1.5 transition">+33 6 21 05 93 09</a>
-                        <a href="mailto:contact@movari.fr" class="block hover:text-white mb-1.5 transition">contact@movari.fr</a>
+                        <a href="tel:+33621059309" class="block hover:text-white mb-1.5 transition" data-goatcounter-click="tel-footer-en-accueil" data-goatcounter-title="Appeler : pied de page (en-accueil)">+33 6 21 05 93 09</a>
+                        <a href="mailto:contact@movari.fr" class="block hover:text-white mb-1.5 transition" data-goatcounter-click="mail-footer-en-accueil" data-goatcounter-title="Écrire : pied de page (en-accueil)">contact@movari.fr</a>
                         <a href="https://www.linkedin.com/in/benoitmahmoudi" target="_blank" rel="noopener" class="block hover:text-white transition">LinkedIn ↗</a>
                     </div>
                     <div>
@@ -1158,7 +1217,7 @@
     <!-- CTA collant mobile -->
     <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)]">
         <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-           class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl">
+           class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl" data-goatcounter-click="rdv-sticky-en-accueil" data-goatcounter-title="Réserver le diagnostic : barre mobile (en-accueil)">
             Book a 30-min call
         </a>
     </div>
@@ -1181,7 +1240,7 @@
         document.querySelectorAll('[data-cal]').forEach(el => {
             el.setAttribute('data-cal-link', CAL_LINK);
             el.setAttribute('data-cal-config', '{"layout":"month_view"}');
-            el.setAttribute('data-goatcounter-click', 'clic-reserver-audit');
+            if (!el.hasAttribute('data-goatcounter-click')) el.setAttribute('data-goatcounter-click', 'rdv-autre-en-accueil');
         });
 
         // Menu mobile

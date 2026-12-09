@@ -17,7 +17,8 @@
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="fr_FR">
 
-    <link rel="icon" type="image/png" href="assets/logo-movari-conseil.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/favicon-64.png">
 
     <link rel="stylesheet" href="assets/tailwind.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,16 +49,75 @@
         ::selection { background: rgba(0,102,240,.18); }
         :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
     </style>
+    <style id="cv-offre">
+        /* Bloc offre : diagnostic des leviers de performance (lot conversion) */
+        .cv-offer { margin: 0 0 1.75rem; padding-top: 1.1rem; border-top: 1px solid #E2E8F0; max-width: 32rem; }
+        .cv-offer.cv-top { margin-top: 1.5rem; }
+        .cv-k { margin: 0 0 .5rem; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #0066F0; }
+        .cv-line { margin: 0; line-height: 1.15; color: #0A1F44; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
+        .cv-d { font-size: 1.5rem; }
+        .cv-dot { margin: 0 .55rem; color: #CBD5E1; font-weight: 400; }
+        .cv-p { white-space: nowrap; }
+        .cv-old { margin-right: .5rem; font-size: 1.2rem; font-weight: 400; color: #64748B; text-decoration-thickness: 1px; }
+        .cv-new { font-size: 2.1rem; color: #0066F0; font-variant-numeric: lining-nums tabular-nums; }
+        .cv-note { margin: .65rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        .cv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .cv-link { display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 0; font-size: 14px; color: #475569; text-decoration: underline; text-decoration-color: #CBD5E1; text-underline-offset: 4px; transition: color .2s; }
+        .cv-link:hover { color: #0066F0; }
+        .cv-link svg { width: 1.1rem; height: 1.1rem; color: #0066F0; }
+        @media (min-width: 640px) { .cv-link { align-self: center; margin-left: .75rem; } }
+        @media (max-width: 1023px) { .cv-c { margin-inline: auto; } }
+        .cv-d { white-space: nowrap; }
+        @media (max-width: 479px) { .cv-d { display: block; margin-bottom: .35rem; } .cv-dot { display: none; } }
+        /* Lots 1 et 2 du 09/12 : ligne sous le bouton, variante sombre, barre collante, ou j'interviens */
+        .cv-sub { margin: .7rem 0 0; font-size: 13px; line-height: 1.5; color: #64748B; }
+        @media (max-width: 1023px) { .cv-sub { text-align: center; } }
+        .cv-sub.cv-left { text-align: left; }
+        .cv-btn2 { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+        .cv-btn2 small { display: block; margin-top: .2rem; font-size: 12px; font-weight: 400; opacity: .9; }
+        .cv-dark .cv-offer, .cv-offer.cv-dark { border-top-color: rgba(255,255,255,.22); }
+        .cv-dark .cv-k { color: #93C5FD; }
+        .cv-dark .cv-line { color: #fff; }
+        .cv-dark .cv-new { color: #7FB2FF; }
+        .cv-dark .cv-old { color: #CBD5E1; }
+        .cv-dark .cv-dot { color: #64748B; }
+        .cv-dark .cv-note { color: #CBD5E1; }
+        .cv-dark .cv-sub { color: #CBD5E1; }
+        .cv-soft { margin: 0 0 1.75rem; max-width: 32rem; font-size: 15px; line-height: 1.6; color: #475569; }
+        .cv-soft a { color: #0066F0; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+        .cv-dark .cv-soft { color: #CBD5E1; } .cv-dark .cv-soft a { color: #93C5FD; }
+        @media (max-width: 767px) { .cv-sticky { display: flex; gap: .6rem; padding-bottom: max(.75rem, env(safe-area-inset-bottom)) !important; } }
+        .cv-sticky .cv-s1 { flex: 1 1 auto; }
+        .cv-sticky .cv-s2 { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 0 1.1rem; border: 1px solid #CBD5E1; border-radius: 1rem; background: #fff; color: #0A1F44; font-weight: 700; font-size: .875rem; }
+        .cv-ou { max-width: 72rem; margin-inline: auto; padding: 3.5rem 1.25rem; }
+        @media (min-width: 768px) { .cv-ou { padding-inline: 2rem; } }
+        .cv-ou h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: #0A1F44; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.2; margin-top: .8rem; }
+        .cv-ou .cv-ou-intro { margin-top: .8rem; max-width: 40rem; font-size: 1rem; line-height: 1.7; color: #475569; }
+        .cv-ou .cv-grid { margin-top: 1.5rem; display: grid; gap: 1.1rem 2rem; grid-template-columns: 1fr; }
+        @media (min-width: 720px) { .cv-ou .cv-grid { grid-template-columns: repeat(3, 1fr); } }
+        .cv-ou .cv-grid h3 { font-size: .6875rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #64748B; margin-bottom: .5rem; }
+        .cv-ou .cv-grid ul { list-style: none; margin: 0; padding: 0; }
+        .cv-ou .cv-grid li { margin: .25rem 0; font-size: .95rem; line-height: 1.45; }
+        .cv-ou .cv-grid a { color: #0066F0; }
+        .cv-ou .cv-grid a:hover { text-decoration: underline; }
+        .cv-res { background: #fff; border-block: 1px solid #F1F5F9; padding-block: 2.5rem; }
+        .cv-faq { max-width: 48rem; margin-inline: auto; padding: 3rem 1.25rem; }
+        .cv-faq h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; color: #0A1F44; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1rem; }
+        .cv-faq details { border-bottom: 1px solid #E2E8F0; padding: .9rem 0; }
+        .cv-faq summary { cursor: pointer; font-weight: 600; color: #0A1F44; }
+        .cv-faq .a { margin-top: .6rem; color: #475569; line-height: 1.65; font-size: .95rem; }
+        .cv-ou-fr { max-width: 72rem; margin: 2.5rem auto 0; padding-top: 1.5rem; border-top: 1px solid #E2E8F0; }
+    </style>
 </head>
 <body class="bg-[#FCFCFD] text-movari-ink antialiased">
 
     <!-- NAV -->
     <nav class="bg-white/90 backdrop-blur-md border-b border-slate-200/70 sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-5 md:px-8 flex items-center justify-between h-[76px]">
-            <a href="index.html" aria-label="Movari Conseil, accueil"><img src="assets/logo-movari-hd.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto"></a>
+            <a href="index.html" aria-label="Movari Conseil, accueil"><img width="400" height="104" src="assets/logo-movari-400.png" alt="Movari Conseil" class="h-12 md:h-14 w-auto"></a>
             <div class="flex items-center gap-x-4">
                 <a href="index.html" class="hidden sm:inline text-sm font-medium text-slate-600 hover:text-movari transition">← Retour au site</a>
-                <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="btn-primary inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white rounded-xl">Échange de 30 min</a>
+                <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="btn-primary inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white rounded-xl" data-goatcounter-click="rdv-nav-etudes-de-cas" data-goatcounter-title="Réserver un échange : menu du haut (etudes-de-cas)">Réserver · 30 min offertes</a>
             </div>
         </div>
     </nav>
@@ -67,7 +127,7 @@
         <div class="max-w-5xl mx-auto px-5 md:px-8 pt-16 pb-10 md:pt-20 md:pb-12 text-center">
             <span class="kicker justify-center"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Études de cas</span>
             <h1 class="font-display text-[2.1rem] sm:text-5xl md:text-6xl font-semibold tracking-tight leading-[1.08] mt-4 mb-5">Des missions, des résultats.</h1>
-            <p class="text-lg text-slate-600 leading-relaxed max-w-xl mx-auto">Quelques missions marquantes de mon parcours, et les résultats concrets obtenus pour mes clients.</p>
+            <p class="text-lg text-slate-600 leading-relaxed max-w-xl mx-auto">Quelques missions marquantes de mon parcours, dans mes fonctions et missions, et les résultats qui en ont découlé.</p>
         </div>
     </header>
 
@@ -78,7 +138,7 @@
             <!-- GENERALI -->
             <article class="case-card reveal bg-white border border-slate-200/80 rounded-3xl p-7 md:p-8 flex flex-col">
                 <div class="flex items-center justify-between gap-4 mb-7">
-                    <img src="assets/logos/generali.png" alt="Generali" class="h-5 w-auto">
+                    <img loading="lazy" width="120" height="22" src="assets/logos/generali.png" alt="Generali" class="h-5 w-auto">
                     <span class="text-[10.5px] font-semibold tracking-[0.12em] uppercase text-slate-400 text-right">Gestion de patrimoine</span>
                 </div>
                 <div class="font-display text-6xl font-semibold text-movari leading-none">+25 %</div>
@@ -104,20 +164,20 @@
             <!-- PANZANI -->
             <article class="case-card reveal bg-white border border-slate-200/80 rounded-3xl p-7 md:p-8 flex flex-col">
                 <div class="flex items-center justify-between gap-4 mb-7">
-                    <img src="assets/logos/panzani.png" alt="Panzani" class="h-7 w-auto">
-                    <span class="text-[10.5px] font-semibold tracking-[0.12em] uppercase text-slate-400 text-right">Agroalimentaire · LBO (CVC)</span>
+                    <img loading="lazy" width="106" height="56" src="assets/logos/panzani.png" alt="Panzani" class="h-7 w-auto">
+                    <span class="text-[10.5px] font-semibold tracking-[0.12em] uppercase text-slate-400 text-right">Panzani · acquisition par CVC</span>
                 </div>
                 <div class="font-display text-[2.6rem] font-semibold text-movari leading-none">PMO post-acquisition</div>
                 <div class="text-sm font-medium text-slate-500 mt-2 mb-5">création de valeur pour le fonds</div>
                 <h2 class="font-display text-xl font-semibold tracking-tight mb-2.5">Synergies capturées après le rachat</h2>
                 <p class="text-[14.5px] text-slate-600 leading-relaxed flex-1">Déploiement d'un PMO opérationnel dès les premières semaines, identification et capture des synergies, reporting investisseur fiabilisé pour le nouveau propriétaire.</p>
-                <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-400">PMO &amp; identification de gains · 12 mois</div>
+                <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-400">PMO &amp; identification de gains</div>
             </article>
 
             <!-- EDF NUWARD -->
             <article class="case-card reveal bg-white border border-slate-200/80 rounded-3xl p-7 md:p-8 flex flex-col">
                 <div class="flex items-center justify-between gap-4 mb-7">
-                    <img src="assets/logos/edf.png" alt="EDF" class="h-7 w-auto">
+                    <img loading="lazy" width="120" height="52" src="assets/logos/edf.png" alt="EDF" class="h-7 w-auto">
                     <span class="text-[10.5px] font-semibold tracking-[0.12em] uppercase text-slate-400 text-right">Énergie · Nucléaire (SMR)</span>
                 </div>
                 <div class="font-display text-[2.6rem] font-semibold text-movari leading-none">Nouvelle filiale</div>
@@ -135,22 +195,24 @@
     <!-- CTA -->
     <div class="relative overflow-hidden bg-movari-navy">
         <div class="absolute inset-0 opacity-[0.06]" aria-hidden="true" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 26px 26px;"></div>
-        <div class="relative max-w-4xl mx-auto px-5 md:px-8 py-16 text-center text-white">
+        <div class="relative max-w-4xl mx-auto px-5 md:px-8 py-16 text-center text-white cv-dark">
             <h2 class="reveal font-display text-3xl md:text-4xl font-semibold tracking-tight leading-tight mb-5">Un enjeu similaire dans votre entreprise ?</h2>
             <p class="reveal text-slate-300 max-w-md mx-auto mb-8">Parlons-en 30 minutes. C'est offert et sans engagement.</p>
-            <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="reveal inline-flex items-center justify-center px-10 py-4 bg-white text-movari-deeper font-bold text-lg rounded-2xl shadow-2xl hover:bg-slate-100 active:scale-[0.985] transition">Réserver un échange de 30 min →</a>
+            <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="reveal inline-flex items-center justify-center px-10 py-4 bg-white text-movari-deeper font-bold text-lg rounded-2xl shadow-2xl hover:bg-slate-100 active:scale-[0.985] transition" data-goatcounter-click="rdv-corps-etudes-de-cas" data-goatcounter-title="Réserver un échange : milieu de page (etudes-de-cas)">Réserver un échange de 30 min →</a>
+            <div class="cv-soft" style="margin:1.75rem auto 0">Premier pas possible&nbsp;: un diagnostic de 4 jours sur vos leviers de marge et de cash. <a href="diagnostic-leviers-de-performance.html" data-goatcounter-click="diag-lien-etudes-de-cas" data-goatcounter-title="Voir le diagnostic : etudes-de-cas">Voir le diagnostic&nbsp;→</a></div>
         </div>
     </div>
 
     <!-- FOOTER -->
     <footer class="bg-[#071735] text-slate-400 text-sm">
         <div class="max-w-6xl mx-auto px-5 md:px-8 py-10 flex flex-col md:flex-row gap-y-6 md:items-center md:justify-between">
-            <img src="assets/logo-movari-hd.png" alt="Movari Conseil" class="h-9 brightness-0 invert opacity-90">
+            <img loading="lazy" width="400" height="104" src="assets/logo-movari-400.png" alt="Movari Conseil" class="h-9 brightness-0 invert opacity-90 w-auto">
             <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
                 <a href="index.html" class="hover:text-white transition">Accueil</a>
-                <a href="tel:+33621059309" class="hover:text-white transition">06&nbsp;21&nbsp;05&nbsp;93&nbsp;09</a>
-                <a href="mailto:contact@movari.fr" class="hover:text-white transition">contact@movari.fr</a>
-                <a href="mentions-legales.html" class="hover:text-white transition">Mentions légales</a>
+                <a href="tel:+33621059309" class="hover:text-white transition" data-goatcounter-click="tel-footer-etudes-de-cas" data-goatcounter-title="Appeler : pied de page (etudes-de-cas)">06&nbsp;21&nbsp;05&nbsp;93&nbsp;09</a>
+                <a href="mailto:contact@movari.fr" class="hover:text-white transition" data-goatcounter-click="mail-footer-etudes-de-cas" data-goatcounter-title="Écrire : pied de page (etudes-de-cas)">contact@movari.fr</a>
+                <a href="benoit-mahmoudi.html" class="hover:text-white transition">À propos</a>
+                    <a href="mentions-legales.html" class="hover:text-white transition">Mentions légales</a>
             </div>
         </div>
             <div class="max-w-6xl mx-auto px-5 md:px-8">
@@ -164,11 +226,24 @@
                 <div class="mb-1.5"><span class="inline-block w-28 text-slate-300">Île-de-France</span><a href="manager-de-transition-la-defense.html" class="hover:text-white transition">Manager de transition à La Défense</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-versailles.html" class="hover:text-white transition">Manager de transition à Versailles</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-massy-saclay.html" class="hover:text-white transition">Manager de transition à Massy-Saclay</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-roissy.html" class="hover:text-white transition">Manager de transition à Roissy</a></div>
             </div>
 <!-- /interventions -->
+<!-- ressources -->
+            <div class="border-t border-white/10 mt-6 pt-6 text-[13px] leading-relaxed">
+                <div class="font-semibold text-white mb-3.5 text-[11px] tracking-[0.16em] uppercase">Ressources</div>
+                <div class="flex flex-wrap gap-x-2 gap-y-1.5"><a href="operating-partner-lyon.html" class="hover:text-white transition">Operating partner Lyon</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="combien-coute-un-manager-de-transition.html" class="hover:text-white transition">Combien coûte un manager de transition</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="manager-de-transition-ou-consultant.html" class="hover:text-white transition">Manager de transition ou consultant</a> <span class="text-slate-600" aria-hidden="true">·</span> <a href="checklist-100-jours-apres-un-rachat.html" class="hover:text-white transition">Checklist 100 jours</a></div>
+            </div>
+<!-- /ressources -->
             </div>
         <div class="border-t border-white/10">
             <div class="max-w-6xl mx-auto px-5 md:px-8 py-5 text-xs text-slate-500">© 2026 Movari Conseil. Tous droits réservés.</div>
         </div>
     </footer>
+
+    <!-- CTA collant mobile -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)] cv-sticky">
+        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="btn-primary cv-s1 cv-btn2 text-white font-bold py-2.5 text-sm rounded-2xl" data-goatcounter-click="rdv-sticky-etudes-de-cas" data-goatcounter-title="Réserver un échange : barre mobile (etudes-de-cas)">Réserver<small>30 min offertes</small></a>
+        <a href="tel:+33621059309" class="cv-s2" data-goatcounter-click="tel-sticky-etudes-de-cas" data-goatcounter-title="Appeler : barre mobile (etudes-de-cas)">Appeler</a>
+    </div>
+    <div class="md:hidden h-[68px]" aria-hidden="true"><!-- compense le CTA collant --></div>
 
     <!-- Cal.com embed -->
     <script type="text/javascript">
