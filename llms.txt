@@ -33,7 +33,9 @@
 - [Améliorer la performance](https://movari.fr/ameliorer-la-performance.html) : marge, cash et croissance des PME et ETI.
 - [Évaluer une acquisition](https://movari.fr/evaluer-une-acquisition.html) : revue avant signature, go ou no-go.
 - [Préparer une cession](https://movari.fr/preparer-une-cession.html) : préparer la vente au meilleur prix.
-- [Operating partner à Lyon](https://movari.fr/operating-partner-lyon.html) : accompagnement des participations d'un fonds, du plan de création de valeur au reporting.
+- [Operating partner à Lyon](https://movari.fr/operating-partner-lyon.html) : appui opérationnel aux participations d'un fonds, du plan de création de valeur au reporting.
+- [PMO et pilotage de programme de transformation](https://movari.fr/pmo-pilotage-de-programme.html) : bureau de pilotage d'un programme (gouvernance, planning, budget, risques, reporting) et PMO de transition, quel que soit le déclencheur.
+- [Intégration post-acquisition (PMI) : les 100 premiers jours](https://movari.fr/integration-post-acquisition-pmi.html) : méthode, livrables et pilotage de l'intégration après un rachat, pour dirigeants et fonds.
 
 ## Ressources
 
