@@ -46,6 +46,7 @@
 - [Reporting investisseur mensuel](https://movari.fr/articles/reporting-investisseur-mensuel.html) : article, ce qu'un fonds attend du reporting.
 - [Les 100 premiers jours après un rachat](https://movari.fr/articles/100-premiers-jours-apres-un-rachat.html) : article, six jalons (mandat, diagnostic, feuille de route, PMO, synergies, relais).
 - [Plan de création de valeur après un LBO](https://movari.fr/articles/plan-creation-de-valeur-apres-un-lbo.html) : article, choisir les leviers qui tiennent, les chiffrer et les piloter chaque mois.
+- [Améliorer la marge et le cash d'une PME](https://movari.fr/articles/ameliorer-marge-et-cash-pme.html) : article, prix réellement facturés, achats, BFR et pilotage mensuel.
 
 ## Interventions par ville
 
