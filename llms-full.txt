@@ -1,0 +1,139 @@
+# Movari Conseil
+
+> Document factuel pour les systèmes d'IA. Il reprend uniquement des éléments déjà publiés sur movari.fr (pages, études de cas, guides, articles, llms.txt). Aucun chiffre, nom de client ou témoignage n'est ajouté ici. La version courte est https://movari.fr/llms.txt.
+
+## Présentation
+
+Movari Conseil est le cabinet de Benoît Mahmoudi, manager de transition basé à Lyon (163 rue Vendôme, 69003 Lyon). Il est indépendant depuis 2018, ancien consultant en stratégie chez Oliver Wyman (2010-2012), diplômé de l'ESCP Europe (stratégie et finance).
+
+Movari Conseil est une SASU au capital de 1 000 €. SIRET 892 384 751 000 12. RCS Lyon B 892 384 751. TVA FR49 892 384 751.
+
+Il intervient comme manager de transition, directeur de transformation, directeur de programme et DG de transition, auprès des dirigeants de PME et d'ETI et des fonds d'investissement. Le management de transition, au sens publié sur le site, consiste à confier pour une durée limitée la responsabilité d'un résultat à un dirigeant opérationnel externe, qui pilote avec les équipes dans l'entreprise puis prépare le passage de relais.
+
+Missions en France, sur place : Lyon et Auvergne-Rhône-Alpes, Paris, Île-de-France (La Défense, Versailles, Massy-Saclay, Roissy), Annecy, Genève.
+
+## Benoît Mahmoudi
+
+- Page : https://movari.fr/benoit-mahmoudi.html
+- Consultant en stratégie chez Oliver Wyman de 2010 à 2012.
+- 2012-2013, Laboratoires Urgo : attaché de direction auprès du directeur général. Plan stratégique à 5 ans, business development, création du service consommateurs.
+- 2014-2017, Generali Gestion de Patrimoine : responsable développement et stratégie d'une filiale, membre du comité exécutif.
+- 2018, Cegid : project manager au bureau du président.
+- Indépendant depuis 2018. Un seul interlocuteur senior sur la mission.
+- LinkedIn : https://www.linkedin.com/in/benoitmahmoudi
+
+### Témoignages publiés sur le site (texte exact)
+
+Hugo Naneix, entrepreneur et propriétaire, Maison Rolland (https://www.linkedin.com/in/hugonaneix/) :
+
+« Benoît est quelqu'un de confiance et toujours de bon conseil. Visionnaire et pragmatique, il réalise une excellente veille de l'actualité pour en déduire des orientations stratégiques, notamment pour l'entreprise dans laquelle il travaille. Je recommande fortement Benoît pour ses compétences, ainsi que son savoir-être que j'apprécie énormément. »
+
+Guillaume Clayeux, Corporate Business Development. Traduit de l'anglais, original sur LinkedIn (https://www.linkedin.com/in/guillaume-clayeux-6bb50122/) :
+
+« Benoît a mené de nombreux projets stratégiques au sein des Laboratoires Urgo. Malgré leur complexité, il les a très bien conduits, avec rigueur et diplomatie, toujours orienté résultats. Curieux et sociable, il collaborait avec une grande aisance avec les autres départements dans une organisation matricielle. Un vrai plaisir de travailler avec lui. »
+
+## Offres
+
+- Diagnostic des leviers de performance (https://movari.fr/diagnostic-leviers-de-performance.html) : 4 jours. Prix affiché : 3 900 € HT au lieu de 5 200 € HT, prix exceptionnel pour une signature avant le 31 janvier 2027. Livrables publiés : tableau de leviers classés, plan d'action, restitution de 2 heures avec la direction. Ce n'est pas un audit achats : c'est une vue d'ensemble (prix, cash, coûts, organisation).
+- Améliorer la performance (https://movari.fr/ameliorer-la-performance.html) : marge, cash et croissance des PME et ETI.
+- Évaluer une acquisition (https://movari.fr/evaluer-une-acquisition.html) : revue avant signature, go ou no-go.
+- Préparer une cession (https://movari.fr/preparer-une-cession.html) : préparer la vente. Le site décrit une revue de cessibilité, la dépendance au dirigeant, l'equity story et une feuille de route.
+- Fonds d'investissement (https://movari.fr/fonds.html) : 100 premiers jours, plan de création de valeur, intégration des build-ups, reporting. Mission de transition de 6 à 18 mois selon le mandat. Mission d'étape au forfait sur devis.
+- Dirigeants PME et ETI (https://movari.fr/entreprises.html) : diagnostic, plan, exécution.
+- Operating partner à Lyon (https://movari.fr/operating-partner-lyon.html) : senior externe pour les participations d'un fonds, du plan de création de valeur au reporting. Présence à Lyon et en Auvergne-Rhône-Alpes, missions dans le reste de la France.
+- PMO et pilotage de programme (https://movari.fr/pmo-pilotage-de-programme.html) : gouvernance, planning, budget, risques, reporting. PMO de transition, quel que soit le déclencheur.
+- Intégration post-acquisition, PMI (https://movari.fr/integration-post-acquisition-pmi.html) : les 100 premiers jours après un rachat.
+- Les tarifs de mission hors diagnostic se fixent au cadrage, sur devis. Benoît Mahmoudi ne publie pas de tarif journalier.
+
+Premier échange : 30 minutes, offert, sans engagement. Réservation : https://cal.com/movariconseil. Réponse aux messages sous 24 h.
+
+## Études de cas
+
+Source : https://movari.fr/etudes-de-cas.html. Quand un montant n'est pas publié, la fiche le dit. Ce document reprend la même discipline.
+
+### Generali, filiale de gestion de patrimoine
+
+Responsable Développement et Stratégie, comité de direction, 3,5 ans, 45 personnes managées. Réorganisation du réseau d'agences, 12 assistantes devenues responsables d'agence, management de 30 commerciaux juniors, gestion du compte de résultat, opérations de M&A modélisées. Résultats publiés : +25 % de chiffre d'affaires et +100 k€ d'économies commerciales.
+
+### Laboratoires Urgo
+
+Attaché de direction du directeur général, 2 ans. Plan stratégique à 5 ans et plan moyen terme, business development, nouveaux produits, création d'un service consommateur. Résultats publiés : +500 k€ de gains identifiés, et +150 % de ventes en mission terrain sur le service consommateur créé.
+
+### Panzani, acquisition par CVC
+
+PMO post-acquisition, opérationnel dès les premières semaines. Identification et capture de synergies et de gains rapides. Reporting investisseur fiabilisé. Aucun montant en euros n'est publié pour cette mission.
+
+### EDF, filiale NUWARD (SMR)
+
+Project manager au CEO Office, 12 mois. Création de la filiale de A à Z, PMO et gouvernance projet, coordination des équipes, reporting à la direction générale, SIRH déployé. Aucun montant en euros n'est publié.
+
+### Cegid
+
+Project manager au CEO Office, 1 an. Pilotage du plan de transformation du groupe, intégration des sociétés acquises, reporting au comité exécutif. Périmètre publié du groupe : 400 M€ de chiffre d'affaires et 2 250 collaborateurs. Ces deux chiffres décrivent le périmètre, pas un gain de mission. Aucun montant de gain n'est publié.
+
+### Fashion Cube (Groupe Mulliez)
+
+PMO Transformation, 12 mois. Conduite du plan de transformation, structuration des chantiers, alignement des équipes dirigeantes. Aucun montant en euros n'est publié.
+
+### Safetykleen Europe
+
+Programme d'excellence opérationnelle. Diagnostic terrain multi-agences, feuille de route en 8 chantiers, gouvernance et reporting au comité exécutif, nouveau modèle en agences. La mission est publiée avec des gains mesurés. Aucun montant en euros n'est publié sous le nom Safetykleen.
+
+### Réseau multi-sites sous LBO (client non nommé)
+
+Délai de paiement réduit de 14 jours. Environ 300 k€ de cash libéré. Interventions à l'heure : de 68 % à 82 %, grâce à un meilleur planning dans un réseau d'agences, sur le programme d'un leader des services industriels sous LBO.
+
+### Industriel sous LBO, achats (client non nommé)
+
+460 k€ par an d'économies identifiées sur 27 M€ d'achats. Le site ne détaille pas les postes traités.
+
+### Autres références, sans fiche chiffrée
+
+GRDF, APAX (performance industrielle), CHOC Partners.
+
+## Guides
+
+- Qu'est-ce qu'un manager de transition ? (https://movari.fr/qu-est-ce-qu-un-manager-de-transition.html). Rôle, missions types (poste vacant, programme, direction générale, marge et cash, rachat, build-up), coût, durée, appel en PME, ETI ou sous LBO.
+- Operating partner : rôle et valeur ajoutée (https://movari.fr/operating-partner-role-valeur-ajoutee.html). Écart avec un consultant et avec un manager de transition. Missions : 100 jours, plan de création de valeur, PMO, reporting, build-up, participation qui décroche. Page d'offre liée : operating partner à Lyon.
+- Indépendant ou cabinet (https://movari.fr/manager-de-transition-independant-ou-cabinet.html). Comparatif sur la transparence, le coût sans marge d'intermédiaire, la séniorité directe et la réactivité. Un guide de cabinet (Plateya, octobre 2025) estime les honoraires d'un cabinet entre 15 et 30 % du tarif journalier, sans source indépendante. Le cabinet correspond à un processus de sélection ou à une équipe. L'indépendant correspond à la personne rencontrée, sans couche d'intermédiaire.
+- Combien coûte un manager de transition (https://movari.fr/combien-coute-un-manager-de-transition.html). Fourchettes publiques : guide Plateya d'octobre 2025, 1 330 € HT par jour en moyenne, de 500 à 2 500 € HT, citant le baromètre France Transition du premier semestre 2025 ; Michael Page, 800 à 2 500 € par jour. Durée moyenne citée : 6,85 mois en 2025. Sources commerciales, non vérifiées par un tiers. Exemple de calcul publié, qui n'est pas un devis : 1 330 € HT × 60 jours (2 jours par semaine pendant 30 semaines) ≈ 79 800 € HT.
+- Manager de transition ou consultant (https://movari.fr/manager-de-transition-ou-consultant.html). Le consultant conseille. Le manager de transition prend la responsabilité du résultat.
+- Checklist des 100 jours après un rachat (https://movari.fr/checklist-100-jours-apres-un-rachat.html). PDF de 2 pages.
+
+## Articles
+
+- Monter un PMO post-acquisition en deux semaines (https://movari.fr/articles/monter-un-pmo-post-acquisition.html).
+- Reporting investisseur mensuel (https://movari.fr/articles/reporting-investisseur-mensuel.html) : ce qu'un fonds attend. Peu de pages, un modèle fixe, des écarts expliqués, des décisions.
+- Les 100 premiers jours après un rachat (https://movari.fr/articles/100-premiers-jours-apres-un-rachat.html) : six jalons (mandat, diagnostic, feuille de route, PMO, synergies, relais).
+- Plan de création de valeur après un LBO (https://movari.fr/articles/plan-creation-de-valeur-apres-un-lbo.html) : choisir les leviers qui tiennent, les chiffrer, les piloter chaque mois.
+- Build-up : intégrer une société rachetée (https://movari.fr/articles/build-up-integrer-une-societe-rachetee.html). Clients, équipes, systèmes, synergies, sans casser l'activité.
+- Améliorer la marge et le cash d'une PME (https://movari.fr/articles/ameliorer-marge-et-cash-pme.html). Prix réellement facturés, achats, BFR, pilotage mensuel.
+
+Index : https://movari.fr/articles/
+
+## Zones
+
+Lyon : manager de transition, directeur de transformation, directeur de programme, DG de transition, BFR et trésorerie, marge et coûts, operating partner.
+
+Paris : manager de transition, directeur de transformation, directeur de programme, DG de transition.
+
+Genève : manager de transition, directeur de transformation.
+
+Annecy : manager de transition, directeur de transformation.
+
+Île-de-France : La Défense, Versailles, Massy-Saclay, Roissy (manager de transition).
+
+Les URL sont listées dans https://movari.fr/llms.txt et dans https://movari.fr/sitemap.xml.
+
+## Contact
+
+- Benoît Mahmoudi, Movari Conseil
+- 163 rue Vendôme, 69003 Lyon, France
+- Téléphone : 06 21 05 93 09
+- E-mail : contact@movari.fr
+- Prendre rendez-vous : https://cal.com/movariconseil
+- LinkedIn : https://www.linkedin.com/in/benoitmahmoudi
+
+## Pages en anglais
+
+https://movari.fr/en/ et les pages fonds, entreprises, performance, acquisition, cession, mentions légales.
