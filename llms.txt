@@ -41,6 +41,9 @@
 
 - [Combien coûte un manager de transition](https://movari.fr/combien-coute-un-manager-de-transition.html) : tarifs journaliers du marché, facteurs de prix et exemple de budget.
 - [Manager de transition ou consultant](https://movari.fr/manager-de-transition-ou-consultant.html) : les différences de rôle, de responsabilité et de durée.
+- [Qu'est-ce qu'un manager de transition ?](https://movari.fr/qu-est-ce-qu-un-manager-de-transition.html) : rôle, missions types, coût, durée, appel en PME, ETI ou sous LBO.
+- [Operating partner : rôle et valeur ajoutée](https://movari.fr/operating-partner-role-valeur-ajoutee.html) : écart avec un consultant ou un manager de transition, missions pour un fonds et un dirigeant de PME.
+- [Indépendant ou cabinet](https://movari.fr/manager-de-transition-independant-ou-cabinet.html) : transparence, coût sans marge d'intermédiaire, séniorité directe, réactivité.
 - [Checklist 100 jours après un rachat](https://movari.fr/checklist-100-jours-apres-un-rachat.html) : la liste de contrôle des 100 premiers jours, en PDF de 2 pages.
 - [Monter un PMO post-acquisition en deux semaines](https://movari.fr/articles/monter-un-pmo-post-acquisition.html) : article.
 - [Reporting investisseur mensuel](https://movari.fr/articles/reporting-investisseur-mensuel.html) : article, ce qu'un fonds attend du reporting.
@@ -85,3 +88,7 @@
 - [Improve performance](https://movari.fr/en/ameliorer-la-performance.html)
 - [Evaluate an acquisition](https://movari.fr/en/evaluer-une-acquisition.html)
 - [Prepare a sale](https://movari.fr/en/preparer-une-cession.html)
+
+## Version complète
+
+- [llms-full.txt](https://movari.fr/llms-full.txt) : présentation, offres, études de cas chiffrées, synthèses des guides et des articles, zones et contact.
