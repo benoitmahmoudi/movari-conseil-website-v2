@@ -1296,6 +1296,34 @@
         </div>
     </section>
 
+    <style>
+        .ld-check{padding:3rem 0;background:#F8FAFC;border-top:1px solid #E2E8F0}
+        .ld-check-in{max-width:30rem;margin:0 auto;padding:0 1.25rem;text-align:center}
+        .ld-check h2{font-family:'Playfair Display',Georgia,serif;font-size:1.35rem;font-weight:600;color:#0A1F44;line-height:1.25;margin:0 0 .5rem}
+        .ld-check p{margin:0 0 1rem;font-size:14px;line-height:1.55;color:#475569}
+        .ld-check form{display:flex;flex-direction:column;gap:.6rem}
+        .ld-check input[type=text],.ld-check input[type=email]{width:100%;box-sizing:border-box;padding:.8rem 1rem;font-size:16px;border:1px solid #CBD5E1;border-radius:.75rem;background:#fff;color:#0A1F44}
+        .ld-check button{padding:.85rem 1.5rem;font-size:15px;font-weight:600;color:#fff;border:0;border-radius:.75rem;cursor:pointer}
+        .ld-check .ld-note{font-size:12px;color:#64748B;margin:.75rem 0 0}
+    </style>
+    <section class="ld-check" aria-labelledby="ld-check-t">
+        <div class="ld-check-in">
+            <h2 id="ld-check-t">Pas prêt à réserver ? Recevez la checklist des 100 jours</h2>
+            <p>Les 20 points à cocher après un rachat, envoyés par mail.</p>
+            <form action="https://formsubmit.co/contact@movari.fr" method="POST">
+                <input type="hidden" name="_subject" value="Demande checklist 100 jours (movari.fr)">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://movari.fr/merci-checklist.html">
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                <input type="text" name="prenom" placeholder="Prénom (facultatif)" autocomplete="given-name" aria-label="Prénom (facultatif)">
+                <input type="email" name="email" required placeholder="Votre e-mail" autocomplete="email" aria-label="Votre e-mail">
+                <button type="submit" class="btn-primary">Recevoir la checklist</button>
+            </form>
+            <p class="ld-note">Votre adresse sert uniquement à vous envoyer la checklist.</p>
+        </div>
+    </section>
+
     <!-- ════════ FOOTER ════════ -->
     <footer class="bg-[#071735] text-slate-400 text-sm">
         <div class="max-w-6xl mx-auto px-5 md:px-8 pt-14 pb-10">
@@ -1350,11 +1378,9 @@
     </footer>
 
     <!-- CTA collant mobile -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)]">
-        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal data-goatcounter-click="rdv-sticky-index" data-goatcounter-title="Réserver le diagnostic : barre mobile (index)"
-           class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl">
-            Réserver un échange de 30 min
-        </a>
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)] cv-sticky">
+        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="btn-primary cv-s1 cv-btn2 text-white font-bold py-2.5 text-sm rounded-2xl" data-goatcounter-click="rdv-sticky-index" data-goatcounter-title="Réserver le diagnostic : barre mobile (index)">Réserver<small>30 min offertes</small></a>
+        <a href="tel:+33621059309" class="cv-s2" data-goatcounter-click="tel-sticky-index" data-goatcounter-title="Appeler : barre mobile (index)">Appeler</a>
     </div>
     <div class="md:hidden h-[68px]" aria-hidden="true"><!-- compense le CTA collant --></div>
 

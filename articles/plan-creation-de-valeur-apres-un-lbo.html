@@ -372,6 +372,13 @@
         /* av-cartes-fin */
         /* av-fin */
     </style>
+<style>
+        .cv-btn2 { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+        .cv-btn2 small { display: block; margin-top: .2rem; font-size: 12px; font-weight: 400; opacity: .9; }
+        @media (max-width: 767px) { .cv-sticky { display: flex; gap: .6rem; padding-bottom: max(.75rem, env(safe-area-inset-bottom)) !important; } }
+        .cv-sticky .cv-s1 { flex: 1 1 auto; }
+        .cv-sticky .cv-s2 { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 0 1.1rem; border: 1px solid #CBD5E1; border-radius: 1rem; background: #fff; color: #0A1F44; font-weight: 700; font-size: .875rem; }
+    </style>
 </head>
 <body class="bg-[#FCFCFD] text-movari-ink antialiased">
 
@@ -693,11 +700,9 @@
     </footer>
 
     <!-- CTA collant mobile -->
-    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)]">
-        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal
-           class="btn-primary block w-full text-center text-white font-bold py-3.5 text-sm rounded-2xl" data-goatcounter-click="rdv-sticky-art-plan-creation-de-valeur-apres-un-lbo" data-goatcounter-title="Réserver un échange : barre mobile (art-plan-creation-de-valeur-apres-un-lbo)">
-            Réserver un échange · 30 min
-        </a>
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur border-t border-slate-200 p-3 z-50 shadow-[0_-8px_30px_rgba(10,31,68,.12)] cv-sticky">
+        <a href="https://cal.com/movariconseil" target="_blank" rel="noopener" data-cal class="btn-primary cv-s1 cv-btn2 text-white font-bold py-2.5 text-sm rounded-2xl" data-goatcounter-click="rdv-sticky-art-plan-creation-de-valeur-apres-un-lbo" data-goatcounter-title="Réserver un échange : barre mobile (art-plan-creation-de-valeur-apres-un-lbo)">Réserver<small>30 min offertes</small></a>
+        <a href="tel:+33621059309" class="cv-s2" data-goatcounter-click="tel-sticky-art-plan-creation-de-valeur-apres-un-lbo" data-goatcounter-title="Appeler : barre mobile (art-plan-creation-de-valeur-apres-un-lbo)">Appeler</a>
     </div>
     <div class="md:hidden h-[68px]" aria-hidden="true"><!-- compense le CTA collant --></div>
 
