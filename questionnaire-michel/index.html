@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Questionnaire pour Michel</title>
+<style>
+:root{color-scheme:light;--ink:#14212b;--mute:#4b5b67;--cu:#a34a20;--cul:#f6e6dc;--line:#c9d1d7}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 system-ui,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+header{background:var(--cul);padding:28px 18px}
+main,header>div{max-width:680px;margin:0 auto}
+main{padding:8px 18px 60px}
+h1{font-size:30px;line-height:1.1;margin:0 0 8px}
+p{margin:0 0 10px}
+fieldset{border:0;border-bottom:1px solid var(--line);margin:0;padding:24px 0;min-width:0}
+legend{font-weight:700;font-size:20px;padding:0;float:left;width:100%;margin-bottom:12px}
+legend+*{clear:both}
+.c{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:8px;cursor:pointer}
+.c:has(:checked){background:var(--cul);border-color:var(--cu)}
+.c input{width:22px;height:22px;flex:none;accent-color:var(--cu)}
+.f{display:block;margin-bottom:14px}
+.f span{display:block;margin-bottom:4px}
+.f input,.f textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid #8996a0;border-radius:8px;color:inherit;background:#fff}
+.f textarea{min-height:80px;resize:vertical}
+:focus-visible{outline:3px solid #1764a8;outline-offset:2px}
+.b{font:inherit;font-weight:700;width:100%;min-height:54px;border-radius:8px;border:2px solid var(--cu);background:var(--cu);color:#fff;cursor:pointer;margin-top:12px}
+.b.s{background:#fff;color:var(--cu)}
+.m{color:var(--mute);font-size:15px}
+#etat{margin-top:16px;font-weight:700}
+#recap{width:100%;min-height:220px;font:15px system-ui,sans-serif;margin-top:12px;padding:12px}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Michel, parle-moi de ton travail</h1>
+<p>10 questions, environ 5 minutes. Réponds à peu près, et laisse vide ce que tu ne sais pas.</p>
+<p class="m">Tes réponses servent à préparer ton site et tes outils. Elles arrivent à Benoît, chez Movari (contact@movari.fr), et à personne d'autre.</p>
+</div></header>
+<main>
+<form id="q">
+<fieldset><legend>1. Qu'est-ce que tu fais ?</legend><div data-choix="Prestations" data-liste="Dépannage de fuite|Débouchage|Chauffe-eau|Salle de bain complète|WC et sanitaires|Plâtrerie et placo|Isolation"></div><label class="f"><span>Autre chose ?</span><input name="Autres prestations"></label></fieldset>
+<fieldset><legend>2. Tu veux en faire plus, ou moins ?</legend><label class="f"><span>Les 2 types de chantier qui te rapportent le mieux</span><input name="Chantiers à développer"></label><label class="f"><span>Ce que tu aimerais ne plus faire</span><input name="Chantiers à réduire"></label></fieldset>
+<fieldset><legend>3. Tu te déplaces jusqu'où ?</legend><label class="f"><span>Communes, ou nombre de km autour de Campsas</span><input name="Zone"></label></fieldset>
+<fieldset><legend>4. Tes délais en ce moment</legend><label class="f"><span>Pour un dépannage</span><input name="Délai dépannage"></label><label class="f"><span>Pour envoyer un devis</span><input name="Délai devis"></label><label class="f"><span>Pour démarrer un chantier</span><input name="Délai chantier"></label></fieldset>
+<fieldset><legend>5. Tes appels</legend><label class="f"><span>Combien d'appels de clients par semaine ?</span><input name="Appels par semaine" inputmode="numeric"></label><label class="f"><span>Combien tu en rates pendant les chantiers, à peu près ?</span><input name="Appels manqués par semaine" inputmode="numeric"></label><label class="f"><span>Tu rappelles quand ?</span><input name="Moment de rappel"></label></fieldset>
+<fieldset><legend>6. Tes devis</legend><label class="f"><span>Tu les fais comment ? (papier, Excel, logiciel)</span><input name="Méthode devis"></label><label class="f"><span>Combien de temps pour un devis ?</span><input name="Temps par devis"></label><label class="f"><span>Combien par mois ?</span><input name="Devis par mois" inputmode="numeric"></label><label class="f"><span>Combien sont signés ?</span><input name="Devis signés par mois" inputmode="numeric"></label></fieldset>
+<fieldset><legend>7. Tes prix habituels</legend><label class="f"><span>Déplacement</span><input name="Prix déplacement"></label><label class="f"><span>Heure de travail</span><input name="Taux horaire"></label><label class="f"><span>3 travaux courants, avec leur prix</span><textarea name="Prix de 3 travaux courants"></textarea></label></fieldset>
+<fieldset><legend>8. Tu utilises quoi aujourd'hui ?</legend><div data-choix="Outils actuels" data-liste="WhatsApp|Agenda sur le téléphone|Agenda papier|Logiciel de factures|Fiche Google"></div><label class="f"><span>Nom du logiciel, si tu en as un</span><input name="Logiciel"></label></fieldset>
+<fieldset><legend>9. Qu'est-ce qui te soulagerait le plus ?</legend><div data-choix="Tâches à confier" data-liste="Répondre par SMS aux appels manqués|Prendre les rendez-vous|Préparer les devis|Relancer les devis|Demander les avis Google|Rappeler les entretiens annuels"></div></fieldset>
+<fieldset><legend>10. Tes photos de chantier</legend><p>Envoie 5 à 10 photos à Benoît, par message, avec des avant/après si tu en as. Ajoute ton logo si tu en as un.</p><div data-choix="Photos" data-liste="J'ai des photos, je les envoie|Je n'en ai pas encore"></div></fieldset>
+<fieldset><legend>Pour finir, tes informations</legend><label class="f"><span>Nom de l'entreprise à afficher</span><input name="Nom affiché"></label><label class="f"><span>Téléphone à afficher</span><input name="Téléphone" type="tel"></label><label class="f"><span>E-mail à afficher</span><input name="E-mail affiché" type="email"></label><label class="f"><span>Assurance décennale : assureur et numéro de contrat</span><input name="Décennale"></label><label class="f"><span>Es-tu certifié RGE ? (oui, non, en cours)</span><input name="RGE"></label></fieldset>
+<button class="b" id="envoyer">Envoyer mes réponses</button>
+<button class="b s" type="button" id="copier">Copier mes réponses</button>
+<p id="etat" role="status"></p>
+<textarea id="recap" aria-label="Tes réponses" readonly hidden></textarea>
+</form>
+</main>
+<script>
+const CLE_WEB3FORMS=''; // vide : envoi par l'application mail du téléphone
+const DEST='contact@movari.fr', SUJET='Questionnaire de Michel';
+const f=document.getElementById('q'),etat=document.getElementById('etat'),recap=document.getElementById('recap'),btn=document.getElementById('envoyer');
+document.querySelectorAll('[data-choix]').forEach(d=>d.dataset.liste.split('|').forEach(v=>{
+  const l=document.createElement('label'),i=document.createElement('input');
+  l.className='c';i.type='checkbox';i.name=d.dataset.choix;i.value=v;l.append(i,v);d.append(l);
+}));
+const MEM='questionnaire-michel';
+const lire=()=>[...new Set([...f.elements].map(e=>e.name).filter(Boolean))].map(n=>[n,new FormData(f).getAll(n).map(v=>v.trim()).filter(Boolean)]).filter(([,v])=>v.length);
+try{const s=JSON.parse(localStorage.getItem(MEM)||'[]');s.forEach(([n,v])=>[...f.elements].filter(e=>e.name===n).forEach(e=>{if(e.type==='checkbox')e.checked=v.includes(e.value);else e.value=v[0]||''}))}catch(e){}
+f.addEventListener('input',()=>{try{localStorage.setItem(MEM,JSON.stringify(lire()))}catch(e){}});
+const texte=()=>lire().map(([n,v])=>n+' : '+v.join(', ')).join('\n');
+const montrer=m=>{recap.value=texte();recap.hidden=false;etat.textContent=m};
+document.getElementById('copier').onclick=async()=>{
+  if(!texte()){etat.textContent='Réponds à au moins une question.';return}
+  try{await navigator.clipboard.writeText(texte());etat.textContent='Copié. Colle le texte dans un message à Benoît.'}
+  catch(e){montrer('Sélectionne le texte ci-dessous et copie-le.')}
+};
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!texte()){etat.textContent='Réponds à au moins une question.';return}
+  if(!CLE_WEB3FORMS){
+    montrer('Ton application mail va s\'ouvrir : appuie sur Envoyer. Si rien ne s\'ouvre, utilise « Copier mes réponses ».');
+    location.href='mailto:'+DEST+'?subject='+encodeURIComponent(SUJET)+'&body='+encodeURIComponent(texte().replace(/\n/g,'\r\n'));
+    return;
+  }
+  btn.disabled=true;etat.textContent='Envoi en cours...';
+  try{
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CLE_WEB3FORMS,subject:SUJET,message:texte()})});
+    const j=await r.json();if(!r.ok||!j.success)throw 0;
+    etat.textContent='C\'est envoyé, merci Michel.';
+  }catch(e){montrer('L\'envoi n\'a pas marché. Tes réponses sont gardées : réessaie ou copie-les.')}
+  btn.disabled=false;
+});
+</script>
+</body>
+</html>
