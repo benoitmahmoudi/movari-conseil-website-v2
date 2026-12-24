@@ -487,13 +487,27 @@
     </nav>
 
     <!-- ════════ HERO ════════ -->
+    <!-- Titre et bouton visibles dès le premier écran (ordinateur et mobile) -->
+    <style>
+        @media (min-width:1024px){
+            .hero-compact{padding-top:2.25rem!important;padding-bottom:3.5rem!important}
+            .hero-compact h1{font-size:clamp(2rem,3.9vw,3rem)!important;margin-bottom:1rem!important}
+            .hero-compact .mb-7{margin-bottom:1rem!important}
+        }
+        @media (max-width:1023px){
+            .hero-compact{padding-top:1.75rem!important}
+            .hero-compact .order-2{order:1}
+            .hero-compact .order-1{order:2}
+            .hero-compact .mb-7{margin-bottom:1.1rem!important}
+        }
+    </style>
     <header class="relative overflow-hidden border-b border-slate-100 bg-gradient-to-b from-white to-slate-50">
         <!-- Barres montantes en filigrane (motif du logo) -->
         <div class="hero-bars" aria-hidden="true">
             <i style="height:120px"></i><i style="height:190px"></i><i style="height:260px"></i><i style="height:340px"></i><i style="height:430px"></i>
         </div>
 
-        <div class="relative max-w-6xl mx-auto px-5 md:px-8 pt-14 pb-16 md:pt-20 md:pb-24">
+        <div class="hero-compact relative max-w-6xl mx-auto px-5 md:px-8 pt-14 pb-16 md:pt-20 md:pb-24">
             <div class="grid lg:grid-cols-12 gap-x-10 gap-y-10 items-center">
 
                 <!-- Colonne texte -->
